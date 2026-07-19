@@ -102,6 +102,7 @@ export async function generateMetadata({
       },
     },
     other: {
+      'apple-itunes-app': 'app-id=6756533779',
       // AI-friendly metadata for LLMs
       'application-name': t('applicationName'),
       'product-type': t('productType'),

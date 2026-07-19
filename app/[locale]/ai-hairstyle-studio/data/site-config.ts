@@ -41,7 +41,7 @@ export const siteConfig: SiteConfig = {
 };
 
 export const productConfig = {
-  appStoreUrl: 'https://apps.apple.com/app/id6756533779', // AI Hairstyle App Store URL
+  appStoreUrl: '/api/app-store/ai-hairstyle-studio',
   pricing: {
     free: {
       titleKey: 'freeTitle',

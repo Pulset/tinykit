@@ -9,7 +9,7 @@ export const siteConfig = {
 };
 
 export const productConfig = {
-  appStoreUrl: 'https://apps.apple.com/app/id6754158420',
+  appStoreUrl: '/api/app-store/file-sortify',
   pricing: {
     lifetime: {
       titleKey: 'lifetimeTitle',

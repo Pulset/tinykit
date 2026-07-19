@@ -175,7 +175,7 @@ export default function BeforeAfterComparison({
       {/* CTA */}
       <div className='mt-12 text-center'>
         <a
-          href='https://apps.apple.com/app/ai-hairstyle-studio/id6476497770'
+          href='/api/app-store/ai-hairstyle-studio'
           target='_blank'
           rel='noopener noreferrer'
           className='inline-flex items-center gap-3 px-8 py-4 bg-gradient-to-r from-[#d63384] to-[#e83e8c] rounded-full font-bold text-white shadow-xl shadow-[#d63384]/30 hover:shadow-2xl hover:shadow-[#d63384]/40 transition-all hover:scale-105 active:scale-95'
