@@ -17,15 +17,13 @@ export async function GET(
     return new Response('App not found', { status: 404 });
   }
 
-  const country = request.headers
-    .get('x-vercel-ip-country')
-    ?.toLowerCase();
+  const country = request.headers.get('x-vercel-ip-country')?.toLowerCase();
   const storefront = country && /^[a-z]{2}$/.test(country) ? country : 'us';
   const response = NextResponse.redirect(
     `https://apps.apple.com/${storefront}/app/id${appId}`,
     307,
   );
-
+  console.log({ country, appId });
   response.headers.set('Cache-Control', 'private, no-store');
   return response;
 }
