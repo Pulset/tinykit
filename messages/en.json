@@ -445,7 +445,9 @@
     "rights": "All rights reserved.",
     "sleepFlow": "SleepFlow",
     "sleepFlowDesc": "White noise & ambient sounds for better sleep. Mix rain, nature, and white noise, generate custom AI soundscapes, and drift off with a sleep timer.",
-    "title": "TinyKit - Crafting Minimalist & Practical Apps"
+    "title": "TinyKit - Crafting Minimalist & Practical Apps",
+    "tidyTally": "TidyTally",
+    "tidyTallyDesc": "100% offline PDF bill, receipt & e-invoice organizer for Mac. Batch rename ZUGFeRD, XRechnung, OFD/XML, catch duplicates, and export tax-ready Excel or merged A4 sheets."
   },
   "Legal": {
     "languageNotice": "This document is available in English only.",
@@ -634,5 +636,312 @@
     },
     "productCategory": "Mac Utility Software",
     "websiteDescription": "Productivity apps for Mac users"
+  },
+  "TidyTally": {
+    "meta": {
+      "title": "TidyTally — Offline PDF Receipt Renamer & E-Invoice Excel Exporter for Mac",
+      "description": "Turn messy folders of PDF bills, receipts, and e-invoices (ZUGFeRD, XRechnung, Factur-X, China OFD/XML) into clean filenames, tax-ready Excel/CSV sheets, and merged A4 PDFs — 100% offline on macOS.",
+      "ogTitle": "TidyTally — 100% Offline PDF Receipt Renamer & Tax Excel Exporter for Mac",
+      "ogDescription": "Batch rename bills, receipts, and structured e-invoices, catch duplicates, export Excel/CSV, and merge A4/Letter sheets locally on your Mac. Pay once, no subscription.",
+      "ogImageAlt": "TidyTally macOS App Icon — Offline Bill, Receipt & E-Invoice Organizer",
+      "twitterTitle": "TidyTally — Offline PDF Receipt & E-Invoice Organizer for Mac",
+      "twitterDescription": "Messy PDF bills in. Clean filenames & tax Excel out — 100% offline on Mac. One-time purchase, zero subscriptions.",
+      "jsonLdDescription": "100% offline macOS utility for batch renaming bills, receipts, and electronic invoices (ZUGFeRD, Factur-X, XRechnung, China OFD/XML), detecting duplicates, exporting multi-currency Excel/CSV summaries, and generating 2-up/4-up A4 & US Letter print PDFs."
+    },
+    "breadcrumb": {
+      "home": "TinyKit",
+      "product": "TidyTally"
+    },
+    "page": {
+      "skipToContent": "Skip to main content"
+    },
+    "nav": {
+      "brand": "TidyTally",
+      "logoAlt": "TidyTally App Icon",
+      "badge": "macOS 14+",
+      "demo": "Workspace",
+      "formats": "Formats",
+      "features": "Features",
+      "privacy": "Privacy",
+      "pricing": "Pricing",
+      "faq": "FAQ",
+      "download": "Download Free",
+      "downloadNow": "Download Free on Mac App Store",
+      "downloadAria": "Download TidyTally free on the Mac App Store",
+      "openMenu": "Open navigation menu",
+      "closeMenu": "Close navigation menu"
+    },
+    "hero": {
+      "eyebrow": "100% Offline · Native macOS 14+ · Zero Subscriptions",
+      "titleLine1": "Messy PDF bills in.",
+      "titleLine2": "Clean files & tax Excel out.",
+      "subtitle": "Drop a folder of bills, receipts, or e-invoices. TidyTally parses ZUGFeRD, XRechnung, Factur-X, China OFD/XML, and scanned PDFs locally on your Mac—batch renaming files, catching duplicates, and exporting Excel or merged A4 sheets in seconds.",
+      "ctaPrimary": "Download Free on Mac App Store",
+      "ctaPrimaryAria": "Download TidyTally free on the Mac App Store",
+      "ctaSecondary": "Try Live Workspace",
+      "trust1": "Files never leave your Mac",
+      "trust2": "Try 5 real documents free",
+      "trust3": "Pay once forever · No subscription"
+    },
+    "demo": {
+      "interactiveHint": "Interactive preview — switch naming presets, click any row, or inspect Excel & A4 merge output",
+      "presetLabel": "Preset",
+      "presets": {
+        "tax": "Tax & Receipts",
+        "eu": "EU E-Invoice",
+        "cn": "China Reimbursement"
+      },
+      "filterAll": "All (5)",
+      "filterDuplicates": "Duplicates (1)",
+      "filterReview": "OCR (1)",
+      "patternLabel": "Pattern",
+      "sortLabel": "Archive",
+      "sortValue": "By Year / Month",
+      "modeLabel": "Mode",
+      "modeValue": "Copy to Folder",
+      "colPreview": "Filename Preview",
+      "colDate": "Date",
+      "colVendor": "Vendor",
+      "colAmount": "Amount",
+      "colStatus": "Status",
+      "statusPdf": "PDF Text",
+      "statusZugferd": "ZUGFeRD ✓",
+      "statusOfd": "OFD Direct",
+      "statusDuplicate": "Duplicate",
+      "statusOcr": "Vision OCR",
+      "tabCard": "Invoice Card",
+      "tabExcel": "Excel (.xlsx)",
+      "tabA4": "A4 Print (2-up)",
+      "cardVerifiedBanner": "Structured E-Invoice · XML & PDF Totals Match",
+      "cardLocalBanner": "Parsed 100% locally on your Mac",
+      "fieldDate": "Date",
+      "fieldVendor": "Vendor",
+      "fieldAmount": "Total",
+      "fieldTax": "Tax / VAT",
+      "fieldInvoiceNo": "Invoice #",
+      "fieldCategory": "Category",
+      "excelSummaryTitle": "Summary.xlsx · Currency-grouped =SUM()",
+      "excelColDate": "Date",
+      "excelColVendor": "Vendor",
+      "excelColAmount": "Amount",
+      "excelTotalUsd": "Total (USD)",
+      "excelTotalEur": "Total (EUR)",
+      "excelTotalCny": "Total (CNY)",
+      "a4SheetLabel": "A4 Portrait · 2 per page · Auto-cropped",
+      "a4CutLine": "Dashed cut line",
+      "a4Savings": "4 documents → 2 A4 sheets (Saves 50% paper)",
+      "footerSelected": "4 selected · 1 duplicate auto-unchecked",
+      "footerOffline": "100% Offline",
+      "btnUndo": "Undo",
+      "btnExport": "Export Excel",
+      "btnApply": "Apply to 4 Files",
+      "appliedToast": "Live preview complete — download TidyTally to process your own folders locally."
+    },
+    "formats": {
+      "eyebrow": "3-Layer Local Parsing Engine",
+      "heading": "Built for real-world invoices across continents",
+      "subtitle": "TidyTally cascades through three local parsing layers—stopping at the fastest, highest-accuracy layer without ever calling a cloud API.",
+      "layers": [
+        {
+          "step": "Layer 01",
+          "speed": "< 10 ms · 100% Exact",
+          "title": "Structured E-Invoices",
+          "desc": "Directly parses EN 16931 XML (XRechnung, Peppol), embedded ZUGFeRD / Factur-X PDFs, and Chinese OFD / XML e-invoices—rendering unreadable XML as clean visual cards."
+        },
+        {
+          "step": "Layer 02",
+          "speed": "< 100 ms · Native PDFKit",
+          "title": "Vector PDF Text",
+          "desc": "Extracts text and visual coordinates natively via macOS PDFKit, handling international date orders (MDY / DMY) and currency decimals (1.234,56 € vs $1,234.56)."
+        },
+        {
+          "step": "Layer 03",
+          "speed": "On-Device Apple Vision",
+          "title": "Local OCR Fallback",
+          "desc": "Automatically switches to Apple Vision high-accuracy on-device OCR for scanned PDFs and receipt photos (JPG, PNG, HEIC, TIFF) in English, German, French, and Chinese."
+        }
+      ],
+      "regionsHeading": "Tailored for how you actually file",
+      "regions": [
+        {
+          "tag": "US · UK · CA · AU",
+          "title": "Freelancers & Solopreneurs",
+          "desc": "Turn scattered PDF receipts and SaaS invoices into clean YYYY-MM-DD_Vendor_Amount filenames plus a QuickBooks / Xero-ready Excel or CSV summary."
+        },
+        {
+          "tag": "DE · FR · EU",
+          "title": "European E-Invoices Ready",
+          "desc": "Read XRechnung XML visually, verify ZUGFeRD & Factur-X PDF/XML totals match, keep companion .pdf + .xml pairs synced, and export clean archives for your Steuerberater or accountant."
+        },
+        {
+          "tag": "CN · Reimbursement",
+          "title": "Chinese OFD / XML & A4 Merge",
+          "desc": "Read China e-invoice OFD & XML natively, catch duplicate reimbursements automatically, include Chinese uppercase RMB totals in Excel, and tile 2 or 4 invoices per A4 sheet."
+        }
+      ]
+    },
+    "features": {
+      "eyebrow": "Purpose-Built macOS Craft",
+      "heading": "Precision tools for calm tax & expense prep",
+      "subtitle": "Designed strictly around Apple macOS Human Interface Guidelines—fast, native, and immediately obvious.",
+      "items": [
+        {
+          "title": "Token Renaming & Companion Pairing",
+          "desc": "Combine Date, Vendor, Amount, Currency, Category, and Invoice # tokens. Archive by Year/Month or Category while automatically renaming companion .pdf + .xml/.ofd pairs together."
+        },
+        {
+          "title": "Styled Excel (.xlsx) & UTF-8 CSV",
+          "desc": "Generate real styled .xlsx spreadsheets with currency-grouped =SUM() formulas, customizable columns, locale-aware CSV delimiters, and optional Chinese uppercase RMB totals."
+        },
+        {
+          "title": "A4 & US Letter Merge Printing",
+          "desc": "Auto-crop whitespace and arrange 2 or 4 receipts per A4 or US Letter page with dashed cut lines—cutting paper usage by 50% to 75%."
+        },
+        {
+          "title": "Automatic Duplicate Detection",
+          "desc": "Flags exact duplicates via SHA-256 hash or invoice number, plus suspected same-date & same-amount duplicates—auto-unchecking extras to prevent double claims."
+        },
+        {
+          "title": "Non-Destructive Copy & 30-Batch Undo",
+          "desc": "Defaults to Copy-to-Folder mode so original bills stay untouched. Every batch logs a crash-safe local transaction journal supporting one-click Undo across restarts."
+        },
+        {
+          "title": "Lightweight Native SwiftUI Speed",
+          "desc": "Written in Swift 6 for Apple Silicon & Intel Macs (macOS 14+). Processes hundreds of bills quickly without Electron overhead, background agents, or database lock-in."
+        }
+      ]
+    },
+    "privacy": {
+      "eyebrow": "Verifiable Offline Architecture",
+      "heading": "Your financial records never touch a remote server",
+      "subtitle": "Most receipt tools ask for a monthly subscription while uploading your bank bills, client names, and tax IDs to third-party clouds. TidyTally disables outgoing network connections at the macOS sandbox level.",
+      "sandboxTitle": "macOS Sandbox & Privacy Manifest",
+      "sandboxCaption": "Built-in compile-time guarantees — verifiable without taking our word for it",
+      "points": [
+        {
+          "title": "Zero Cloud Uploads",
+          "desc": "Every PDF, scan, XML, and OFD file stays strictly on your Mac. Works identically with Wi-Fi completely turned off."
+        },
+        {
+          "title": "Zero Accounts & Tracking",
+          "desc": "No sign-up wall, no analytics SDKs, no remote crash reporters, and zero third-party AI APIs."
+        },
+        {
+          "title": "Native Finder Folders",
+          "desc": "No proprietary vault locking in your files. Standard renamed documents live right in your Finder folders forever."
+        }
+      ],
+      "compareTitle": "TidyTally vs. Cloud Receipt SaaS",
+      "compareTidy": "TidyTally",
+      "compareCloud": "Cloud SaaS Tools",
+      "compareRows": [
+        {
+          "label": "Document Privacy",
+          "tidy": "100% On-Device",
+          "cloud": "Uploaded to Cloud"
+        },
+        {
+          "label": "Pricing",
+          "tidy": "Pay Once Forever",
+          "cloud": "$10–$30 / Month"
+        },
+        {
+          "label": "Works Offline",
+          "tidy": "Yes, Always",
+          "cloud": "Requires Internet"
+        },
+        {
+          "label": "Account Required",
+          "tidy": "None",
+          "cloud": "Mandatory Sign-Up"
+        },
+        {
+          "label": "File Storage",
+          "tidy": "Native Finder Folders",
+          "cloud": "Proprietary Vault"
+        }
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Simple, Honest Pricing",
+      "heading": "Try it on your own bills. Pay once to own it.",
+      "subtitle": "No recurring subscriptions, no credit-card trial traps, no cloud upsells.",
+      "free": {
+        "badge": "Free Download",
+        "name": "Free Plan",
+        "price": "$0",
+        "period": "Experience the complete workflow before paying",
+        "features": [
+          "Import & parse unlimited documents 100% offline",
+          "Full preview for PDF, scans, ZUGFeRD, XRechnung & OFD/XML",
+          "Automatic duplicate detection & inline metadata editing",
+          "Output actions (rename, Excel, or A4 print) for up to 5 real documents",
+          "Unlimited testing with bundled sample invoices"
+        ],
+        "cta": "Download Free on Mac App Store"
+      },
+      "pro": {
+        "badge": "One-Time Purchase · No Subscription",
+        "name": "TidyTally Pro — Lifetime",
+        "price": "$19.99",
+        "period": "One-time Mac App Store purchase · Local currency pricing",
+        "features": [
+          "Unlimited batch renaming & automatic folder archiving",
+          "Unlimited styled Excel (.xlsx) & UTF-8 CSV tax exports",
+          "Unlimited 2-up & 4-up A4 / US Letter merge printing",
+          "Save unlimited custom naming rule templates",
+          "All v1.x updates forever + Apple Family Sharing included"
+        ],
+        "cta": "Get TidyTally on Mac App Store",
+        "note": "Regional pricing applies in the Mac App Store (e.g. $19.99 US / €19.99 EU / ¥68 CN). Verified offline via Apple StoreKit 2."
+      }
+    },
+    "faq": {
+      "eyebrow": "Questions & Answers",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "question": "Is TidyTally truly 100% offline?",
+          "answer": "Yes. TidyTally runs inside the macOS App Sandbox with outgoing network connections disabled. All XML/OFD parsing, PDFKit text extraction, Apple Vision OCR, Excel/CSV generation, and A4 PDF merging happen strictly on your Mac. The only system-level network interaction is Apple StoreKit when purchasing or restoring TidyTally Pro."
+        },
+        {
+          "question": "Which invoice and receipt formats are supported?",
+          "answer": "TidyTally supports PDF (vector and scanned), JPG/JPEG, PNG, HEIC, TIFF, European structured e-invoices (ZUGFeRD, Factur-X, XRechnung, Peppol EN 16931 UBL/CII XML), and Chinese electronic invoices (OFD and XML). Companion PDF + XML/OFD files are automatically paired and renamed together."
+        },
+        {
+          "question": "How does the Free Plan work compared to Pro Lifetime?",
+          "answer": "Downloading TidyTally is free. You can import, parse, preview, check duplicates, and edit extracted fields on unlimited files, and run full output actions (rename, Excel/CSV export, or A4/Letter merge print) on up to 5 unique real documents plus unlimited built-in sample files. Pro Lifetime is a single one-time Mac App Store purchase with no subscription."
+        },
+        {
+          "question": "Can I undo a batch rename if I change my mind?",
+          "answer": "Yes. By default TidyTally uses Copy-to-Folder mode so your original files remain untouched. Even when using In-Place Rename, TidyTally writes a crash-safe local transaction journal for your 30 most recent batches, supporting one-click Undo across app restarts while safely skipping files modified externally since the batch."
+        },
+        {
+          "question": "Does TidyTally handle European ZUGFeRD / XRechnung and Chinese OFD?",
+          "answer": "Yes. TidyTally reads structured XML and OFD directly in milliseconds, renders unreadable XML/OFD files into clean visual e-invoice cards that you can save as readable PDFs, and checks whether XML and PDF totals match on hybrid ZUGFeRD / Factur-X invoices."
+        },
+        {
+          "question": "Is Apple Family Sharing supported and can I use it across multiple Macs?",
+          "answer": "Yes. One Pro Lifetime purchase unlocks TidyTally across all Macs signed into your Apple Account via Restore Purchases, and supports Apple Family Sharing."
+        }
+      ]
+    },
+    "cta": {
+      "badge": "Built for Tax Season & Monthly Expenses",
+      "heading": "Turn messy invoice folders into calm, organized archives",
+      "subtitle": "Download TidyTally free on the Mac App Store. Zero accounts, zero cloud uploads, zero subscriptions.",
+      "button": "Download Free on Mac App Store",
+      "buttonAria": "Download TidyTally free on the Mac App Store",
+      "requirements": "Requires macOS 14.0 (Sonoma) or later · Apple Silicon & Intel"
+    },
+    "footer": {
+      "brand": "TidyTally",
+      "tagline": "100% Offline Bill, Receipt & E-Invoice Organizer for Mac",
+      "downloadLink": "Mac App Store",
+      "supportLink": "Support",
+      "privacyLink": "Privacy Policy",
+      "termsLink": "Terms of Service",
+      "copyright": "© {year} <link>TinyKit</link>. All rights reserved."
+    }
   }
 }

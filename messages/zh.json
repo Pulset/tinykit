@@ -445,7 +445,9 @@
     "rights": "版权所有。",
     "sleepFlow": "SleepFlow",
     "sleepFlowDesc": "助眠的白噪音与环境音。混合雨声、自然声与白噪音，用 AI 生成专属声景，配合睡眠定时器安然入睡。",
-    "title": "TinyKit - 打造极简实用的应用程序"
+    "title": "TinyKit - 打造极简实用的应用程序",
+    "tidyTally": "TidyTally",
+    "tidyTallyDesc": "100% 离线运行的 Mac 账单与电子发票整理工具。支持数电票 OFD/XML、欧洲 ZUGFeRD/XRechnung 与 PDF 批量规范重命名、智能查重、一键导出报销 Excel 与 A4 拼版打印。"
   },
   "Legal": {
     "languageNotice": "本文件仅提供英文版本。",
@@ -634,5 +636,312 @@
     },
     "productCategory": "Mac 实用软件",
     "websiteDescription": "面向 Mac 用户的生产力应用"
+  },
+  "TidyTally": {
+    "meta": {
+      "title": "TidyTally — Mac 离线发票重命名、查重与报销汇总 Excel 工具",
+      "description": "拖入杂乱的 PDF 账单、收据、数电票 OFD/XML 及欧洲 ZUGFeRD/XRechnung 电子发票，100% 离线一键规范重命名、智能查重、导出报销 Excel 与 A4 拼版打印。",
+      "ogTitle": "TidyTally — 100% 离线 Mac 发票重命名与报销汇总工具",
+      "ogDescription": "数电票 OFD/XML 直读、PDF/图片本地 OCR、自动查重、导出带公式与人民币大写的 Excel、A4 2合1/4合1 拼版打印，一次性买断无订阅。",
+      "ogImageAlt": "TidyTally macOS 应用图标 — 离线票据与电子发票整理工具",
+      "twitterTitle": "TidyTally — 100% 离线 Mac 发票重命名与汇总工作台",
+      "twitterDescription": "杂乱发票拖进去，规范文件名与报销汇总表一键出来。纯离线运行、一次性买断、绝无订阅。",
+      "jsonLdDescription": "专为 macOS 打造的 100% 离线账单、收据与电子发票批量重命名、查重、多币种 Excel/CSV 汇总导出及 A4/US Letter 拼版打印工具，支持中国数电票 OFD/XML 与欧洲 ZUGFeRD/XRechnung/Factur-X。"
+    },
+    "breadcrumb": {
+      "home": "TinyKit",
+      "product": "TidyTally"
+    },
+    "page": {
+      "skipToContent": "跳转到主要内容"
+    },
+    "nav": {
+      "brand": "TidyTally",
+      "logoAlt": "TidyTally 应用图标",
+      "badge": "macOS 14+",
+      "demo": "工作台预览",
+      "formats": "支持格式",
+      "features": "核心功能",
+      "privacy": "离线隐私",
+      "pricing": "定价方案",
+      "faq": "常见问题",
+      "download": "免费下载",
+      "downloadNow": "前往 Mac App Store 免费下载",
+      "downloadAria": "前往 Mac App Store 免费下载 TidyTally",
+      "openMenu": "打开导航菜单",
+      "closeMenu": "关闭导航菜单"
+    },
+    "hero": {
+      "eyebrow": "100% 纯离线 · 原生 macOS 14+ · 一次性买断无订阅",
+      "titleLine1": "杂乱发票拖进去，",
+      "titleLine2": "规范文件与报销表一键出来。",
+      "subtitle": "拖入整个账单或报销文件夹，TidyTally 在你的 Mac 本地极速解析数电票 OFD/XML、欧洲 ZUGFeRD/XRechnung 与扫描 PDF——一键规范重命名、自动拦截重复报销，顺手导出带公式的 Excel 与 A4 拼版打印 PDF。",
+      "ctaPrimary": "在 Mac App Store 免费下载",
+      "ctaPrimaryAria": "在 Mac App Store 免费下载 TidyTally",
+      "ctaSecondary": "体验交互式工作台",
+      "trust1": "文件绝不离开你的 Mac",
+      "trust2": "免费体验 5 份真实票据",
+      "trust3": "一次买断永久使用 · 绝无订阅"
+    },
+    "demo": {
+      "interactiveHint": "可交互演示 — 切换命名预设、点击任意票据行，或切换查看 Excel 汇总与 A4 拼版效果",
+      "presetLabel": "预设",
+      "presets": {
+        "tax": "欧美报税",
+        "eu": "欧洲电子发票",
+        "cn": "中国报销"
+      },
+      "filterAll": "全部 (5)",
+      "filterDuplicates": "重复 (1)",
+      "filterReview": "OCR (1)",
+      "patternLabel": "命名规则",
+      "sortLabel": "归档",
+      "sortValue": "按年 / 月归档",
+      "modeLabel": "模式",
+      "modeValue": "复制到新目录",
+      "colPreview": "文件名预览",
+      "colDate": "日期",
+      "colVendor": "商家 / 销方",
+      "colAmount": "金额",
+      "colStatus": "状态",
+      "statusPdf": "PDF 文本",
+      "statusZugferd": "ZUGFeRD ✓",
+      "statusOfd": "OFD 直读",
+      "statusDuplicate": "疑似重复",
+      "statusOcr": "Vision OCR",
+      "tabCard": "票据卡片",
+      "tabExcel": "Excel (.xlsx)",
+      "tabA4": "A4 拼版 (2合1)",
+      "cardVerifiedBanner": "结构化电子发票 · XML 与 PDF 金额校验一致",
+      "cardLocalBanner": "100% 本地解析完成 · 零网络请求",
+      "fieldDate": "开票日期",
+      "fieldVendor": "销方名称",
+      "fieldAmount": "价税合计",
+      "fieldTax": "税额",
+      "fieldInvoiceNo": "发票号码",
+      "fieldCategory": "费用分类",
+      "excelSummaryTitle": "报销汇总.xlsx · 分币种自动 =SUM()",
+      "excelColDate": "日期",
+      "excelColVendor": "商家",
+      "excelColAmount": "金额",
+      "excelTotalUsd": "合计 (USD)",
+      "excelTotalEur": "合计 (EUR)",
+      "excelTotalCny": "合计 (CNY · 含大写)",
+      "a4SheetLabel": "A4 纵向 · 每页 2 张 · 自动裁去白边",
+      "a4CutLine": "裁剪虚线",
+      "a4Savings": "4 份票据 → 2 张 A4 纸（节省 50% 纸张）",
+      "footerSelected": "已选 4 份 · 自动取消勾选 1 份重复票",
+      "footerOffline": "100% 离线",
+      "btnUndo": "撤回上次",
+      "btnExport": "导出 Excel",
+      "btnApply": "执行整理 (4 份)",
+      "appliedToast": "预览就绪！下载 TidyTally 即可在 Mac 本地一键整理你的真实发票文件夹。"
+    },
+    "formats": {
+      "eyebrow": "三层纯离线解析引擎",
+      "heading": "为跨国与本土真实票据而生",
+      "subtitle": "按优先级瀑布流在本地逐层解析，命中精准层即刻返回，全程不调用任何云端 AI 接口。",
+      "layers": [
+        {
+          "step": "Layer 01",
+          "speed": "< 10ms · 100% 精准",
+          "title": "结构化电子发票直读",
+          "desc": "直接读取中国数电票 OFD/XML 与欧洲 EN 16931（XRechnung、Peppol、ZUGFeRD / Factur-X 内嵌 XML），将晦涩代码渲染为清晰可读票据卡片，并支持另存为 PDF。"
+        },
+        {
+          "step": "Layer 02",
+          "speed": "< 100ms · 原生 PDFKit",
+          "title": "PDF 矢量文本提取",
+          "desc": "通过 macOS 原生 PDFKit 提取文本与排版坐标，精准识别欧美/国内日期习惯及千分位小数格式（1.234,56 € 与 $1,234.56）。"
+        },
+        {
+          "step": "Layer 03",
+          "speed": "端侧 Apple Vision",
+          "title": "系统级本地 OCR 兜底",
+          "desc": "面对扫描件 PDF 或手机拍摄的小票照片（JPG、PNG、HEIC、TIFF），自动启用 Apple Vision 高精度离线 OCR，原生支持中/英/德/法四语。"
+        }
+      ],
+      "regionsHeading": "精准贴合不同人群的真实交票场景",
+      "regions": [
+        {
+          "tag": "国内报销 · 数电票",
+          "title": "数电票 OFD/XML 与 A4 拼版打印",
+          "desc": "原生打开数电票 OFD/XML 无需装插件，自动拦截重复报销，导出带人民币大写合计的 Excel，并自动去白边按 A4 2合1 / 4合1 带裁剪虚线拼版打印。"
+        },
+        {
+          "tag": "出海 / 自由职业者",
+          "title": "欧美报税票据一键归档",
+          "desc": "把散落的 AWS、SaaS 账单与差旅收据秒变「日期_商家_金额」规范命名，按年/月自动建文件夹，一键导出适配 QuickBooks / Xero 的汇总表。"
+        },
+        {
+          "tag": "德国 / 法国 / 欧洲",
+          "title": "欧洲电子发票标准开箱即用",
+          "desc": "可视化查看 XRechnung 纯 XML，自动校验 ZUGFeRD / Factur-X 混合发票的 PDF 与 XML 金额是否一致，保持同名伴生文件同步改名不拆散。"
+        }
+      ]
+    },
+    "features": {
+      "eyebrow": "克制、高效、原生 macOS",
+      "heading": "把繁琐的整理与报销，压缩到几秒钟",
+      "subtitle": "严格遵循 Apple macOS 人机交互规范设计，打开即会用，无多余弹窗与学习成本。",
+      "items": [
+        {
+          "title": "Token 命名规则与伴生文件配对",
+          "desc": "自由组合日期、商家、金额、币种、分类与票号标签；按年/月或分类自动归档，并自动将同票号/同名的 .pdf + .xml/.ofd 伴生原件成对同步重命名。"
+        },
+        {
+          "title": "真实样式 Excel (.xlsx) 与 CSV",
+          "desc": "导出带分币种 =SUM() 求和公式的精美 Excel 表格，支持自定义导出列、欧美分号/逗号 CSV 分隔符以及中文报销常用的人民币大写总额行。"
+        },
+        {
+          "title": "A4 / US Letter 智能拼版打印",
+          "desc": "自动裁去发票多余白边，按每页 2 张或 4 张整洁排版并绘制浅灰裁剪虚线，一键保存合并 PDF 或直接打印，省纸 50%–75%。"
+        },
+        {
+          "title": "双重智能查重防呆",
+          "desc": "通过文件 SHA-256 与发票号码精准揪出完全重复项，并可标出同日期同金额的疑似重复项；重复票据自动取消勾选，杜绝重复报销与重复计税。"
+        },
+        {
+          "title": "零风险复制模式与 30 批次撤回",
+          "desc": "默认采用「复制到指定目录」模式，绝不破坏原始票据；即使切换为原地改名，每次批处理均写入崩溃安全日志，重启后仍可一键撤回最近 30 次整理。"
+        },
+        {
+          "title": "原生 Swift 6 轻量极速体验",
+          "desc": "专为 Apple Silicon 与 Intel Mac（macOS 14+）原生编译，数百张票据丝滑并发解析，告别臃肿 Electron、后台驻留进程与私有数据库绑架。"
+        }
+      ]
+    },
+    "privacy": {
+      "eyebrow": "可验证的离线架构",
+      "heading": "你的财务票据，绝不成为任何云端的数据",
+      "subtitle": "市面上大多数票据工具既收月费，又要把你的公司抬头、金额明细与银行账单上传到云端服务器。TidyTally 在 macOS 沙盒编译层面直接禁用出站网络连接。",
+      "sandboxTitle": "macOS 沙盒权限与隐私清单",
+      "sandboxCaption": "编译期系统级约束，无需凭信任口头承诺，断网即可验证",
+      "points": [
+        {
+          "title": "零云端上传",
+          "desc": "每一份 PDF、照片、XML 与 OFD 始终留在你自己的 Mac 硬盘上，在飞机上关闭 Wi-Fi 也能 100% 正常运行。"
+        },
+        {
+          "title": "零账号 · 零埋点追踪",
+          "desc": "不要求注册登录，不包含任何第三方统计 SDK、广告追踪或远程崩溃回传。"
+        },
+        {
+          "title": "文件归属原生访达目录",
+          "desc": "不劫持你的票据进私有数据库，所有整理结果都是标准 Finder 文件，随时可备份、可移交给会计。"
+        }
+      ],
+      "compareTitle": "TidyTally 对比云端订阅制工具",
+      "compareTidy": "TidyTally",
+      "compareCloud": "云端 SaaS 工具",
+      "compareRows": [
+        {
+          "label": "票据隐私",
+          "tidy": "100% 纯本地运行",
+          "cloud": "需上传至第三方服务器"
+        },
+        {
+          "label": "收费方式",
+          "tidy": "一次性永久买断",
+          "cloud": "每月 ¥68–¥200 持续订阅"
+        },
+        {
+          "label": "离线可用",
+          "tidy": "断网 100% 可用",
+          "cloud": "强依赖网络连接"
+        },
+        {
+          "label": "账号体系",
+          "tidy": "无需注册登录",
+          "cloud": "强制绑定账号"
+        },
+        {
+          "label": "文件归属",
+          "tidy": "标准 Finder 文件夹",
+          "cloud": "封闭云端私有库"
+        }
+      ]
+    },
+    "pricing": {
+      "eyebrow": "透明、真诚的一次性定价",
+      "heading": "先用自己的真实票据试，满意再一次买断",
+      "subtitle": "没有自动续费陷阱，没有绑卡试用，没有云端分级套路。",
+      "free": {
+        "badge": "免费下载体验",
+        "name": "免费版",
+        "price": "¥0",
+        "period": "零门槛完整验证解析与整理效果",
+        "features": [
+          "不限数量导入与 100% 离线解析",
+          "免费可视化预览 PDF、扫描件、数电票 OFD/XML 与欧洲电子发票",
+          "免费自动查重与单元格手动微调",
+          "支持最多 5 份真实票据执行重命名、导出 Excel 或 A4 拼版",
+          "内置多国示例票据不限次自由体验"
+        ],
+        "cta": "在 Mac App Store 免费下载"
+      },
+      "pro": {
+        "badge": "一次性买断 · 绝无订阅",
+        "name": "TidyTally Pro 永久买断版",
+        "price": "¥68",
+        "period": "Mac App Store 一次性内购 · 按地区货币定价",
+        "features": [
+          "无限制批量重命名与按年/月/分类自动归档",
+          "无限制导出带公式与人民币大写的 Excel / CSV",
+          "无限制 A4 / US Letter 2合1、4合1 拼版合并打印",
+          "保存无限套自定义命名规则模板",
+          "包含 v1.x 全版本免费更新 + 支持 Apple 家人共享"
+        ],
+        "cta": "前往 Mac App Store 获取",
+        "note": "具体价格以你所在地区 Mac App Store 显示为准（美区 $19.99 / 欧区 €19.99 / 国区 ¥68）。通过 Apple StoreKit 2 本地离线验证。"
+      }
+    },
+    "faq": {
+      "eyebrow": "常见问题解答",
+      "heading": "你可能关心的问题",
+      "items": [
+        {
+          "question": "TidyTally 真的是 100% 纯离线运行的吗？",
+          "answer": "是的。TidyTally 在 macOS 应用沙盒中直接禁用了出站网络连接。所有 XML/OFD 直读、PDFKit 文本提取、Apple Vision OCR、Excel/CSV 导出和 A4 拼版合并均在你的 Mac 本地完成。唯一的系统级通信仅发生在你通过 Apple StoreKit 购买或恢复 Pro 买断版时。"
+        },
+        {
+          "question": "支持哪些发票和票据格式？",
+          "answer": "支持 PDF（矢量和扫描件）、JPG/JPEG、PNG、HEIC、TIFF、中国数电票（OFD 与 XML），以及欧洲结构化电子发票（ZUGFeRD、Factur-X、XRechnung、Peppol EN 16931 UBL/CII XML）。同目录下的伴生文件（如 PDF + XML/OFD）会自动成对同步重命名。"
+        },
+        {
+          "question": "免费版和 Pro 永久买断版有什么区别？",
+          "answer": "应用本体免费下载，你可以不限数量地导入、解析、预览、查重和编辑字段，并免费对最多 5 份真实票据（以及不限次数的内置示例文件）执行重命名、导出 Excel 或 A4 拼版。升级 Pro 为 Mac App Store 单次永久买断，解锁无限制批量处理与自定义模板，绝无订阅费。"
+        },
+        {
+          "question": "批量重命名后如果想反悔怎么办？",
+          "answer": "TidyTally 默认使用「复制到新目录」模式，原始文件分毫不动。即使你主动切换到「原地修改」，每次批量操作都会写入崩溃安全的本地事务日志，保留最近 30 个批次，重启 App 也能一键撤回；撤回时还会自动校验时间戳与文件大小，安全跳过期间被手动改过的文件。"
+        },
+        {
+          "question": "支持查看中国数电票 OFD/XML 和欧洲 ZUGFeRD / XRechnung 吗？",
+          "answer": "完全支持。TidyTally 毫秒级直读结构化 XML 与 OFD，将原本难读的代码渲染为清晰的电子票据卡片，支持一键另存为可读 PDF；遇到 ZUGFeRD / Factur-X 混合发票时还会自动核对 XML 与 PDF 金额是否一致。"
+        },
+        {
+          "question": "买断后支持多台 Mac 或家人共享吗？",
+          "answer": "支持。一次购买即可在登录同一 Apple 账户的所有 Mac 上点击「恢复购买」同步解锁，同时支持 Apple 家人共享。"
+        }
+      ]
+    },
+    "cta": {
+      "badge": "报税季与每月报销的效率利器",
+      "heading": "把一团乱票，变成井井有条的财务归档",
+      "subtitle": "前往 Mac App Store 免费下载 TidyTally。无需注册账号、零云端上传、绝无订阅制。",
+      "button": "在 Mac App Store 免费下载",
+      "buttonAria": "在 Mac App Store 免费下载 TidyTally",
+      "requirements": "支持 macOS 14.0 (Sonoma) 及以上 · 适配 Apple Silicon 与 Intel Mac"
+    },
+    "footer": {
+      "brand": "TidyTally",
+      "tagline": "100% 离线 Mac 账单、收据与电子发票整理工作台",
+      "downloadLink": "Mac App Store",
+      "supportLink": "技术支持",
+      "privacyLink": "隐私政策",
+      "termsLink": "服务条款",
+      "copyright": "© {year} <link>TinyKit</link> 版权所有。"
+    }
   }
 }

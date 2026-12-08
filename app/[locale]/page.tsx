@@ -104,6 +104,59 @@ export default function HomePage() {
 
         {/* Products Grid */}
         <div className='max-w-4xl mx-auto'>
+          {/* TidyTally Card */}
+          <Link
+            href='/tidytally'
+            className='group block bg-white rounded-2xl md:rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-300 p-6 md:p-8 mb-6 md:mb-8 hover:scale-[1.02]'
+          >
+            <div className='flex flex-col sm:flex-row items-start sm:items-center sm:space-x-6 space-y-4 sm:space-y-0'>
+              <div
+                className='w-20 h-20 flex-shrink-0 overflow-hidden'
+                style={{
+                  borderRadius: '20px',
+                  boxShadow:
+                    '0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1)',
+                }}
+              >
+                <Image
+                  src='/tidytally-logo.png'
+                  alt='TidyTally Logo'
+                  width={80}
+                  height={80}
+                  className='w-full h-full object-cover'
+                />
+              </div>
+              <div className='flex-1 w-full'>
+                <div className='flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3 mb-3'>
+                  <h3 className='text-2xl md:text-3xl font-bold text-gray-800'>
+                    {t('tidyTally')}
+                  </h3>
+                  <span className='bg-blue-100 text-blue-700 text-xs sm:text-sm font-semibold px-3 py-1 rounded-full w-fit'>
+                    {t('availableNow')}
+                  </span>
+                </div>
+                <p className='text-gray-600 text-base md:text-lg mb-4'>
+                  {t('tidyTallyDesc')}
+                </p>
+              </div>
+              <div className='hidden sm:flex items-center justify-center w-10 h-10 rounded-full bg-blue-50 text-blue-600 transition-all duration-300 group-hover:bg-blue-100'>
+                <svg
+                  className='w-5 h-5'
+                  fill='none'
+                  stroke='currentColor'
+                  viewBox='0 0 24 24'
+                >
+                  <path
+                    strokeLinecap='round'
+                    strokeLinejoin='round'
+                    strokeWidth={2}
+                    d='M9 5l7 7-7 7'
+                  />
+                </svg>
+              </div>
+            </div>
+          </Link>
+
           {/* File Sortify Card */}
           <Link
             href='/file-sortify'

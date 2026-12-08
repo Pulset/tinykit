@@ -17,6 +17,7 @@ const routeConfigs: RouteConfig[] = [
   { path: '/file-sortify', priority: 0.9, changeFrequency: 'weekly' },
   { path: '/ai-hairstyle-studio', priority: 0.9, changeFrequency: 'weekly' },
   { path: '/sleepflow', priority: 0.9, changeFrequency: 'weekly' },
+  { path: '/tidytally', priority: 0.9, changeFrequency: 'weekly' },
   // 法律页面 - 低优先级,低更新频率
   { path: '/file-sortify/privacy', priority: 0.3, changeFrequency: 'yearly' },
   { path: '/file-sortify/terms', priority: 0.3, changeFrequency: 'yearly' },

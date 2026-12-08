@@ -445,7 +445,9 @@
     "rights": "All rights reserved.",
     "sleepFlow": "SleepFlow",
     "sleepFlowDesc": "睡眠のためのホワイトノイズ＆環境音。雨、自然音、ホワイトノイズをミックスし、AIでカスタムサウンドスケープを生成、スリープタイマーで眠りへ。",
-    "title": "TinyKit - ミニマリストで実用的なアプリを制作"
+    "title": "TinyKit - ミニマリストで実用的なアプリを制作",
+    "tidyTally": "TidyTally",
+    "tidyTallyDesc": "100% オフライン動作の Mac 向け請求書・領収書 PDF 一括リネーム＆集計ツール。重複検出、Excel/CSV 出力、A4 まとめ印刷までローカルで完結。"
   },
   "Legal": {
     "languageNotice": "このドキュメントは英語のみでの提供となります。",
@@ -634,5 +636,312 @@
     },
     "productCategory": "Macユーティリティソフトウェア",
     "websiteDescription": "Macユーザー向けの生産性アプリ"
+  },
+  "TidyTally": {
+    "meta": {
+      "title": "TidyTally — Mac向け完全オフライン請求書・領収書PDF一括リネーム＆Excel出力",
+      "description": "散らばったPDF請求書・領収書・電子インボイス（ZUGFeRD、XRechnung、Factur-X、OFD/XML）をMac上で100%オフライン解析。一括リネーム、重複検出、Excel/CSV集計、A4まとめ印刷まで完結。",
+      "ogTitle": "TidyTally — 100%オフライン請求書PDFリネーム＆Excel集計アプリ（Mac）",
+      "ogDescription": "ローカルOCRと構造化XML解析で請求書を自動リネーム・重複チェック・Excel出力。買い切り・サブスクなし。",
+      "ogImageAlt": "TidyTally macOSアプリアイコン",
+      "twitterTitle": "TidyTally — Mac向けオフライン請求書・領収書整理ツール",
+      "twitterDescription": "乱雑なPDF請求書をドロップするだけ。整ったファイル名と集計Excelを100%オフラインで生成。",
+      "jsonLdDescription": "Mac上で完全オフライン動作する請求書・領収書・電子インボイス一括リネーム、重複検出、Excel/CSV出力、A4/US Letterまとめ印刷ユーティリティ。"
+    },
+    "breadcrumb": {
+      "home": "TinyKit",
+      "product": "TidyTally"
+    },
+    "page": {
+      "skipToContent": "メインコンテンツへスキップ"
+    },
+    "nav": {
+      "brand": "TidyTally",
+      "logoAlt": "TidyTallyアプリアイコン",
+      "badge": "macOS 14+",
+      "demo": "ワークスペース",
+      "formats": "対応形式",
+      "features": "主な機能",
+      "privacy": "プライバシー",
+      "pricing": "料金",
+      "faq": "FAQ",
+      "download": "無料ダウンロード",
+      "downloadNow": "Mac App Storeで無料ダウンロード",
+      "downloadAria": "Mac App StoreでTidyTallyを無料ダウンロード",
+      "openMenu": "メニューを開く",
+      "closeMenu": "メニューを閉じる"
+    },
+    "hero": {
+      "eyebrow": "100%オフライン · ネイティブ macOS 14+ · 買い切り",
+      "titleLine1": "雑多なPDF請求書を入れて、",
+      "titleLine2": "整ったファイルと集計Excelを一発出力。",
+      "subtitle": "領収書や請求書フォルダをドロップするだけ。ZUGFeRD・XRechnung・Factur-X・OFD/XMLやスキャンPDFをMac上でローカル解析し、一括リネーム・重複チェック・Excel出力・A4まとめ印刷まで数秒で完了します。",
+      "ctaPrimary": "Mac App Storeで無料ダウンロード",
+      "ctaPrimaryAria": "Mac App StoreでTidyTallyを無料ダウンロード",
+      "ctaSecondary": "ライブプレビューを試す",
+      "trust1": "ファイルはMacから外に出ません",
+      "trust2": "実ファイル5件まで無料体験",
+      "trust3": "買い切り永久ライセンス・サブスク不要"
+    },
+    "demo": {
+      "interactiveHint": "インタラクティブ体験 — プリセット切替、行クリック、Excel・A4まとめ印刷のプレビューが可能",
+      "presetLabel": "プリセット",
+      "presets": {
+        "tax": "確定申告・領収書",
+        "eu": "EU電子請求書",
+        "cn": "中国経費精算"
+      },
+      "filterAll": "すべて (5)",
+      "filterDuplicates": "重複 (1)",
+      "filterReview": "OCR (1)",
+      "patternLabel": "命名規則",
+      "sortLabel": "整理",
+      "sortValue": "年 / 月フォルダ",
+      "modeLabel": "モード",
+      "modeValue": "別フォルダへコピー",
+      "colPreview": "ファイル名プレビュー",
+      "colDate": "日付",
+      "colVendor": "取引先",
+      "colAmount": "金額",
+      "colStatus": "ステータス",
+      "statusPdf": "PDFテキスト",
+      "statusZugferd": "ZUGFeRD ✓",
+      "statusOfd": "OFD直読",
+      "statusDuplicate": "重複検出",
+      "statusOcr": "Vision OCR",
+      "tabCard": "請求書カード",
+      "tabExcel": "Excel (.xlsx)",
+      "tabA4": "A4印刷 (2面)",
+      "cardVerifiedBanner": "構造化電子インボイス · XMLとPDFの合計が一致",
+      "cardLocalBanner": "Mac上で100%ローカル解析済み",
+      "fieldDate": "日付",
+      "fieldVendor": "発行元",
+      "fieldAmount": "合計金額",
+      "fieldTax": "税額",
+      "fieldInvoiceNo": "請求書番号",
+      "fieldCategory": "カテゴリ",
+      "excelSummaryTitle": "Summary.xlsx · 通貨別 =SUM() 自動集計",
+      "excelColDate": "日付",
+      "excelColVendor": "取引先",
+      "excelColAmount": "金額",
+      "excelTotalUsd": "合計 (USD)",
+      "excelTotalEur": "合計 (EUR)",
+      "excelTotalCny": "合計 (CNY)",
+      "a4SheetLabel": "A4縦 · 1ページ2枚 · 余白自動トリミング",
+      "a4CutLine": "切り取り点線",
+      "a4Savings": "4ファイル → A4 2枚（用紙を50%節約）",
+      "footerSelected": "4件選択中 · 重複1件を自動除外",
+      "footerOffline": "100%オフライン",
+      "btnUndo": "元に戻す",
+      "btnExport": "Excel出力",
+      "btnApply": "4件に適用",
+      "appliedToast": "プレビュー完了！TidyTallyをダウンロードして自分のフォルダをローカル整理しましょう。"
+    },
+    "formats": {
+      "eyebrow": "3層ローカル解析エンジン",
+      "heading": "世界中の実務ドキュメントに対応",
+      "subtitle": "クラウドAPIを一切使わず、最も高速で正確な層から順にローカル解析します。",
+      "layers": [
+        {
+          "step": "Layer 01",
+          "speed": "< 10 ms · 100%正確",
+          "title": "構造化電子インボイス直読",
+          "desc": "EN 16931 XML（XRechnung、Peppol）、ZUGFeRD / Factur-X埋め込みPDF、中国OFD/XMLを直接読み込み、見やすい請求書カードとして表示します。"
+        },
+        {
+          "step": "Layer 02",
+          "speed": "< 100 ms · ネイティブPDFKit",
+          "title": "ベクターPDFテキスト抽出",
+          "desc": "macOS標準PDFKitでテキストと座標を抽出。各国の年月日順や通貨表記（1.234,56 € / $1,234.56）も正確に判別します。"
+        },
+        {
+          "step": "Layer 03",
+          "speed": "オンデバイス Apple Vision",
+          "title": "ローカルOCRフォールバック",
+          "desc": "スキャンPDFや撮影レシート（JPG、PNG、HEIC、TIFF）にはApple Vision高精度OCRを自動適用。英語・ドイツ語・フランス語・中国語に対応。"
+        }
+      ],
+      "regionsHeading": "実務の経理・確定申告フローに最適化",
+      "regions": [
+        {
+          "tag": "フリーランス · 個人事業主",
+          "title": "確定申告・経費精算の時短",
+          "desc": "雑多なPDF領収書やSaaS請求書を「日付_取引先_金額」に一括リネームし、会計ソフトや税理士へ渡せるExcel/CSVを即座に作成。"
+        },
+        {
+          "tag": "欧州電子インボイス",
+          "title": "ZUGFeRD / XRechnung / Factur-X対応",
+          "desc": "読みにくいXMLをカード表示し、ハイブリッドPDFとの金額一致を確認。PDF+XMLペアも自動で同期リネームします。"
+        },
+        {
+          "tag": "中国OFD/XML · A4印刷",
+          "title": "OFD直読＆A4まとめ印刷",
+          "desc": "中国の電子インボイスOFD/XMLをプラグイン不要で閲覧・整理し、重複経費を防ぎながらA4に2面・4面で切り取り線付き印刷。"
+        }
+      ]
+    },
+    "features": {
+      "eyebrow": "ネイティブmacOSの操作感",
+      "heading": "経理と確定申告を静かに片づける精密ツール",
+      "subtitle": "Apple Human Interface Guidelinesに沿った設計で、迷わず高速に処理できます。",
+      "items": [
+        {
+          "title": "トークン命名規則＆ペアファイル連動",
+          "desc": "日付・取引先・金額・通貨・カテゴリ・請求書番号を自由に組み合わせ。年/月フォルダ自動振り分けやPDF+XMLの同時リネームに対応。"
+        },
+        {
+          "title": "書式付きExcel (.xlsx) & UTF-8 CSV",
+          "desc": "通貨別 =SUM() 数式入りの見やすいExcelと、文字化けしないUTF-8 BOM付きCSVをワンクリック出力。"
+        },
+        {
+          "title": "A4 / US Letter まとめ印刷PDF",
+          "desc": "余白を自動カットし、1ページあたり2枚または4枚を切り取り点線付きでレイアウト。用紙を50〜75%削減。"
+        },
+        {
+          "title": "自動重複チェック",
+          "desc": "SHA-256ハッシュと請求書番号による完全重複、同日同額の重複候補を自動検出し、二重計上を未然に防ぎます。"
+        },
+        {
+          "title": "安全なコピーモード＆30回分の元に戻す",
+          "desc": "初期設定は元ファイルを変更しない「別フォルダへコピー」。上書きリネーム時も直近30バッチをローカル記録し、再起動後もワンクリックで復元可能。"
+        },
+        {
+          "title": "Swift 6ネイティブの軽快さ",
+          "desc": "Apple Silicon / Intel Mac（macOS 14+）対応。Electronの重さや常駐プロセスなしで数百件の請求書をスムーズに処理。"
+        }
+      ]
+    },
+    "privacy": {
+      "eyebrow": "検証可能なオフライン設計",
+      "heading": "財務データをクラウドに渡さない安心感",
+      "subtitle": "多くの領収書アプリは月額課金の上、取引先や金額の載ったPDFをクラウドに送信します。TidyTallyはmacOSサンドボックスレベルで外部通信を無効化しています。",
+      "sandboxTitle": "macOS サンドボックス＆プライバシーマニフェスト",
+      "sandboxCaption": "ビルド時にシステムレベルで保証 — Wi-Fiオフでも完全に動作",
+      "points": [
+        {
+          "title": "クラウド送信ゼロ",
+          "desc": "PDF・画像・XML・OFDはすべてMacのSSD内のみで完結します。"
+        },
+        {
+          "title": "アカウント・追跡ゼロ",
+          "desc": "ログイン不要。解析SDK、広告トラッカー、外部AI APIは一切含みません。"
+        },
+        {
+          "title": "Finder標準フォルダ管理",
+          "desc": "独自データベースに閉じ込めず、標準のFinderフォルダとしてそのまま残ります。"
+        }
+      ],
+      "compareTitle": "TidyTally vs クラウド領収書SaaS",
+      "compareTidy": "TidyTally",
+      "compareCloud": "クラウドSaaS",
+      "compareRows": [
+        {
+          "label": "データ保護",
+          "tidy": "100%オンデバイス",
+          "cloud": "外部サーバーへ送信"
+        },
+        {
+          "label": "料金形態",
+          "tidy": "買い切り永久",
+          "cloud": "月額1,500〜4,500円"
+        },
+        {
+          "label": "オフライン動作",
+          "tidy": "常時可能",
+          "cloud": "ネット接続必須"
+        },
+        {
+          "label": "アカウント登録",
+          "tidy": "不要",
+          "cloud": "登録必須"
+        },
+        {
+          "label": "ファイル保存先",
+          "tidy": "標準Finderフォルダ",
+          "cloud": "独自クラウド領域"
+        }
+      ]
+    },
+    "pricing": {
+      "eyebrow": "シンプルで誠実な価格",
+      "heading": "まずご自身の請求書でお試し。気に入れば買い切りで。",
+      "subtitle": "毎月のサブスクリプションやクレジットカード登録は一切不要です。",
+      "free": {
+        "badge": "無料ダウンロード",
+        "name": "無料プラン",
+        "price": "$0",
+        "period": "購入前にワークフロー全体を体験",
+        "features": [
+          "件数無制限のインポートと100%オフライン解析",
+          "PDF・スキャン・ZUGFeRD・XRechnung・OFD/XMLのフルプレビュー",
+          "自動重複チェックと項目インライン編集",
+          "実ファイル最大5件のリネーム・Excel出力・A4まとめ印刷",
+          "同梱サンプル請求書での無制限テスト"
+        ],
+        "cta": "Mac App Storeで無料ダウンロード"
+      },
+      "pro": {
+        "badge": "買い切り · サブスクなし",
+        "name": "TidyTally Pro — 買い切り版",
+        "price": "$19.99",
+        "period": "Mac App Store 1回限り購入 · 各国通貨対応",
+        "features": [
+          "無制限の一括リネームとフォルダ自動整理",
+          "無制限のExcel (.xlsx) & UTF-8 CSV集計出力",
+          "無制限のA4 / US Letter 2面・4面まとめ印刷",
+          "カスタム命名テンプレートの無制限保存",
+          "v1.x全アップデート永久無料 + Appleファミリー共有対応"
+        ],
+        "cta": "Mac App Storeで入手",
+        "note": "実際の価格はMac App Storeの各地域通貨で表示されます。StoreKit 2によるオフライン認証に対応。"
+      }
+    },
+    "faq": {
+      "eyebrow": "よくある質問",
+      "heading": "FAQ",
+      "items": [
+        {
+          "question": "本当に100%オフラインで動作しますか？",
+          "answer": "はい。TidyTallyはmacOSサンドボックスで外部へのネットワーク接続を無効化してビルドされています。解析・OCR・Excel作成・A4結合はすべてMac上で完結し、ネットワークを使うのはApple StoreKitでの購入・復元時のみです。"
+        },
+        {
+          "question": "どのファイル形式に対応していますか？",
+          "answer": "PDF（テキスト／スキャン）、JPG/JPEG、PNG、HEIC、TIFF、欧州電子インボイス（ZUGFeRD、Factur-X、XRechnung、Peppol XML）、中国電子インボイス（OFD、XML）に対応しています。"
+        },
+        {
+          "question": "無料版とPro買い切り版の違いは？",
+          "answer": "読み込み・解析・プレビュー・重複チェック・編集は無料でも無制限です。リネーム・Excel出力・A4印刷は実ファイル5件まで（サンプルは無制限）試せます。Pro買い切り版は1回の支払いで全機能の制限を永久に解除します。"
+        },
+        {
+          "question": "一括リネームを間違えた場合、元に戻せますか？",
+          "answer": "はい。初期設定は元のファイルを残すコピーモードです。上書きリネーム時でも直近30バッチのトランザクションログを保存するため、アプリ再起動後でもワンクリックで元に戻せます。"
+        },
+        {
+          "question": "ZUGFeRD / XRechnungやOFDファイルの中身を確認できますか？",
+          "answer": "はい。構造化XMLやOFDを数ミリ秒で読み込み、見やすい請求書カードとして表示・PDF保存できます。ハイブリッド請求書ではPDFとXMLの金額一致も自動検証します。"
+        },
+        {
+          "question": "複数のMacやファミリー共有で使えますか？",
+          "answer": "はい。同じApple Accountでサインインした複数のMacで「購入を復元」でき、Appleファミリー共有にも対応しています。"
+        }
+      ]
+    },
+    "cta": {
+      "badge": "確定申告・月次経理の頼れる相棒",
+      "heading": "散らかった請求書フォルダを、数秒で整然としたアーカイブへ",
+      "subtitle": "Mac App Storeから無料でダウンロード。アカウント不要・クラウド送信ゼロ・サブスクなし。",
+      "button": "Mac App Storeで無料ダウンロード",
+      "buttonAria": "Mac App StoreでTidyTallyを無料ダウンロード",
+      "requirements": "macOS 14.0 (Sonoma) 以降が必要 · Apple Silicon & Intel対応"
+    },
+    "footer": {
+      "brand": "TidyTally",
+      "tagline": "Mac向け100%オフライン請求書・領収書整理ツール",
+      "downloadLink": "Mac App Store",
+      "supportLink": "サポート",
+      "privacyLink": "プライバシーポリシー",
+      "termsLink": "利用規約",
+      "copyright": "© {year} <link>TinyKit</link>. All rights reserved."
+    }
   }
 }

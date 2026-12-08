@@ -445,7 +445,9 @@
     "rights": "Todos os direitos reservados.",
     "title": "TinyKit - Criando aplicativos minimalistas e práticos",
     "sleepFlow": "SleepFlow",
-    "sleepFlowDesc": "Ruído branco e sons ambientais para dormir melhor. Misture chuva, natureza e ruído branco, gere paisagens sonoras com IA e adormeça com um temporizador."
+    "sleepFlowDesc": "Ruído branco e sons ambientais para dormir melhor. Misture chuva, natureza e ruído branco, gere paisagens sonoras com IA e adormeça com um temporizador.",
+    "tidyTally": "TidyTally",
+    "tidyTallyDesc": "Organizador 100% offline de faturas PDF, recibos e faturas eletrônicas para Mac. Renomeie em lote, detecte duplicatas e exporte planilhas Excel ou PDFs em A4."
   },
   "Legal": {
     "languageNotice": "Este documento está disponível apenas em inglês.",
@@ -633,6 +635,313 @@
       "generatingLabel": "Gerando a sua paisagem sonora",
       "resultLabel": "O seu som personalizado",
       "note": "O SleepFlow Premium inclui 5 gerações com IA todos os meses."
+    }
+  },
+  "TidyTally": {
+    "meta": {
+      "title": "TidyTally — Renomeador Offline de Faturas PDF e Exportador Excel para Mac",
+      "description": "Transforme pastas bagunçadas de faturas PDF, recibos e faturas eletrônicas (ZUGFeRD, XRechnung, Factur-X, OFD/XML) em arquivos organizados, planilhas Excel e PDFs A4 — 100% offline no macOS.",
+      "ogTitle": "TidyTally — Organizador 100% Offline de Faturas PDF e Excel para Mac",
+      "ogDescription": "Renomeie em lote, detecte duplicatas, exporte Excel/CSV e monte folhas A4 localmente no Mac. Pagamento único sem assinatura.",
+      "ogImageAlt": "Ícone do TidyTally para macOS",
+      "twitterTitle": "TidyTally — Organizador Offline de Faturas PDF e Recibos para Mac",
+      "twitterDescription": "Faturas PDF bagunçadas entram. Arquivos limpos e Excel fiscal saem — 100% offline no Mac.",
+      "jsonLdDescription": "Utilitário macOS 100% offline para renomear em lote faturas PDF, recibos e e-faturas, detectar duplicatas, exportar Excel/CSV e gerar PDFs A4/Carta."
+    },
+    "breadcrumb": {
+      "home": "TinyKit",
+      "product": "TidyTally"
+    },
+    "page": {
+      "skipToContent": "Pular para o conteúdo principal"
+    },
+    "nav": {
+      "brand": "TidyTally",
+      "logoAlt": "Ícone do TidyTally",
+      "badge": "macOS 14+",
+      "demo": "Prévia",
+      "formats": "Formatos",
+      "features": "Recursos",
+      "privacy": "Privacidade",
+      "pricing": "Preços",
+      "faq": "FAQ",
+      "download": "Baixar grátis",
+      "downloadNow": "Baixar grátis na Mac App Store",
+      "downloadAria": "Baixar TidyTally grátis na Mac App Store",
+      "openMenu": "Abrir menu",
+      "closeMenu": "Fechar menu"
+    },
+    "hero": {
+      "eyebrow": "100% Offline · Nativo macOS 14+ · Sem Assinaturas",
+      "titleLine1": "Faturas PDF bagunçadas entram.",
+      "titleLine2": "Arquivos limpos e Excel fiscal saem.",
+      "subtitle": "Arraste uma pasta de faturas ou recibos. O TidyTally lê ZUGFeRD, XRechnung, Factur-X, OFD/XML e PDFs digitalizados localmente no seu Mac — renomeando em lote, detectando duplicatas e exportando Excel ou folhas A4 em segundos.",
+      "ctaPrimary": "Baixar grátis na Mac App Store",
+      "ctaPrimaryAria": "Baixar TidyTally grátis na Mac App Store",
+      "ctaSecondary": "Testar prévia interativa",
+      "trust1": "Seus arquivos nunca saem do Mac",
+      "trust2": "Teste 5 documentos reais grátis",
+      "trust3": "Pagamento único · Sem assinatura"
+    },
+    "demo": {
+      "interactiveHint": "Prévia interativa — alterne modelos, clique em qualquer linha ou veja a saída Excel e A4",
+      "presetLabel": "Modelo",
+      "presets": {
+        "tax": "Impostos e Recibos",
+        "eu": "E-Fatura UE",
+        "cn": "Reembolso CN"
+      },
+      "filterAll": "Todos (5)",
+      "filterDuplicates": "Duplicatas (1)",
+      "filterReview": "OCR (1)",
+      "patternLabel": "Padrão",
+      "sortLabel": "Arquivar",
+      "sortValue": "Por Ano / Mês",
+      "modeLabel": "Modo",
+      "modeValue": "Copiar para pasta",
+      "colPreview": "Prévia do nome",
+      "colDate": "Data",
+      "colVendor": "Fornecedor",
+      "colAmount": "Valor",
+      "colStatus": "Status",
+      "statusPdf": "Texto PDF",
+      "statusZugferd": "ZUGFeRD ✓",
+      "statusOfd": "OFD Direto",
+      "statusDuplicate": "Duplicata",
+      "statusOcr": "Vision OCR",
+      "tabCard": "Cartão fatura",
+      "tabExcel": "Excel (.xlsx)",
+      "tabA4": "A4 (2/página)",
+      "cardVerifiedBanner": "E-Fatura estruturada · Totais XML e PDF conferem",
+      "cardLocalBanner": "Analisado 100% localmente no seu Mac",
+      "fieldDate": "Data",
+      "fieldVendor": "Fornecedor",
+      "fieldAmount": "Total",
+      "fieldTax": "Imposto",
+      "fieldInvoiceNo": "N.º Fatura",
+      "fieldCategory": "Categoria",
+      "excelSummaryTitle": "Resumo.xlsx · =SUM() por moeda",
+      "excelColDate": "Data",
+      "excelColVendor": "Fornecedor",
+      "excelColAmount": "Valor",
+      "excelTotalUsd": "Total (USD)",
+      "excelTotalEur": "Total (EUR)",
+      "excelTotalCny": "Total (CNY)",
+      "a4SheetLabel": "A4 Retrato · 2 por página · Margens recortadas",
+      "a4CutLine": "Linha de corte",
+      "a4Savings": "4 documentos → 2 folhas A4 (50% menos papel)",
+      "footerSelected": "4 selecionados · 1 duplicata desmarcada",
+      "footerOffline": "100% Offline",
+      "btnUndo": "Desfazer",
+      "btnExport": "Exportar Excel",
+      "btnApply": "Aplicar a 4 arquivos",
+      "appliedToast": "Prévia concluída! Baixe o TidyTally para organizar suas próprias pastas localmente."
+    },
+    "formats": {
+      "eyebrow": "Motor Local em 3 Camadas",
+      "heading": "Feito para faturas reais ao redor do mundo",
+      "subtitle": "Um pipeline local em três níveis que entrega a máxima precisão sem jamais enviar arquivos à nuvem.",
+      "layers": [
+        {
+          "step": "Camada 01",
+          "speed": "< 10 ms · 100% Exato",
+          "title": "Faturas Eletrônicas Estruturadas",
+          "desc": "Lê XML EN 16931 (XRechnung, Peppol), PDFs ZUGFeRD / Factur-X e OFD/XML diretamente, renderizando cartões legíveis prontos para salvar em PDF."
+        },
+        {
+          "step": "Camada 02",
+          "speed": "< 100 ms · PDFKit Nativo",
+          "title": "Texto PDF Vetorial",
+          "desc": "Extrai texto e coordenadas nativamente via macOS PDFKit, reconhecendo formatos internacionais de datas e valores."
+        },
+        {
+          "step": "Camada 03",
+          "speed": "Apple Vision no Dispositivo",
+          "title": "OCR Local Automático",
+          "desc": "Usa o OCR local de alta precisão do Apple Vision para PDFs digitalizados e fotos de recibos (JPG, PNG, HEIC, TIFF)."
+        }
+      ],
+      "regionsHeading": "Feito para a sua rotina fiscal",
+      "regions": [
+        {
+          "tag": "Freelancers · Autônomos",
+          "title": "Contabilidade sem bagunça",
+          "desc": "Padronize recibos PDF e faturas SaaS em segundos e exporte Excel ou CSV pronto para seu contador."
+        },
+        {
+          "tag": "Europa · EN 16931",
+          "title": "Faturas eletrônicas europeias",
+          "desc": "Visualize XML XRechnung, confira totais ZUGFeRD e Factur-X e mantenha pares .pdf + .xml sincronizados."
+        },
+        {
+          "tag": "OFD/XML · Impressão A4",
+          "title": "OFD nativo e montagem A4",
+          "desc": "Leia OFD/XML sem plugins, bloqueie reembolsos duplicados e imprima 2 ou 4 recibos por folha A4 com guias de corte."
+        }
+      ]
+    },
+    "features": {
+      "eyebrow": "Qualidade Nativa macOS",
+      "heading": "Precisão para fechar contas e impostos com calma",
+      "subtitle": "Projetado seguindo as Apple Human Interface Guidelines — leve, rápido e direto ao ponto.",
+      "items": [
+        {
+          "title": "Renomeação por tokens e pares",
+          "desc": "Combine Data, Fornecedor, Valor, Moeda, Categoria e N.º da fatura. Organize por Ano/Mês mantendo pares .pdf + .xml/.ofd juntos."
+        },
+        {
+          "title": "Excel (.xlsx) formatado e CSV UTF-8",
+          "desc": "Exporte planilhas .xlsx reais com fórmulas =SUM() por moeda, colunas personalizáveis e CSV sem acentos quebrados."
+        },
+        {
+          "title": "Impressão A4 e Carta agrupada",
+          "desc": "Recorta bordas brancas automaticamente e organiza 2 ou 4 recibos por página com linhas de corte, economizando até 75% de papel."
+        },
+        {
+          "title": "Detecção automática de duplicatas",
+          "desc": "Identifica duplicatas exatas por SHA-256 ou número da fatura e suspeitas com mesma data e valor."
+        },
+        {
+          "title": "Cópia segura e Desfazer (30 lotes)",
+          "desc": "Por padrão copia para uma nova pasta sem alterar originais, com histórico local de 30 lotes para desfazer com um clique."
+        },
+        {
+          "title": "Rapidez nativa em Swift 6",
+          "desc": "Binário universal Apple Silicon e Intel (macOS 14+), sem peso de Electron nem banco de dados fechado."
+        }
+      ]
+    },
+    "privacy": {
+      "eyebrow": "Arquitetura Offline Verificável",
+      "heading": "Seus documentos financeiros ficam só no seu Mac",
+      "subtitle": "Muitos apps cobram mensalidade e enviam suas faturas para servidores externos. O TidyTally desativa conexões de saída no próprio sandbox do macOS.",
+      "sandboxTitle": "Sandbox macOS e Manifesto de Privacidade",
+      "sandboxCaption": "Garantias em tempo de compilação — funciona até sem Wi-Fi",
+      "points": [
+        {
+          "title": "Zero envio à nuvem",
+          "desc": "Cada PDF, imagem, XML e OFD permanece estritamente no seu SSD."
+        },
+        {
+          "title": "Zero contas ou rastreamento",
+          "desc": "Sem login, sem SDKs de análise e sem APIs remotas de IA."
+        },
+        {
+          "title": "Pastas nativas do Finder",
+          "desc": "Seus arquivos ficam organizados direto no Finder, sob seu controle total."
+        }
+      ],
+      "compareTitle": "TidyTally vs. SaaS na Nuvem",
+      "compareTidy": "TidyTally",
+      "compareCloud": "Ferramentas Cloud",
+      "compareRows": [
+        {
+          "label": "Privacidade",
+          "tidy": "100% No Mac",
+          "cloud": "Enviado a servidores"
+        },
+        {
+          "label": "Preço",
+          "tidy": "Pagamento único",
+          "cloud": "$10–$30 / mês"
+        },
+        {
+          "label": "Uso offline",
+          "tidy": "Sempre",
+          "cloud": "Exige internet"
+        },
+        {
+          "label": "Conta obrigatória",
+          "tidy": "Nenhuma",
+          "cloud": "Cadastro obrigatório"
+        },
+        {
+          "label": "Armazenamento",
+          "tidy": "Pastas do Finder",
+          "cloud": "Cofre proprietário"
+        }
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Preço Simples e Transparente",
+      "heading": "Teste nas suas faturas. Pague uma vez para sempre.",
+      "subtitle": "Sem mensalidades, sem pegadinhas de teste com cartão.",
+      "free": {
+        "badge": "Download Grátis",
+        "name": "Plano Gratuito",
+        "price": "$0",
+        "period": "Experimente o fluxo completo antes de comprar",
+        "features": [
+          "Importação e análise offline ilimitadas",
+          "Prévia completa de PDF, digitalizações, ZUGFeRD, XRechnung e OFD/XML",
+          "Detecção automática de duplicatas e edição inline",
+          "Até 5 documentos reais para renomear, exportar Excel ou imprimir A4",
+          "Testes ilimitados com faturas de exemplo incluídas"
+        ],
+        "cta": "Baixar grátis na Mac App Store"
+      },
+      "pro": {
+        "badge": "Pagamento Único · Sem Assinatura",
+        "name": "TidyTally Pro — Vitalício",
+        "price": "$19.99",
+        "period": "Compra única na Mac App Store · Preço regional",
+        "features": [
+          "Renomeação em lote e arquivamento automático ilimitados",
+          "Exportações ilimitadas de Excel (.xlsx) e CSV",
+          "Impressão agrupada A4 / Carta 2-up e 4-up ilimitada",
+          "Salve modelos personalizados ilimitados",
+          "Todas as atualizações v1.x + Compartilhamento Familiar Apple"
+        ],
+        "cta": "Obter TidyTally na Mac App Store",
+        "note": "O preço exato aparece na sua moeda local na Mac App Store. Verificação offline via StoreKit 2."
+      }
+    },
+    "faq": {
+      "eyebrow": "Perguntas e Respostas",
+      "heading": "Perguntas frequentes",
+      "items": [
+        {
+          "question": "O TidyTally é realmente 100% offline?",
+          "answer": "Sim. Ele roda no sandbox do macOS com conexões de rede de saída desativadas. Toda análise, OCR e exportação acontece localmente no Mac."
+        },
+        {
+          "question": "Quais formatos são suportados?",
+          "answer": "PDF (vetorial e digitalizado), JPG/JPEG, PNG, HEIC, TIFF, faturas eletrônicas europeias (ZUGFeRD, Factur-X, XRechnung, Peppol XML) e faturas chinesas OFD/XML."
+        },
+        {
+          "question": "Qual a diferença entre o plano Gratuito e o Pro Vitalício?",
+          "answer": "Importar, analisar, visualizar e editar são ilimitados gratuitamente. As ações de saída funcionam em até 5 documentos reais (e exemplos ilimitados). O Pro Vitalício libera tudo com um único pagamento."
+        },
+        {
+          "question": "Posso desfazer uma renomeação em lote?",
+          "answer": "Sim. O padrão copia para uma nova pasta sem alterar originais, e até no modo no local há um registro local dos últimos 30 lotes para desfazer com um clique."
+        },
+        {
+          "question": "Ele abre ZUGFeRD, XRechnung e OFD?",
+          "answer": "Sim. Lê XML e OFD em milissegundos, exibe cartões visuais exportáveis em PDF e confere totais entre XML e PDF."
+        },
+        {
+          "question": "Suporta Compartilhamento Familiar e vários Macs?",
+          "answer": "Sim. Uma única compra funciona em todos os seus Macs via Restaurar Compras e suporta Compartilhamento Familiar da Apple."
+        }
+      ]
+    },
+    "cta": {
+      "badge": "Pronto para impostos e prestação de contas",
+      "heading": "Transforme pastas caóticas em arquivos organizados",
+      "subtitle": "Baixe o TidyTally grátis na Mac App Store. Sem conta, sem nuvem, sem assinatura.",
+      "button": "Baixar grátis na Mac App Store",
+      "buttonAria": "Baixar TidyTally grátis na Mac App Store",
+      "requirements": "Requer macOS 14.0 (Sonoma) ou posterior · Apple Silicon e Intel"
+    },
+    "footer": {
+      "brand": "TidyTally",
+      "tagline": "Organizador 100% offline de faturas e recibos para Mac",
+      "downloadLink": "Mac App Store",
+      "supportLink": "Suporte",
+      "privacyLink": "Privacidade",
+      "termsLink": "Termos de Uso",
+      "copyright": "© {year} <link>TinyKit</link>. Todos os direitos reservados."
     }
   }
 }

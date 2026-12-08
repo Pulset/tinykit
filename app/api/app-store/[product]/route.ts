@@ -1,20 +1,29 @@
 import { NextResponse } from 'next/server';
 
-const appIds = {
+const appIds: Record<string, string> = {
   'file-sortify': '6754158420',
   'ai-hairstyle-studio': '6756533779',
   sleepflow: '6777714786',
-} as const;
+  // TODO: Fill in TidyTally's Mac App Store App ID once published
+  tidytally: '',
+};
 
 export async function GET(
   request: Request,
   { params }: { params: Promise<{ product: string }> },
 ) {
   const { product } = await params;
-  const appId = appIds[product as keyof typeof appIds];
 
-  if (!appId) {
+  if (!(product in appIds)) {
     return new Response('App not found', { status: 404 });
+  }
+
+  const appId = appIds[product];
+  if (!appId) {
+    const fallbackUrl = new URL(`/${product}#pricing`, request.url);
+    const response = NextResponse.redirect(fallbackUrl, 307);
+    response.headers.set('Cache-Control', 'private, no-store');
+    return response;
   }
 
   const country = request.headers.get('x-vercel-ip-country')?.toLowerCase();

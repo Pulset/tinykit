@@ -445,7 +445,9 @@
     "rights": "Alle Rechte vorbehalten.",
     "sleepFlow": "SleepFlow",
     "sleepFlowDesc": "White Noise und Ambient-Sounds für besseren Schlaf. Mische Regen, Natur und White Noise, erzeuge individuelle KI-Soundscapes und schlafe mit einem Sleep-Timer ein.",
-    "title": "TinyKit - Entwicklung minimalistischer und praktischer Apps"
+    "title": "TinyKit - Entwicklung minimalistischer und praktischer Apps",
+    "tidyTally": "TidyTally",
+    "tidyTallyDesc": "100 % Offline-Tool für Mac zum Umbenennen und Auswerten von PDF-Belegen & E-Rechnungen (ZUGFeRD, XRechnung, Factur-X) mit Duplikaterkennung, Excel-Export und A4-Sammeldruck."
   },
   "Legal": {
     "languageNotice": "Dieses Dokument ist nur auf Englisch verfügbar.",
@@ -634,5 +636,312 @@
     },
     "productCategory": "Mac-Nutzsoftware",
     "websiteDescription": "Produktivitäts-Apps für Mac-Nutzer:innen"
+  },
+  "TidyTally": {
+    "meta": {
+      "title": "TidyTally — Offline E-Rechnung Viewer, PDF-Belege Umbenennen & Excel für Mac",
+      "description": "Benennen Sie PDF-Belege, Quittungen und E-Rechnungen (ZUGFeRD, XRechnung, Factur-X, OFD/XML) 100 % offline auf dem Mac um, erkennen Sie Duplikate und exportieren Sie fertige Excel-Tabellen für den Steuerberater.",
+      "ogTitle": "TidyTally — 100 % Offline E-Rechnung & Beleg-Organizer für Mac",
+      "ogDescription": "ZUGFeRD & XRechnung lesen, PDF-Rechnungen automatisch umbenennen, Duplikate abfangen und Excel/CSV oder A4-Sammeldruck offline erstellen. Einmalkauf ohne Abo.",
+      "ogImageAlt": "TidyTally macOS App-Symbol — Offline E-Rechnung & Beleg-Tool",
+      "twitterTitle": "TidyTally — Offline E-Rechnung & PDF-Belege Umbenennen für Mac",
+      "twitterDescription": "Ungeordnete PDF-Belege rein. Saubere Dateinamen & Excel-Liste raus — 100 % offline auf dem Mac. Einmalkauf ohne Abo.",
+      "jsonLdDescription": "100 % Offline-macOS-App zum Stapel-Umbenennen von PDF-Rechnungen, Belegen und E-Rechnungen (ZUGFeRD, XRechnung, Factur-X, OFD/XML) mit Duplikaterkennung, Excel/CSV-Export und A4-Sammeldruck."
+    },
+    "breadcrumb": {
+      "home": "TinyKit",
+      "product": "TidyTally"
+    },
+    "page": {
+      "skipToContent": "Zum Hauptinhalt springen"
+    },
+    "nav": {
+      "brand": "TidyTally",
+      "logoAlt": "TidyTally App-Symbol",
+      "badge": "macOS 14+",
+      "demo": "Arbeitsbereich",
+      "formats": "Formate",
+      "features": "Funktionen",
+      "privacy": "Datenschutz",
+      "pricing": "Preise",
+      "faq": "FAQ",
+      "download": "Kostenlos laden",
+      "downloadNow": "Kostenlos im Mac App Store",
+      "downloadAria": "TidyTally kostenlos im Mac App Store laden",
+      "openMenu": "Menü öffnen",
+      "closeMenu": "Menü schließen"
+    },
+    "hero": {
+      "eyebrow": "100 % Offline · Nativ für macOS 14+ · Kein Abo",
+      "titleLine1": "Beleg-Chaos rein.",
+      "titleLine2": "Saubere Dateien & Steuer-Excel raus.",
+      "subtitle": "Ziehen Sie Ihren Belegordner hinein: TidyTally liest ZUGFeRD, XRechnung, Factur-X, gescannte PDFs und Quittungen direkt auf Ihrem Mac — benennt Stapel automatisch um, erkennt Duplikate und exportiert Excel-Listen oder A4-Sammeldrucke in Sekunden.",
+      "ctaPrimary": "Kostenlos im Mac App Store laden",
+      "ctaPrimaryAria": "TidyTally kostenlos im Mac App Store laden",
+      "ctaSecondary": "Interaktive Vorschau",
+      "trust1": "Dateien verlassen nie Ihren Mac",
+      "trust2": "5 echte Belege kostenlos testen",
+      "trust3": "Einmalkauf · Kein Abo"
+    },
+    "demo": {
+      "interactiveHint": "Interaktive Vorschau — Vorlagen wechseln, eine Zeile anklicken oder Excel- & A4-Ausgabe prüfen",
+      "presetLabel": "Vorlage",
+      "presets": {
+        "tax": "Steuer & Belege",
+        "eu": "EU E-Rechnung",
+        "cn": "China Spesen"
+      },
+      "filterAll": "Alle (5)",
+      "filterDuplicates": "Duplikate (1)",
+      "filterReview": "OCR (1)",
+      "patternLabel": "Muster",
+      "sortLabel": "Archiv",
+      "sortValue": "Nach Jahr / Monat",
+      "modeLabel": "Modus",
+      "modeValue": "In Ordner kopieren",
+      "colPreview": "Dateinamen-Vorschau",
+      "colDate": "Datum",
+      "colVendor": "Anbieter",
+      "colAmount": "Betrag",
+      "colStatus": "Status",
+      "statusPdf": "PDF-Text",
+      "statusZugferd": "ZUGFeRD ✓",
+      "statusOfd": "OFD Direkt",
+      "statusDuplicate": "Duplikat",
+      "statusOcr": "Vision OCR",
+      "tabCard": "Belegkarte",
+      "tabExcel": "Excel (.xlsx)",
+      "tabA4": "A4-Druck (2/Seite)",
+      "cardVerifiedBanner": "Strukturierte E-Rechnung · XML- & PDF-Summen stimmen überein",
+      "cardLocalBanner": "100 % lokal auf Ihrem Mac analysiert",
+      "fieldDate": "Datum",
+      "fieldVendor": "Aussteller",
+      "fieldAmount": "Gesamtbetrag",
+      "fieldTax": "MwSt.",
+      "fieldInvoiceNo": "Rechnungsnr.",
+      "fieldCategory": "Kategorie",
+      "excelSummaryTitle": "Uebersicht.xlsx · Summen pro Währung =SUM()",
+      "excelColDate": "Datum",
+      "excelColVendor": "Anbieter",
+      "excelColAmount": "Betrag",
+      "excelTotalUsd": "Summe (USD)",
+      "excelTotalEur": "Summe (EUR)",
+      "excelTotalCny": "Summe (CNY)",
+      "a4SheetLabel": "A4 Hochformat · 2 pro Seite · Ränder beschnitten",
+      "a4CutLine": "Schnittlinie",
+      "a4Savings": "4 Belege → 2 A4-Seiten (50 % Papier gespart)",
+      "footerSelected": "4 ausgewählt · 1 Duplikat abgewählt",
+      "footerOffline": "100 % Offline",
+      "btnUndo": "Widerrufen",
+      "btnExport": "Excel-Export",
+      "btnApply": "Auf 4 Dateien anwenden",
+      "appliedToast": "Vorschau bereit! Laden Sie TidyTally für Ihre eigenen Belegordner."
+    },
+    "formats": {
+      "eyebrow": "3-Stufen-Offline-Engine",
+      "heading": "Gemacht für echte Rechnungen weltweit",
+      "subtitle": "TidyTally nutzt eine dreistufige lokale Pipeline und stoppt bei der präzisesten Stufe — ganz ohne Cloud-KI.",
+      "layers": [
+        {
+          "step": "Stufe 01",
+          "speed": "< 10 ms · 100 % Exakt",
+          "title": "Strukturierte E-Rechnungen",
+          "desc": "Liest EN-16931-XML (XRechnung, Peppol), eingebettete ZUGFeRD- / Factur-X-PDFs und OFD/XML direkt aus und stellt unlesbares XML als klare Belegkarte dar."
+        },
+        {
+          "step": "Stufe 02",
+          "speed": "< 100 ms · Natives PDFKit",
+          "title": "PDF-Vektortext",
+          "desc": "Extrahiert Text und Koordinaten nativ über macOS PDFKit — inklusive sauberer Erkennung von TT.MM.JJJJ und Dezimalkommas (1.234,56 €)."
+        },
+        {
+          "step": "Stufe 03",
+          "speed": "Apple Vision On-Device",
+          "title": "Lokale OCR-Erkennung",
+          "desc": "Für Scans und abfotografierte Quittungen (JPG, PNG, HEIC, TIFF) greift automatisch die hochpräzise lokale Apple Vision OCR auf Deutsch, Englisch, Französisch und Chinesisch."
+        }
+      ],
+      "regionsHeading": "Passend zu Ihrem Buchhaltungs-Workflow",
+      "regions": [
+        {
+          "tag": "DE · AT · CH · EU",
+          "title": "Bereit für die E-Rechnungspflicht",
+          "desc": "XRechnung-XML lesbar anzeigen, ZUGFeRD- & Factur-X-Summen gegen das PDF abgleichen, Begleitdateien (.pdf + .xml) synchron umbenennen und sauber an den Steuerberater übergeben."
+        },
+        {
+          "tag": "US · UK · Freelancer",
+          "title": "Freiberufler & Solopreneure",
+          "desc": "Verwandeln Sie verstreute SaaS-Rechnungen und Belege in einheitliche Dateinamen samt Excel- oder UTF-8-CSV-Export mit Semikolon-Trennzeichen."
+        },
+        {
+          "tag": "CN · Spesen & Druck",
+          "title": "OFD / XML & A4-Sammeldruck",
+          "desc": "Chinesische OFD/XML-Rechnungen direkt lesen, doppelte Einreichungen abfangen und 2 oder 4 Belege automatisch zugeschnitten auf eine A4-Seite drucken."
+        }
+      ]
+    },
+    "features": {
+      "eyebrow": "Natives macOS-Handwerk",
+      "heading": "Präzisionswerkzeuge für stressfreie Belegvorbereitung",
+      "subtitle": "Strikt nach Apple Human Interface Guidelines gestaltet — schnell, aufgeräumt und sofort verständlich.",
+      "items": [
+        {
+          "title": "Token-Umbenennung & Begleitdateien",
+          "desc": "Kombinieren Sie Datum, Anbieter, Betrag, Währung, Kategorie und Rechnungsnummer. Archivieren Sie nach Jahr/Monat und halten Sie .pdf + .xml-Paare stets zusammen."
+        },
+        {
+          "title": "Formatierte Excel- (.xlsx) & CSV-Listen",
+          "desc": "Echte .xlsx-Tabellen mit währungsgruppierten =SUM()-Formeln, frei wählbaren Spalten und lokalisiertem Semikolon- oder Komma-CSV."
+        },
+        {
+          "title": "A4 & US Letter Sammeldruck",
+          "desc": "Weißränder automatisch beschneiden und 2 oder 4 Belege mit gestrichelten Schnittlinien pro Seite anordnen — spart bis zu 75 % Papier."
+        },
+        {
+          "title": "Automatische Duplikaterkennung",
+          "desc": "Erkennt identische Dateien per SHA-256 oder Rechnungsnummer sowie Verdachtsfälle mit gleichem Datum & Betrag und wählt Duplikate automatisch ab."
+        },
+        {
+          "title": "Sicherer Kopiermodus & 30-Batch-Undo",
+          "desc": "Standardmäßig werden Originale nicht verändert (In Ordner kopieren). Selbst beim Umbenennen am Originalort bleibt jeder der letzten 30 Läufe mit einem Klick rückgängig machbar."
+        },
+        {
+          "title": "Blitzschnell in nativem Swift 6",
+          "desc": "Universal-App für Apple Silicon & Intel (macOS 14+). Kein Electron-Ballast, keine Hintergrunddienste, keine proprietäre Datenbank."
+        }
+      ]
+    },
+    "privacy": {
+      "eyebrow": "Nachweisbare Offline-Architektur",
+      "heading": "Ihre Finanzbelege gehören auf Ihren Mac — nicht in die Cloud",
+      "subtitle": "Viele Beleg-Apps verlangen monatliche Gebühren und laden Rechnungen, Kunden- und Steuerdaten auf fremde Server. TidyTally deaktiviert ausgehende Netzwerkverbindungen direkt in der macOS-Sandbox.",
+      "sandboxTitle": "macOS App-Sandbox & Datenschutz-Manifest",
+      "sandboxCaption": "Auf Systemebene garantiert — auch bei deaktiviertem WLAN voll funktionsfähig",
+      "points": [
+        {
+          "title": "Kein Cloud-Upload",
+          "desc": "Jede PDF-, Bild-, XML- und OFD-Datei bleibt ausschließlich lokal auf Ihrer SSD."
+        },
+        {
+          "title": "Kein Konto · Kein Tracking",
+          "desc": "Keine Registrierung, keine Analyse-SDKs, keine Telemetrie und keine externen KI-APIs."
+        },
+        {
+          "title": "Standard-Finder-Ordner",
+          "desc": "Keine proprietäre Datenbank. Ihre umbenannten Belege liegen ganz normal im Finder."
+        }
+      ],
+      "compareTitle": "TidyTally vs. Cloud-Beleg-Abo",
+      "compareTidy": "TidyTally",
+      "compareCloud": "Cloud-SaaS-Tools",
+      "compareRows": [
+        {
+          "label": "Datenschutz",
+          "tidy": "100 % Lokal",
+          "cloud": "Upload auf Server"
+        },
+        {
+          "label": "Preismodell",
+          "tidy": "Einmalkauf",
+          "cloud": "10–30 € / Monat"
+        },
+        {
+          "label": "Offline nutzbar",
+          "tidy": "Immer",
+          "cloud": "Internet erforderlich"
+        },
+        {
+          "label": "Benutzerkonto",
+          "tidy": "Keines nötig",
+          "cloud": "Registrierungspflicht"
+        },
+        {
+          "label": "Dateispeicherung",
+          "tidy": "Normale Finder-Ordner",
+          "cloud": "Proprietärer Tresor"
+        }
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Einfache, faire Preise",
+      "heading": "Mit eigenen Belegen testen. Einmal kaufen, dauerhaft nutzen.",
+      "subtitle": "Keine laufenden Abos, keine Kreditkarten-Fallen, keine Cloud-Pakete.",
+      "free": {
+        "badge": "Kostenloser Download",
+        "name": "Kostenlos",
+        "price": "0 €",
+        "period": "Kompletten Ablauf risikofrei prüfen",
+        "features": [
+          "Unbegrenzt Dateien importieren & offline analysieren",
+          "Volle Vorschau für PDF, Scans, ZUGFeRD, XRechnung & OFD/XML",
+          "Automatische Duplikaterkennung & manuelle Korrektur",
+          "Bis zu 5 echte Belege umbenennen, exportieren oder drucken",
+          "Unbegrenztes Ausprobieren mit Beispieldateien"
+        ],
+        "cta": "Kostenlos im Mac App Store laden"
+      },
+      "pro": {
+        "badge": "Einmalkauf · Kein Abo",
+        "name": "TidyTally Pro — Lebenslang",
+        "price": "19,99 €",
+        "period": "Einmaliger Mac App Store Kauf · Regionale Preise",
+        "features": [
+          "Unbegrenztes Stapel-Umbenennen & Ordner-Archivierung",
+          "Unbegrenzter Excel- (.xlsx) & CSV-Steuerexport",
+          "Unbegrenzter 2-up & 4-up A4 / US Letter Sammeldruck",
+          "Eigene Umbenennungsvorlagen speichern",
+          "Alle v1.x-Updates inklusive + Apple Familienfreigabe"
+        ],
+        "cta": "TidyTally im Mac App Store holen",
+        "note": "Maßgeblich ist der im Mac App Store angezeigte Preis Ihrer Region (z. B. 19,99 € EU / $19.99 US). Offline-Verifizierung über StoreKit 2."
+      }
+    },
+    "faq": {
+      "eyebrow": "Fragen & Antworten",
+      "heading": "Häufig gestellte Fragen",
+      "items": [
+        {
+          "question": "Arbeitet TidyTally wirklich zu 100 % offline?",
+          "answer": "Ja. TidyTally läuft in der macOS App-Sandbox mit deaktivierten ausgehenden Netzwerkverbindungen. XML/OFD-Parsing, PDFKit, Apple Vision OCR, Excel/CSV-Export und A4-Sammeldruck laufen vollständig lokal. Nur für Kauf oder Wiederherstellung von Pro kommuniziert macOS über StoreKit mit Apple."
+        },
+        {
+          "question": "Welche Beleg- und E-Rechnungsformate werden unterstützt?",
+          "answer": "PDF (Vektor & Scan), JPG/JPEG, PNG, HEIC, TIFF, europäische E-Rechnungen nach EN 16931 (ZUGFeRD, Factur-X, XRechnung, Peppol UBL/CII XML) sowie chinesische OFD/XML-Rechnungen. Zusammengehörige PDF- und XML-Dateien werden automatisch gemeinsam umbenannt."
+        },
+        {
+          "question": "Wie unterscheidet sich die kostenlose Version von Pro?",
+          "answer": "Import, Analyse, Vorschau, Duplikatsprüfung und Bearbeiten sind kostenlos unbegrenzt. Ausgabeaktionen (Umbenennen, Excel/CSV-Export, Sammeldruck) sind für bis zu 5 echte Dokumente sowie unbegrenzt für Beispieldateien enthalten. Pro schaltet alles per Einmalkauf dauerhaft frei."
+        },
+        {
+          "question": "Kann ich eine Stapel-Umbenennung rückgängig machen?",
+          "answer": "Ja. Standardmäßig kopiert TidyTally Dateien in einen neuen Zielordner, sodass Originale unangetastet bleiben. Auch beim direkten Umbenennen protokolliert ein absturzsicheres Journal die letzten 30 Durchläufe für 1-Klick-Undo über Neustarts hinweg."
+        },
+        {
+          "question": "Kann TidyTally ZUGFeRD und XRechnung sichtbar machen?",
+          "answer": "Ja. Strukturierte XML-Dateien werden in Millisekunden ausgelesen, als übersichtliche Belegkarte dargestellt (inkl. Export als lesbares PDF) und bei ZUGFeRD/Factur-X-Hybriddateien auf übereinstimmende Summen geprüft."
+        },
+        {
+          "question": "Wird Apple Familienfreigabe unterstützt?",
+          "answer": "Ja. Ihr Einmalkauf gilt über „Käufe wiederherstellen“ auf allen Ihren Macs mit derselben Apple-ID und unterstützt Apple Familienfreigabe."
+        }
+      ]
+    },
+    "cta": {
+      "badge": "Bereit für Steuererklärung & Monatsabschluss",
+      "heading": "Aus Beleg-Chaos wird ein ruhiges, sauberes Archiv",
+      "subtitle": "Laden Sie TidyTally kostenlos im Mac App Store. Kein Konto, keine Cloud, kein Abo.",
+      "button": "Kostenlos im Mac App Store laden",
+      "buttonAria": "TidyTally kostenlos im Mac App Store laden",
+      "requirements": "Erfordert macOS 14.0 (Sonoma) oder neuer · Apple Silicon & Intel"
+    },
+    "footer": {
+      "brand": "TidyTally",
+      "tagline": "100 % Offline-Beleg- & E-Rechnungs-Organizer für Mac",
+      "downloadLink": "Mac App Store",
+      "supportLink": "Support",
+      "privacyLink": "Datenschutz",
+      "termsLink": "Nutzungsbedingungen",
+      "copyright": "© {year} <link>TinyKit</link>. Alle Rechte vorbehalten."
+    }
   }
 }

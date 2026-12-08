@@ -1,0 +1,104 @@
+/* Scoped visual system for the TidyTally landing page.
+   Aesthetic: Dieter Rams Functionalist + Apple macOS Precision Stationery. */
+
+.tt-page {
+  --tt-bg: #f8f9fb;
+  --tt-surface: #ffffff;
+  --tt-surface-low: #f5f5f7;
+  --tt-surface-muted: #f1f3f6;
+  --tt-border: #e2e4e9;
+  --tt-border-strong: #cfd4dd;
+  --tt-ink: #141821;
+  --tt-ink-muted: #4e5666;
+  --tt-primary: #0058bc;
+  --tt-primary-bright: #006ee6;
+  --tt-primary-soft: #e8f2ff;
+  --tt-primary-ink: #003d82;
+  --tt-emerald: #10b981;
+  --tt-emerald-soft: #ecfdf5;
+  --tt-emerald-ink: #065f46;
+  --tt-amber: #d97706;
+  --tt-amber-soft: #fffbeb;
+  --tt-amber-ink: #92400e;
+  --tt-red: #dc2626;
+  --tt-red-soft: #fef2f2;
+  --tt-red-ink: #991b1b;
+
+  background-color: var(--tt-bg);
+  color: var(--tt-ink);
+  font-family: var(--font-tt-sans), -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif;
+}
+
+.tt-display {
+  font-family: var(--font-tt-sans), -apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif;
+  letter-spacing: -0.028em;
+}
+
+.tt-mono {
+  font-family: var(--font-tt-mono), ui-monospace, 'SF Mono', Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle architectural ledger grid in the hero backdrop */
+.tt-ledger-grid {
+  background-image:
+    linear-gradient(to right, rgba(0, 88, 188, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 88, 188, 0.045) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Realistic elevated macOS window shadow */
+.tt-window-shadow {
+  box-shadow:
+    0 1px 2px rgba(15, 23, 42, 0.06),
+    0 12px 32px -8px rgba(15, 23, 42, 0.12),
+    0 32px 64px -16px rgba(0, 88, 188, 0.12);
+}
+
+/* Tactile card hover */
+.tt-card {
+  transition: border-color 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.tt-card:hover {
+  border-color: var(--tt-border-strong);
+  box-shadow: 0 12px 28px -12px rgba(15, 23, 42, 0.1);
+  transform: translateY(-2px);
+}
+
+/* Dark architectural grid for the offline sandbox section */
+.tt-dark-grid {
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.07) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+/* Entrance fade */
+@keyframes ttReveal {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.tt-reveal {
+  animation: ttReveal 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tt-reveal {
+    animation: none;
+  }
+  .tt-card,
+  .tt-card:hover {
+    transition: none;
+    transform: none;
+  }
+}
