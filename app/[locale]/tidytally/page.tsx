@@ -112,7 +112,7 @@ export default async function TidyTallyPage({
     <>
       <a
         href='#main-content'
-        className='sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[60] focus:px-4 focus:py-2 focus:bg-[#0058BC] focus:text-white focus:rounded-lg focus:font-semibold'
+        className='sr-only focus-visible:not-sr-only focus-visible:fixed focus-visible:top-4 focus-visible:left-4 focus-visible:z-[60] focus-visible:px-4 focus-visible:py-2 focus-visible:bg-[#0058BC] focus-visible:text-white focus-visible:rounded-lg focus-visible:font-semibold'
       >
         {tPage('skipToContent')}
       </a>
