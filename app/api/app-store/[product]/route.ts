@@ -5,7 +5,7 @@ const appIds: Record<string, string> = {
   'ai-hairstyle-studio': '6756533779',
   sleepflow: '6777714786',
   // TODO: Fill in TidyTally's Mac App Store App ID once published
-  tidytally: '',
+  tidytally: '6844449822',
 };
 
 export async function GET(
