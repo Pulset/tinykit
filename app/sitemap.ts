@@ -32,6 +32,8 @@ const routeConfigs: RouteConfig[] = [
   },
   { path: '/sleepflow/privacy', priority: 0.3, changeFrequency: 'yearly' },
   { path: '/sleepflow/terms', priority: 0.3, changeFrequency: 'yearly' },
+  { path: '/tidytally/privacy', priority: 0.3, changeFrequency: 'yearly' },
+  { path: '/tidytally/terms', priority: 0.3, changeFrequency: 'yearly' },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
