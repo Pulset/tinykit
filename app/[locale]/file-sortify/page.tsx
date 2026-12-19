@@ -120,7 +120,7 @@ export default async function FileSortifyPage({
     <>
       <a
         href='#main-content'
-        className='sr-only focus-visible:not-sr-only focus-visible:fixed focus-visible:top-4 focus-visible:left-4 focus-visible:z-[60] focus-visible:px-4 focus-visible:py-2 focus-visible:bg-[#0066D6] focus-visible:text-white focus-visible:rounded-lg focus-visible:font-semibold'
+        className='sr-only focus-visible:not-sr-only focus-visible:fixed focus-visible:top-4 focus-visible:left-4 focus-visible:z-[60] focus-visible:px-4 focus-visible:py-2 focus-visible:bg-[#18181B] focus-visible:text-white focus-visible:rounded-lg focus-visible:font-semibold'
       >
         {tPage('skipToContent')}
       </a>

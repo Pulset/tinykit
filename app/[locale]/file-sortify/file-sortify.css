@@ -1,27 +1,21 @@
 /* Scoped visual system for the File Sortify landing page.
-   Aesthetic: Dieter Rams Functionalist + Apple macOS Native Craft. */
+   Aesthetic: Warm Archival Paper + Carbon Ink + Indigo/Teal Accents
+   (intentionally distinct from TidyTally's cool blue ledger aesthetic). */
 
 .fs-page {
-  --fs-bg: #f8f9fb;
+  --fs-bg: #faf9f7;
   --fs-surface: #ffffff;
-  --fs-surface-low: #f4f6fa;
-  --fs-surface-muted: #eef1f6;
-  --fs-border: #e2e6ee;
-  --fs-border-strong: #cdd4e0;
-  --fs-ink: #111827;
-  --fs-ink-muted: #4b5563;
-  --fs-primary: #0066d6;
-  --fs-primary-bright: #007aff;
-  --fs-primary-soft: #eaf3ff;
-  --fs-primary-ink: #004696;
-  --fs-pro: #4f46e5;
-  --fs-pro-soft: #eef2ff;
-  --fs-emerald: #10b981;
-  --fs-emerald-soft: #ecfdf5;
-  --fs-emerald-ink: #065f46;
-  --fs-amber: #d97706;
-  --fs-amber-soft: #fffbeb;
-  --fs-amber-ink: #92400e;
+  --fs-surface-warm: #f3f1ec;
+  --fs-border: #e7e3dc;
+  --fs-border-strong: #d5cfc4;
+  --fs-ink: #18181b;
+  --fs-ink-muted: #52525b;
+  --fs-accent: #4f46e5;
+  --fs-accent-soft: #eef2ff;
+  --fs-teal: #0d9488;
+  --fs-teal-soft: #f0fdfa;
+  --fs-teal-ink: #115e59;
+  --fs-obsidian: #141417;
 
   background-color: var(--fs-bg);
   color: var(--fs-ink);
@@ -38,23 +32,21 @@
   font-variant-numeric: tabular-nums;
 }
 
-/* Subtle precision grid backdrop for Hero */
-.fs-hero-grid {
-  background-image:
-    linear-gradient(to right, rgba(0, 102, 214, 0.045) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(0, 102, 214, 0.045) 1px, transparent 1px);
-  background-size: 40px 40px;
+/* Warm architectural dot canvas in Hero */
+.fs-hero-dots {
+  background-image: radial-gradient(rgba(24, 24, 27, 0.085) 1px, transparent 1px);
+  background-size: 24px 24px;
 }
 
-/* Realistic elevated macOS window shadow */
+/* Realistic elevated macOS window shadow on warm paper */
 .fs-window-shadow {
   box-shadow:
-    0 1px 2px rgba(15, 23, 42, 0.06),
-    0 14px 36px -10px rgba(15, 23, 42, 0.14),
-    0 36px 72px -20px rgba(0, 102, 214, 0.14);
+    0 1px 2px rgba(24, 24, 27, 0.06),
+    0 16px 38px -12px rgba(24, 24, 27, 0.16),
+    0 36px 76px -22px rgba(79, 70, 229, 0.14);
 }
 
-/* Tactile Dieter Rams card hover */
+/* Tactile card hover */
 .fs-card {
   transition:
     border-color 0.2s cubic-bezier(0.22, 1, 0.36, 1),
@@ -64,19 +56,17 @@
 
 .fs-card:hover {
   border-color: var(--fs-border-strong);
-  box-shadow: 0 12px 28px -12px rgba(15, 23, 42, 0.1);
+  box-shadow: 0 12px 28px -12px rgba(24, 24, 27, 0.1);
   transform: translateY(-2px);
 }
 
-/* Dark architectural grid for privacy & sandbox section */
-.fs-dark-grid {
-  background-image:
-    linear-gradient(to right, rgba(148, 163, 184, 0.07) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(148, 163, 184, 0.07) 1px, transparent 1px);
-  background-size: 36px 36px;
+/* Warm obsidian dot backdrop for dark privacy section */
+.fs-dark-dots {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1px);
+  background-size: 24px 24px;
 }
 
-/* Subtle entrance animation */
+/* Entrance fade */
 @keyframes fsReveal {
   from {
     opacity: 0;

@@ -29,21 +29,21 @@ export default function ScreenshotsSection() {
   return (
     <section
       id='screenshots'
-      className='py-20 sm:py-24 bg-white border-b border-[#E2E6EE] scroll-mt-16'
+      className='py-20 sm:py-24 bg-white border-b border-[#E7E3DC] scroll-mt-16'
       aria-labelledby='screenshots-heading'
     >
       <div className='max-w-6xl mx-auto px-4 sm:px-6 lg:px-8'>
         <div className='text-center max-w-2xl mx-auto mb-10 sm:mb-12'>
-          <p className='fs-mono text-xs font-semibold uppercase tracking-widest text-[#0066D6] mb-3'>
+          <p className='fs-mono text-xs font-semibold uppercase tracking-widest text-[#4F46E5] mb-3'>
             {t('eyebrow')}
           </p>
           <h2
             id='screenshots-heading'
-            className='fs-display text-3xl sm:text-4xl font-bold text-[#111827] mb-4'
+            className='fs-display text-3xl sm:text-4xl font-bold text-[#18181B] mb-4'
           >
             {t('heading')}
           </h2>
-          <p className='text-base sm:text-lg text-[#4B5563] leading-relaxed'>
+          <p className='text-base sm:text-lg text-[#52525B] leading-relaxed'>
             {t('subtitle')}
           </p>
         </div>
@@ -65,8 +65,8 @@ export default function ScreenshotsSection() {
                 onClick={() => setActiveIndex(idx)}
                 className={`px-4 py-2.5 min-h-[42px] rounded-xl text-xs sm:text-sm font-semibold transition-all cursor-pointer ${
                   isSelected
-                    ? 'bg-[#0066D6] text-white shadow-sm shadow-[#0066D6]/20'
-                    : 'bg-[#F4F6FA] text-[#4B5563] hover:text-[#111827] hover:bg-[#E8ECF4]'
+                    ? 'bg-[#18181B] text-white shadow-sm'
+                    : 'bg-[#F3F1EC] text-[#52525B] hover:text-[#18181B] hover:bg-[#EAE6DE]'
                 }`}
               >
                 {t(item.tabKey)}
@@ -77,7 +77,7 @@ export default function ScreenshotsSection() {
 
         {/* Large Stage Showcase */}
         <div className='max-w-5xl mx-auto'>
-          <div className='relative rounded-2xl overflow-hidden border border-[#D4DAE4] bg-[#0F172A] fs-window-shadow'>
+          <div className='relative rounded-2xl overflow-hidden border border-[#D5CFC4] bg-[#141417] fs-window-shadow'>
             <Image
               key={imgSrc}
               src={imgSrc}
@@ -94,7 +94,7 @@ export default function ScreenshotsSection() {
               type='button'
               onClick={handlePrev}
               aria-label={t('prevAria')}
-              className='absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 hover:bg-white text-[#111827] shadow-md border border-black/10 flex items-center justify-center transition-colors cursor-pointer'
+              className='absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 hover:bg-white text-[#18181B] shadow-md border border-black/10 flex items-center justify-center transition-colors cursor-pointer'
             >
               <ChevronLeft className='w-5 h-5' />
             </button>
@@ -102,7 +102,7 @@ export default function ScreenshotsSection() {
               type='button'
               onClick={handleNext}
               aria-label={t('nextAria')}
-              className='absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 hover:bg-white text-[#111827] shadow-md border border-black/10 flex items-center justify-center transition-colors cursor-pointer'
+              className='absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 hover:bg-white text-[#18181B] shadow-md border border-black/10 flex items-center justify-center transition-colors cursor-pointer'
             >
               <ChevronRight className='w-5 h-5' />
             </button>
@@ -111,10 +111,10 @@ export default function ScreenshotsSection() {
           {/* Caption + Slide Indicator */}
           <div className='mt-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 px-2'>
             <div>
-              <h3 className='fs-display text-lg sm:text-xl font-bold text-[#111827] mb-1'>
+              <h3 className='fs-display text-lg sm:text-xl font-bold text-[#18181B] mb-1'>
                 {t(active.titleKey)}
               </h3>
-              <p className='text-sm sm:text-base text-[#4B5563]'>
+              <p className='text-sm sm:text-base text-[#52525B]'>
                 {t(active.descKey)}
               </p>
             </div>
@@ -127,8 +127,8 @@ export default function ScreenshotsSection() {
                   aria-label={t(item.tabKey)}
                   className={`h-2 rounded-full transition-all cursor-pointer ${
                     idx === activeIndex
-                      ? 'w-7 bg-[#0066D6]'
-                      : 'w-2 bg-[#CBD5E1] hover:bg-[#94A3B8]'
+                      ? 'w-7 bg-[#18181B]'
+                      : 'w-2 bg-[#D5CFC4] hover:bg-[#A1A1AA]'
                   }`}
                 />
               ))}

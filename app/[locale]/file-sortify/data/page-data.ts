@@ -84,164 +84,111 @@ export interface DemoFile {
   id: string;
   name: string;
   ext: string;
-  size: string;
   category: DemoCategoryKey;
-  addedJustNow?: boolean;
+  folderNameEn: string;
 }
 
-export type DemoFolderId = 'downloads' | 'desktop';
-
-export const demoFolderFiles: Record<DemoFolderId, DemoFile[]> = {
-  downloads: [
-    {
-      id: 'dl-1',
-      name: 'Q4_Invoice_2026.pdf',
-      ext: '.pdf',
-      size: '428 KB',
-      category: 'documents',
-    },
-    {
-      id: 'dl-2',
-      name: 'Screenshot_2026-12-19.png',
-      ext: '.png',
-      size: '1.8 MB',
-      category: 'images',
-    },
-    {
-      id: 'dl-3',
-      name: 'Client_Assets_Pack.zip',
-      ext: '.zip',
-      size: '42.6 MB',
-      category: 'archives',
-    },
-    {
-      id: 'dl-4',
-      name: 'Product_Demo_4K.mov',
-      ext: '.mov',
-      size: '128 MB',
-      category: 'media',
-    },
-    {
-      id: 'dl-5',
-      name: 'Landing_Redesign.fig',
-      ext: '.fig',
-      size: '9.4 MB',
-      category: 'designCode',
-    },
-    {
-      id: 'dl-6',
-      name: 'IMG_4821.heic',
-      ext: '.heic',
-      size: '3.2 MB',
-      category: 'images',
-    },
-    {
-      id: 'dl-7',
-      name: 'Contract_Signed.docx',
-      ext: '.docx',
-      size: '215 KB',
-      category: 'documents',
-    },
-    {
-      id: 'dl-8',
-      name: 'Homebrew_Tools.dmg',
-      ext: '.dmg',
-      size: '64.1 MB',
-      category: 'archives',
-    },
-    {
-      id: 'dl-9',
-      name: 'Podcast_Episode_12.mp3',
-      ext: '.mp3',
-      size: '24.8 MB',
-      category: 'media',
-    },
-    {
-      id: 'dl-10',
-      name: 'sort_rules.json',
-      ext: '.json',
-      size: '14 KB',
-      category: 'designCode',
-    },
-  ],
-  desktop: [
-    {
-      id: 'dk-1',
-      name: 'Screen_Shot_10.42.png',
-      ext: '.png',
-      size: '2.1 MB',
-      category: 'images',
-    },
-    {
-      id: 'dk-2',
-      name: 'Tax_Summary_2026.pdf',
-      ext: '.pdf',
-      size: '612 KB',
-      category: 'documents',
-    },
-    {
-      id: 'dk-3',
-      name: 'Keynote_Slides_Final.pptx',
-      ext: '.pptx',
-      size: '18.3 MB',
-      category: 'documents',
-    },
-    {
-      id: 'dk-4',
-      name: 'Backup_Dec.tar.gz',
-      ext: '.tar.gz',
-      size: '84.0 MB',
-      category: 'archives',
-    },
-    {
-      id: 'dk-5',
-      name: 'Hero_Banner_v3.svg',
-      ext: '.svg',
-      size: '186 KB',
-      category: 'images',
-    },
-    {
-      id: 'dk-6',
-      name: 'AppRouter.tsx',
-      ext: '.tsx',
-      size: '8 KB',
-      category: 'designCode',
-    },
-  ],
-};
+export const demoDownloadsQueue: DemoFile[] = [
+  {
+    id: 'dl-1',
+    name: 'Q4_Invoice_2026.pdf',
+    ext: '.pdf',
+    category: 'documents',
+    folderNameEn: 'Documents',
+  },
+  {
+    id: 'dl-2',
+    name: 'Screenshot_2026-12-19.png',
+    ext: '.png',
+    category: 'images',
+    folderNameEn: 'Images',
+  },
+  {
+    id: 'dl-3',
+    name: 'Client_Assets_Pack.zip',
+    ext: '.zip',
+    category: 'archives',
+    folderNameEn: 'Archives',
+  },
+  {
+    id: 'dl-4',
+    name: 'Product_Demo_4K.mov',
+    ext: '.mov',
+    category: 'media',
+    folderNameEn: 'Video',
+  },
+  {
+    id: 'dl-5',
+    name: 'Landing_Redesign.fig',
+    ext: '.fig',
+    category: 'designCode',
+    folderNameEn: 'Design',
+  },
+  {
+    id: 'dl-6',
+    name: 'IMG_4821.heic',
+    ext: '.heic',
+    category: 'images',
+    folderNameEn: 'Images',
+  },
+  {
+    id: 'dl-7',
+    name: 'Contract_Signed.docx',
+    ext: '.docx',
+    category: 'documents',
+    folderNameEn: 'Documents',
+  },
+  {
+    id: 'dl-8',
+    name: 'Homebrew_Tools.dmg',
+    ext: '.dmg',
+    category: 'archives',
+    folderNameEn: 'Archives',
+  },
+  {
+    id: 'dl-9',
+    name: 'Podcast_Episode_12.mp3',
+    ext: '.mp3',
+    category: 'media',
+    folderNameEn: 'Audio',
+  },
+  {
+    id: 'dl-10',
+    name: 'sort_rules.json',
+    ext: '.json',
+    category: 'designCode',
+    folderNameEn: 'Code',
+  },
+];
 
 export const demoIncomingDownloads: DemoFile[] = [
   {
     id: 'inc-1',
     name: 'Flight_Receipt_SFO.pdf',
     ext: '.pdf',
-    size: '192 KB',
     category: 'documents',
-    addedJustNow: true,
+    folderNameEn: 'Documents',
   },
   {
     id: 'inc-2',
     name: 'Studio_Photo_Raw.png',
     ext: '.png',
-    size: '4.6 MB',
     category: 'images',
-    addedJustNow: true,
+    folderNameEn: 'Images',
   },
   {
     id: 'inc-3',
     name: 'Release_v1.1.0.zip',
     ext: '.zip',
-    size: '16.2 MB',
     category: 'archives',
-    addedJustNow: true,
+    folderNameEn: 'Archives',
   },
   {
     id: 'inc-4',
     name: 'UI_Icon_Set.fig',
     ext: '.fig',
-    size: '5.1 MB',
     category: 'designCode',
-    addedJustNow: true,
+    folderNameEn: 'Design',
   },
 ];
 
@@ -251,4 +198,32 @@ export const DEMO_CATEGORY_ORDER: DemoCategoryKey[] = [
   'archives',
   'media',
   'designCode',
+];
+
+export interface DemoRuleCard {
+  id: DemoCategoryKey;
+  extensions: string[];
+}
+
+export const defaultDemoRules: DemoRuleCard[] = [
+  {
+    id: 'images',
+    extensions: ['.jpg', '.jpeg', '.png', '.heic', '.webp', '.svg', '.gif'],
+  },
+  {
+    id: 'documents',
+    extensions: ['.pdf', '.docx', '.doc', '.txt', '.md', '.pages', '.xlsx'],
+  },
+  {
+    id: 'media',
+    extensions: ['.mp4', '.mov', '.mkv', '.mp3', '.wav', '.m4a'],
+  },
+  {
+    id: 'archives',
+    extensions: ['.zip', '.rar', '.7z', '.tar', '.gz', '.dmg'],
+  },
+  {
+    id: 'designCode',
+    extensions: ['.fig', '.sketch', '.psd', '.ts', '.tsx', '.py', '.json'],
+  },
 ];

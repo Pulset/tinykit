@@ -18,14 +18,14 @@ export default function PrivacySection() {
   return (
     <section
       id='privacy'
-      className='py-20 sm:py-24 bg-[#0B1220] text-[#E5E9F0] relative overflow-hidden fs-dark-grid scroll-mt-16'
+      className='py-20 sm:py-24 bg-[#141417] text-[#E4E4E7] relative overflow-hidden fs-dark-dots scroll-mt-16'
       aria-labelledby='privacy-heading'
     >
       <div
         className='pointer-events-none absolute -top-24 right-0 w-[460px] h-[460px] rounded-full opacity-20 blur-3xl'
         style={{
           background:
-            'radial-gradient(circle, rgba(16, 185, 129, 0.35) 0%, rgba(0, 102, 214, 0.25) 55%, transparent 75%)',
+            'radial-gradient(circle, rgba(13, 148, 136, 0.4) 0%, rgba(79, 70, 229, 0.3) 55%, transparent 75%)',
         }}
         aria-hidden='true'
       />
@@ -34,7 +34,7 @@ export default function PrivacySection() {
         <div className='grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start'>
           {/* Left Narrative */}
           <div className='lg:col-span-6'>
-            <p className='fs-mono text-xs font-semibold uppercase tracking-widest text-[#34D399] mb-3'>
+            <p className='fs-mono text-xs font-semibold uppercase tracking-widest text-[#2DD4BF] mb-3'>
               {t('eyebrow')}
             </p>
             <h2
@@ -43,7 +43,7 @@ export default function PrivacySection() {
             >
               {t('heading')}
             </h2>
-            <p className='text-base sm:text-lg text-[#A3B1C6] leading-relaxed mb-8'>
+            <p className='text-base sm:text-lg text-[#A1A1AA] leading-relaxed mb-8'>
               {t('subtitle')}
             </p>
 
@@ -52,14 +52,14 @@ export default function PrivacySection() {
                 const Icon = POINT_ICONS[index];
                 return (
                   <div key={index} className='flex items-start gap-3.5'>
-                    <div className='w-9 h-9 rounded-lg bg-[#10B981]/15 border border-[#10B981]/30 text-[#34D399] flex items-center justify-center shrink-0 mt-0.5'>
+                    <div className='w-9 h-9 rounded-lg bg-[#0D9488]/15 border border-[#2DD4BF]/30 text-[#2DD4BF] flex items-center justify-center shrink-0 mt-0.5'>
                       <Icon className='w-4 h-4' />
                     </div>
                     <div>
                       <h3 className='text-base font-semibold text-white mb-1'>
                         {t(`points.${index}.title`)}
                       </h3>
-                      <p className='text-sm text-[#A3B1C6] leading-relaxed'>
+                      <p className='text-sm text-[#A1A1AA] leading-relaxed'>
                         {t(`points.${index}.desc`)}
                       </p>
                     </div>
@@ -72,67 +72,65 @@ export default function PrivacySection() {
           {/* Right Column: Verified Sandbox Entitlements + Comparison */}
           <div className='lg:col-span-6 space-y-6'>
             {/* Real macOS Sandbox Manifest Card */}
-            <div className='rounded-2xl bg-[#111A2E] border border-white/10 overflow-hidden shadow-xl'>
-              <div className='px-4 py-3 bg-[#16223A] border-b border-white/10 flex items-center justify-between gap-2'>
+            <div className='rounded-2xl bg-[#1C1C21] border border-white/10 overflow-hidden shadow-xl'>
+              <div className='px-4 py-3 bg-[#232329] border-b border-white/10 flex items-center justify-between gap-2'>
                 <div className='flex items-center gap-2 text-xs font-semibold text-white'>
-                  <ShieldCheck className='w-4 h-4 text-[#34D399]' />
+                  <ShieldCheck className='w-4 h-4 text-[#2DD4BF]' />
                   <span>{t('sandboxTitle')}</span>
                 </div>
-                <span className='fs-mono text-[11px] text-[#34D399]'>
+                <span className='fs-mono text-[11px] text-[#2DD4BF]'>
                   com.minimal.filesortify
                 </span>
               </div>
 
               <div className='p-5 fs-mono text-xs sm:text-[13px] space-y-2.5 leading-relaxed'>
                 <div className='flex items-center justify-between gap-2 py-1 border-b border-white/5'>
-                  <span className='text-[#94A3B8] truncate'>
-                    app-sandbox
-                  </span>
-                  <span className='px-2 py-0.5 rounded bg-[#10B981]/15 text-[#34D399] font-semibold shrink-0'>
+                  <span className='text-[#A1A1AA] truncate'>app-sandbox</span>
+                  <span className='px-2 py-0.5 rounded bg-[#0D9488]/20 text-[#2DD4BF] font-semibold shrink-0'>
                     true
                   </span>
                 </div>
                 <div className='flex items-center justify-between gap-2 py-1 border-b border-white/5'>
-                  <span className='text-[#94A3B8] truncate'>
+                  <span className='text-[#A1A1AA] truncate'>
                     files.user-selected.read-write
                   </span>
-                  <span className='px-2 py-0.5 rounded bg-[#10B981]/15 text-[#34D399] font-semibold shrink-0'>
+                  <span className='px-2 py-0.5 rounded bg-[#0D9488]/20 text-[#2DD4BF] font-semibold shrink-0'>
                     true
                   </span>
                 </div>
                 <div className='flex items-center justify-between gap-2 py-1 border-b border-white/5'>
-                  <span className='text-[#94A3B8] truncate'>
+                  <span className='text-[#A1A1AA] truncate'>
                     files.bookmarks.app-scope
                   </span>
-                  <span className='px-2 py-0.5 rounded bg-[#10B981]/15 text-[#34D399] font-semibold shrink-0'>
+                  <span className='px-2 py-0.5 rounded bg-[#0D9488]/20 text-[#2DD4BF] font-semibold shrink-0'>
                     true
                   </span>
                 </div>
                 <div className='flex items-center justify-between gap-2 py-1 border-b border-white/5'>
-                  <span className='text-[#94A3B8] truncate'>
+                  <span className='text-[#A1A1AA] truncate'>
                     {t('manifestUploadKey')}
                   </span>
-                  <span className='px-2 py-0.5 rounded bg-[#10B981]/15 text-[#34D399] font-semibold shrink-0'>
+                  <span className='px-2 py-0.5 rounded bg-[#0D9488]/20 text-[#2DD4BF] font-semibold shrink-0'>
                     {t('manifestUploadVal')}
                   </span>
                 </div>
                 <div className='flex items-center justify-between gap-2 py-1'>
-                  <span className='text-[#94A3B8] truncate'>
+                  <span className='text-[#A1A1AA] truncate'>
                     {t('manifestIapKey')}
                   </span>
-                  <span className='px-2 py-0.5 rounded bg-[#10B981]/15 text-[#34D399] font-semibold shrink-0'>
+                  <span className='px-2 py-0.5 rounded bg-[#4F46E5]/25 text-[#A5B4FC] font-semibold shrink-0'>
                     StoreKit 2
                   </span>
                 </div>
               </div>
 
-              <div className='px-5 py-2.5 bg-[#0D1526] border-t border-white/5 text-[11px] text-[#94A3B8]'>
+              <div className='px-5 py-2.5 bg-[#17171B] border-t border-white/5 text-[11px] text-[#A1A1AA]'>
                 {t('sandboxCaption')}
               </div>
             </div>
 
             {/* File Sortify vs Subscription Cleaners Comparison */}
-            <div className='rounded-2xl bg-[#111A2E] border border-white/10 overflow-hidden'>
+            <div className='rounded-2xl bg-[#1C1C21] border border-white/10 overflow-hidden'>
               <div className='px-5 py-3.5 border-b border-white/10'>
                 <h3 className='text-sm font-semibold text-white'>
                   {t('compareTitle')}
@@ -140,12 +138,10 @@ export default function PrivacySection() {
               </div>
 
               <div className='divide-y divide-white/5 text-xs sm:text-sm'>
-                <div className='grid grid-cols-12 px-5 py-2.5 bg-[#16223A]/70 text-[11px] font-semibold uppercase tracking-wider text-[#94A3B8]'>
+                <div className='grid grid-cols-12 px-5 py-2.5 bg-[#232329]/80 text-[11px] font-semibold uppercase tracking-wider text-[#A1A1AA]'>
                   <div className='col-span-4' />
-                  <div className='col-span-4 text-[#34D399]'>
-                    File Sortify
-                  </div>
-                  <div className='col-span-4 text-[#94A3B8]'>
+                  <div className='col-span-4 text-[#2DD4BF]'>File Sortify</div>
+                  <div className='col-span-4 text-[#A1A1AA]'>
                     {t('compareOther')}
                   </div>
                 </div>
@@ -155,14 +151,14 @@ export default function PrivacySection() {
                     key={index}
                     className='grid grid-cols-12 px-5 py-3 items-center gap-2'
                   >
-                    <div className='col-span-4 font-medium text-[#CBD5E1]'>
+                    <div className='col-span-4 font-medium text-[#D4D4D8]'>
                       {t(`compareRows.${index}.label`)}
                     </div>
                     <div className='col-span-4 flex items-center gap-1.5 text-white font-medium'>
-                      <Check className='w-3.5 h-3.5 text-[#34D399] shrink-0' />
+                      <Check className='w-3.5 h-3.5 text-[#2DD4BF] shrink-0' />
                       <span>{t(`compareRows.${index}.ours`)}</span>
                     </div>
-                    <div className='col-span-4 flex items-center gap-1.5 text-[#94A3B8]'>
+                    <div className='col-span-4 flex items-center gap-1.5 text-[#A1A1AA]'>
                       <X className='w-3.5 h-3.5 text-[#F87171] shrink-0' />
                       <span>{t(`compareRows.${index}.theirs`)}</span>
                     </div>
