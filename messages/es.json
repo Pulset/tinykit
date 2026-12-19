@@ -233,201 +233,306 @@
     "viewTerms": "Ver términos de servicio"
   },
   "FileSortify": {
+    "meta": {
+      "applicationName": "File Sortify",
+      "title": "File Sortify para Mac — Organizador de archivos gratis y monitor en tiempo real",
+      "description": "Descarga gratis en Mac App Store. Ordena Descargas y Escritorio en un clic con vista previa, reglas personalizadas, deshacer en 1 clic y 20 archivos/mes gratis. Pro de por vida por $9.99 pago único, sin suscripciones.",
+      "ogTitle": "File Sortify para Mac — Organiza Descargas y Escritorio automáticamente",
+      "ogDescription": "Empieza gratis con vista previa ilimitada, deshacer en 1 clic, reglas personalizadas y 20 archivos/mes. Desbloquea Pro una sola vez por $9.99.",
+      "ogImageAlt": "File Sortify — Organizador automático de archivos para Mac",
+      "twitterTitle": "File Sortify para Mac — Organizador de archivos gratis (sin suscripción)",
+      "twitterDescription": "Ordena Descargas en un clic con vista previa y deshacer al instante. Gratis para probar, Pro $9.99 pago único.",
+      "jsonLdDescription": "Organizador automático de archivos para macOS 100 % local con vista previa antes de mover, reglas personalizadas, historial con deshacer en 1 clic y monitoreo en tiempo real. Gratis 20 archivos/mes; Pro $9.99 pago único.",
+      "productType": "Utilidad para macOS",
+      "targetAudience": "Usuarios de Mac que buscan mantener Descargas, Escritorio y carpetas limpias sin suscripciones",
+      "keyFeatures": "Vista previa antes de mover, Reglas personalizadas, Monitoreo en tiempo real, Deshacer en 1 clic, 100 % local",
+      "useCases": "Limpiar carpeta de Descargas, ordenar capturas y PDFs del Escritorio, vigilar carpetas en Mac"
+    },
+    "page": {
+      "skipToContent": "Saltar al contenido principal"
+    },
     "breadcrumb": {
       "home": "Inicio",
       "product": "File Sortify"
     },
-    "cta": {
-      "button": "Descargar en Mac App Store",
-      "buttonAria": "Descargar File Sortify en Mac App Store",
-      "heading": "¿Listo para organizar tu vida digital?",
-      "subtitle": "Únete a miles de usuarios Mac que han simplificado su gestión de archivos"
-    },
-    "faq": {
-      "items": {
-        "0": {
-          "answer": "File Sortify es una herramienta inteligente de organización de archivos para Mac que clasifica y organiza automáticamente tus archivos basándose en tipo, reglas personalizadas y monitoreo en tiempo real. Es perfecta para mantener tu carpeta de descargas y escritorio limpios y organizados.",
-          "question": "¿Qué es File Sortify?"
-        },
-        "1": {
-          "answer": "File Sortify usa clasificación automática inteligente para clasificar archivos por tipo (documentos, imágenes, vídeos, etc.), te permite crear reglas personalizadas para tipos de archivo específicos o nombres, y monitorea carpetas en tiempo real para organizar automáticamente nuevos archivos a medida que llegan.",
-          "question": "¿Cómo organiza File Sortify los archivos?"
-        },
-        "2": {
-          "answer": "File Sortify está diseñado exclusivamente para macOS. Funciona con todas las computadoras Mac modernas que ejecutan macOS y se integra perfectamente con el sistema de archivos Mac.",
-          "question": "¿Es File Sortify compatible con mi Mac?"
-        },
-        "3": {
-          "answer": "File Sortify está disponible por una compra de una sola vez de $20 USD. Esto incluye acceso de por vida, uso ilimitado, actualizaciones de por vida y todas las características futuras sin suscripción requerida.",
-          "question": "¿Cuánto cuesta File Sortify?"
-        },
-        "4": {
-          "answer": "¡Sí! File Sortify incluye una función de Historial de Operaciones que te permite revisar y revertir acciones de organización de archivos si es necesario, asegurando que tus archivos siempre estén seguros.",
-          "question": "¿Puedo deshacer cambios de organización de archivos?"
-        }
-      }
-    },
-    "features": {
-      "heading": "Características poderosas",
-      "items": {
-        "0": {
-          "description": "Clasifica automáticamente archivos en carpetas apropiadas basándose en tipos de archivo, nombres y patrones de contenido.",
-          "title": "Clasificación automática inteligente"
-        },
-        "1": {
-          "description": "Crea reglas de clasificación personalizadas adaptadas a tu flujo de trabajo y preferencias específicas.",
-          "title": "Motor de reglas personalizadas"
-        },
-        "2": {
-          "description": "Monitorea carpetas en tiempo real y organiza automáticamente nuevos archivos a medida que llegan.",
-          "title": "Monitoreo en tiempo real"
-        },
-        "3": {
-          "description": "Rastrea todos los movimientos de archivos con un registro historial completo y deshace cambios si es necesario.",
-          "title": "Historial de operaciones"
-        },
-        "4": {
-          "description": "Construido con seguridad en mente. Tus archivos nunca salen de tu Mac y todas las operaciones son seguras.",
-          "title": "Seguro y confidencial"
-        },
-        "5": {
-          "description": "Optimizado para macOS con rendimiento nativo. Organiza miles de archivos en segundos.",
-          "title": "Ultrarrápido"
-        }
-      },
-      "subtitle": "Todo lo que necesitas para mantener tus archivos perfectamente organizados"
-    },
-    "footer": {
-      "brand": "File Sortify",
-      "contactAria": "Contáctanos por correo",
-      "copyright": "© {year} File Sortify. Hecho con ❤️ por <link>TinyKit</link>.",
-      "emailLabel": "Correo",
-      "logoAlt": "Logo de File Sortify",
-      "privacyAria": "Ver política de privacidad",
-      "privacyLink": "Política de privacidad",
-      "termsAria": "Ver términos de servicio",
-      "termsLink": "Términos de servicio"
-    },
-    "hero": {
-      "ctaDemo": "Ver demo",
-      "ctaDemoAria": "Ver video de demo",
-      "ctaDownload": "Descargar en Mac App Store",
-      "ctaDownloadAria": "Descargar File Sortify en Mac App Store",
-      "subtitle": "Transforma tu caótica carpeta de descargas en un paraíso organizado. File Sortify clasifica inteligentemente tus archivos basándose en tipo, reglas personalizadas y monitoreo en tiempo real.",
-      "title": "¡Organiza tus archivos automáticamente!"
-    },
-    "howItWorks": {
-      "heading": "Cómo funciona",
-      "stepAria": "Paso {number}",
-      "steps": {
-        "0": {
-          "description": "Selecciona la carpeta que quieres organizar - típicamente tu carpeta de descargas",
-          "imageAlt": "Interfaz de elección de carpeta",
-          "title": "Elige tu carpeta"
-        },
-        "1": {
-          "description": "Establece reglas personalizadas o usa nuestros valores predeterminados inteligentes para clasificación automática",
-          "imageAlt": "Interfaz de configuración de reglas",
-          "title": "Configura reglas"
-        },
-        "2": {
-          "description": "File Sortify organiza automáticamente tus archivos en segundo plano",
-          "imageAlt": "Interfaz de siéntate y relájate",
-          "title": "Siéntate y relájate"
-        }
-      },
-      "subtitle": "Orgánzate en 3 simples pasos"
-    },
-    "meta": {
-      "applicationName": "File Sortify",
-      "description": "Organiza archivos Mac con File Sortify. Gestión inteligente con clasificación automática, reglas y monitoreo en tiempo real de descargas.",
-      "jsonLdDescription": "Organiza automáticamente tus archivos con File Sortify. La herramienta inteligente de gestión de archivos que clasifica archivos por tipo, reglas personalizadas y monitoreo en tiempo real.",
-      "keyFeatures": "Clasificación automática, Reglas personalizadas, Monitoreo en tiempo real, Historial de operaciones",
-      "ogDescription": "Organiza automáticamente tus archivos con File Sortify. La herramienta inteligente de gestión de archivos que clasifica archivos por tipo, reglas personalizadas y monitoreo en tiempo real.",
-      "ogImageAlt": "Organiza archivos Mac automáticamente | File Sortify",
-      "ogTitle": "Organiza archivos Mac automáticamente | File Sortify",
-      "productType": "Software de utilidad Mac",
-      "targetAudience": "Usuarios Mac que necesitan organizar archivos automáticamente",
-      "title": "Organiza archivos Mac automáticamente | File Sortify",
-      "twitterDescription": "Organiza automáticamente tus archivos con File Sortify. La herramienta inteligente de gestión de archivos.",
-      "twitterTitle": "Organiza archivos Mac automáticamente | File Sortify",
-      "useCases": "Organizar carpeta de descargas, Clasificar archivos por tipo, Automatizar gestión de archivos, Limpiar archivos del escritorio"
-    },
     "nav": {
       "brand": "File Sortify",
-      "downloadForMac": "Descargar para Mac",
+      "logoAlt": "Logo de File Sortify",
+      "badge": "macOS 13+",
+      "downloadForMac": "Descarga gratis",
+      "downloadNow": "Descargar gratis en Mac App Store",
+      "downloadAria": "Descargar File Sortify gratis en Mac App Store",
+      "openMenu": "Abrir menú",
+      "closeMenu": "Cerrar menú",
       "items": {
         "0": {
-          "label": "Características"
+          "label": "Demo en vivo"
         },
         "1": {
-          "label": "Cómo funciona"
+          "label": "Funciones"
         },
         "2": {
           "label": "Capturas"
         },
         "3": {
+          "label": "Privacidad"
+        },
+        "4": {
           "label": "Precios"
+        },
+        "5": {
+          "label": "FAQ"
         }
-      },
-      "logoAlt": "Logo de File Sortify"
+      }
     },
-    "pricing": {
-      "badgeText": "MEJOR VALOR",
-      "cta": "Comprar por $9.99",
-      "features": {
-        "0": "Todo en prueba gratuita",
-        "1": "Uso ilimitado",
-        "2": "Actualizaciones de por vida",
-        "3": "Todas las características futuras",
-        "4": "Paga una vez, usa para siempre"
-      },
-      "heading": "Compra de una sola vez",
-      "licenseDescription": "Acceso de por vida a File Sortify con todas las características y actualizaciones",
-      "licenseName": "Licencia de por vida de File Sortify",
-      "lifetimeTitle": "Licencia de por vida",
-      "period": "/una sola vez",
-      "subtitle": "Obtén acceso de por vida a File Sortify"
+    "hero": {
+      "eyebrow": "Gratis en Mac App Store · Sin suscripciones · 100 % Local",
+      "titleLine1": "Tu carpeta de Descargas,",
+      "titleLine2": "ordenada en un solo clic.",
+      "subtitle": "Previsualiza cada categoría antes de mover un solo archivo, personaliza tus reglas libremente y deshaz cambios en un clic. Empieza gratis y desbloquea organización ilimitada y monitoreo en tiempo real por $9.99 una sola vez.",
+      "ctaDownload": "Descargar gratis en Mac App Store",
+      "ctaDownloadAria": "Descargar File Sortify gratis en Mac App Store",
+      "ctaTryDemo": "Probar demo interactiva",
+      "ctaDemo": "Ver video de 1 minuto",
+      "ctaDemoAria": "Ver video demostrativo de File Sortify",
+      "trust1": "Gratis: 20 archivos/mes + vista previa y deshacer ilimitados",
+      "trust2": "Pro: $9.99 pago único · Cero suscripciones",
+      "trust3": "100 % local sin conexión · Tus archivos no salen del Mac"
+    },
+    "demo": {
+      "interactiveHint": "Demo interactiva — prueba Vista previa, Organizar ahora, Deshacer o Simular descarga",
+      "monitoringLive": "Monitoreo activo",
+      "statusMessy": "{count} sin ordenar",
+      "statusPreview": "Vista previa · {count} archivos",
+      "statusOrganized": "{files} ordenados → {folders} carpetas",
+      "foldersHeading": "Carpetas",
+      "folderDownloads": "Descargas",
+      "folderDesktop": "Escritorio",
+      "proMultiFolderBadge": "Pro · Carpetas ilimitadas",
+      "quotaLabel": "Cuota gratis del mes",
+      "quotaNote": "Se reinicia el día 1 · Pro es ilimitado",
+      "btnPreview": "Vista previa",
+      "btnOrganizeNow": "Organizar ahora",
+      "btnBack": "Volver",
+      "btnConfirmOrganize": "Organizar {count} archivos",
+      "btnSimulateDownload": "Simular descarga",
+      "btnUndoAll": "Deshacer todo",
+      "previewBanner": "Vista previa: {count} archivos se moverán a {folders} carpetas",
+      "previewZeroDeleted": "0 archivos eliminados",
+      "fileCount": "{count} archivos",
+      "autoSortedToast": "Auto-ordenado: {file} → {folder}/",
+      "movedCleanly": "Ordenado · Reversible",
+      "footerSafety": "Cada movimiento queda registrado en el historial — revierte cualquier archivo en un clic.",
+      "footerLocalTag": "macOS App Sandbox · Sin conexión",
+      "categories": {
+        "documents": "Documentos",
+        "images": "Imágenes",
+        "archives": "Comprimidos",
+        "media": "Video y Audio",
+        "designCode": "Diseño y Código"
+      }
+    },
+    "features": {
+      "eyebrow": "Diseñado para flujos reales en Mac",
+      "heading": "Rápido, predecible y siempre reversible",
+      "subtitle": "Todo lo necesario para ordenar cientos de archivos con seguridad y mantener cada carpeta impecable automáticamente.",
+      "freeBadge": "Gratis",
+      "items": {
+        "0": {
+          "title": "Vista previa antes de mover",
+          "description": "Escanea primero para ver cuántos archivos coinciden, las categorías destino y nombres de ejemplo antes de mover nada."
+        },
+        "1": {
+          "title": "12 categorías listas y reglas propias",
+          "description": "Incluye 12 categorías inteligentes (traducidas a 15 idiomas) y personalización total de extensiones, incluso en el plan gratuito."
+        },
+        "2": {
+          "title": "Monitoreo en tiempo real",
+          "description": "Vigila Descargas, Escritorio y carpetas de trabajo en segundo plano. Los nuevos archivos se clasifican al instante."
+        },
+        "3": {
+          "title": "Deshacer en 1 clic e historial",
+          "description": "Hasta 1.000 registros con ruta original y destino exacto para restaurar cualquier archivo con un solo clic."
+        },
+        "4": {
+          "title": "Protección de duplicados y temporales",
+          "description": "Renombra duplicados sin sobrescribir jamás e ignora archivos ocultos del sistema o descargas incompletas."
+        },
+        "5": {
+          "title": "Ligero y nativo para macOS",
+          "description": "Núcleo rápido en Rust, binario universal Apple Silicon e Intel, barra de menús, inicio con el sistema y modo oscuro."
+        }
+      }
     },
     "screenshots": {
-      "heading": "Interfaz hermosa e intuitiva",
+      "eyebrow": "Dentro de File Sortify",
+      "heading": "Interfaz macOS limpia y sin distracciones",
+      "subtitle": "Pensada para sentirse tan natural como Finder.",
+      "prevAria": "Captura anterior",
+      "nextAria": "Captura siguiente",
       "items": {
         "0": {
-          "description": "Monitorea y controla todas tus operaciones de archivos",
-          "title": "Panel principal"
+          "tab": "Orden automático",
+          "title": "Limpieza instantánea de Descargas y Escritorio",
+          "description": "Convierte PDFs, capturas, ZIPs e instaladores dispersos en carpetas ordenadas en cuestión de segundos."
         },
         "1": {
-          "description": "Crea potentes reglas de organización",
-          "title": "Reglas personalizadas"
+          "tab": "Tiempo real",
+          "title": "Vigila múltiples carpetas al mismo tiempo",
+          "description": "Mantén Descargas, Escritorio y proyectos bajo vigilancia simultánea con estadísticas independientes."
         },
         "2": {
-          "description": "Rastrea y revisa todos los movimientos de archivos",
-          "title": "Historial de operaciones"
+          "tab": "Reglas propias",
+          "title": "Tus extensiones, tus categorías",
+          "description": "Usa las 12 categorías predeterminadas o crea tus propias reglas para diseño, código o documentos — incluido gratis."
+        },
+        "3": {
+          "tab": "Deshacer 1 clic",
+          "title": "Historial completo con restauración inmediata",
+          "description": "Consulta la ruta original y actual de cada archivo movido y revierte cualquier cambio en un clic."
+        },
+        "4": {
+          "tab": "Panel local",
+          "title": "Resumen 100 % local y acciones rápidas",
+          "description": "Controla archivos organizados y estado del monitor de un vistazo sin subir nada a la nube."
         }
-      },
-      "subtitle": "Diseñado exclusivamente para macOS"
+      }
     },
-    "testimonials": {
-      "heading": "Amado por usuarios Mac",
-      "items": {
+    "privacy": {
+      "eyebrow": "Seguridad y Privacidad",
+      "heading": "Tus archivos nunca salen de tu Mac.",
+      "subtitle": "Dar acceso a tus carpetas exige confianza absoluta. File Sortify funciona 100 % en local dentro del estricto App Sandbox de Apple.",
+      "points": {
         "0": {
-          "content": "File Sortify ha transformado completamente cómo gestiono mi carpeta de descargas. Es como tener un asistente personal para la organización de archivos!",
-          "name": "Sarah Chen",
-          "role": "Diseñadora"
+          "title": "Cero subidas a la nube, sin cuentas",
+          "desc": "Sin registros ni telemetría. Cada escaneo, regla y movimiento se ejecuta localmente en tu Mac."
         },
         "1": {
-          "content": "La función de reglas personalizadas es increíble. Lo he configurado para organizar perfectamente mis archivos de trabajo. ¡Me ahorra horas cada semana!",
-          "name": "Mark Johnson",
-          "role": "Desarrollador"
+          "title": "Vista previa previa y deshacer en 1 clic",
+          "desc": "Comprueba exactamente dónde irá cada archivo antes de confirmar y deshaz cualquier movimiento cuando quieras."
         },
         "2": {
-          "content": "¡Finalmente una aplicación Mac que simplemente funciona! Interfaz limpia, características poderosas y respeta mi privacidad. ¡Muy recomendada!",
-          "name": "Emily Rodriguez",
-          "role": "Fotógrafa"
+          "title": "Sandbox solo para las carpetas que elijas",
+          "desc": "Mediante Security-Scoped Bookmarks de macOS, File Sortify únicamente accede a las carpetas que autorices explícitamente."
         }
       },
-      "starRatingAria": "Calificación de 5 estrellas",
-      "subtitle": "Vé lo que dicen nuestros clientes"
+      "sandboxTitle": "Permisos Sandbox de macOS",
+      "manifestUploadKey": "cloud-file-uploads",
+      "manifestUploadVal": "0 bytes · Ninguno",
+      "manifestIapKey": "pro-verification",
+      "sandboxCaption": "App Sandbox verificado en Mac App Store · Licencia Pro validada sin conexión vía StoreKit 2.",
+      "compareTitle": "File Sortify vs. Limpiadores por suscripción",
+      "compareOther": "Suscripciones típicas",
+      "compareRows": {
+        "0": {
+          "label": "Precio",
+          "ours": "Gratis + $9.99 único",
+          "theirs": "$30–$60 / año"
+        },
+        "1": {
+          "label": "Privacidad",
+          "ours": "100 % local, sin cuenta",
+          "theirs": "Cuenta y analítica"
+        },
+        "2": {
+          "label": "Seguridad",
+          "ours": "Vista previa + Deshacer",
+          "theirs": "Movimiento a ciegas"
+        },
+        "3": {
+          "label": "Rendimiento",
+          "ours": "Núcleo nativo ligero",
+          "theirs": "Procesos pesados"
+        }
+      }
+    },
+    "pricing": {
+      "eyebrow": "Precios claros y honestos",
+      "heading": "Pruébalo gratis. Paga una vez, úsalo para siempre.",
+      "subtitle": "Empieza a organizar gratis sin compromiso. Cuando quieras archivos ilimitados y monitoreo automático en segundo plano, desbloquea Pro con un pago único.",
+      "free": {
+        "badge": "Gratis para siempre",
+        "name": "Gratis",
+        "price": "$0",
+        "period": "Descarga gratis en Mac App Store · Sin tarjeta",
+        "cta": "Descargar gratis en Mac App Store",
+        "features": {
+          "0": "Escaneos y vista previa antes de mover ilimitados",
+          "1": "Hasta 20 archivos organizados al mes (se reinicia el día 1)",
+          "2": "1 carpeta gestionada (Descargas, Escritorio u otra)",
+          "3": "Categorías y reglas de extensión personalizadas (12 incluidas)",
+          "4": "Historial completo y deshacer en 1 clic ilimitado"
+        }
+      },
+      "pro": {
+        "badge": "Pago único · Sin suscripción",
+        "name": "File Sortify Pro",
+        "price": "$9.99",
+        "unit": "pago único",
+        "period": "Un solo pago en la app — Pro de por vida en todos tus Mac",
+        "cta": "Descargar gratis · Desbloquear Pro ($9.99)",
+        "note": "Se aplica el precio regional del Mac App Store (referencia $9.99 USD). Verificación sin conexión vía Apple StoreKit 2.",
+        "features": {
+          "0": "Organización ilimitada — ordena cientos de archivos en un clic",
+          "1": "Monitoreo en tiempo real para clasificar nuevos archivos al instante",
+          "2": "Carpetas ilimitadas simultáneas (Descargas, Escritorio, Trabajo)",
+          "3": "Todo lo de Gratis + organización directa en un clic",
+          "4": "Actualizaciones de por vida y restaurar compras en tus Mac"
+        }
+      },
+      "legacyNoteTitle": "¿Ya compraste File Sortify antes de la v1.1.0?",
+      "legacyNoteBody": "¡Gracias por apoyarnos desde el principio! Tu Mac conserva Pro desbloqueado de por vida automáticamente mediante Apple AppTransaction — sin coste adicional ni pasos extra."
+    },
+    "faq": {
+      "eyebrow": "Preguntas frecuentes",
+      "heading": "Todo lo que necesitas saber",
+      "items": {
+        "0": {
+          "question": "¿Qué incluye la versión gratuita y cómo funciona el límite de 20 archivos/mes?",
+          "answer": "Descargas gratis y disfrutas de vista previa ilimitada, deshacer en 1 clic ilimitado, reglas personalizadas y 1 carpeta para siempre. Puedes organizar hasta 20 archivos por mes calendario (se reinicia el día 1). Si tu carpeta tiene más, ves la vista previa completa y puedes probar organizando los 20 más recientes."
+        },
+        "1": {
+          "question": "¿Qué desbloquea el pago único Pro de $9.99? ¿Hay suscripción?",
+          "answer": "Cero suscripciones ni cargos recurrentes. Un único pago de $9.99 USD desbloquea permanentemente archivos ilimitados, monitoreo en tiempo real y carpetas ilimitadas en todos los Mac con tu cuenta de Apple."
+        },
+        "2": {
+          "question": "Compré File Sortify antes de la v1.1.0, ¿tengo que pagar otra vez?",
+          "answer": "Nunca. Quienes compraron antes de v1.1.0 mantienen acceso permanente a todas las funciones Pro automáticamente mediante la verificación offline Apple AppTransaction."
+        },
+        "3": {
+          "question": "¿Es seguro? ¿Puedo deshacer los archivos movidos?",
+          "answer": "Sí. File Sortify nunca borra archivos ni sobrescribe duplicados. Puedes revisar el desglose en la vista previa antes de mover y restaurar cualquier archivo a su ubicación original en un clic."
+        },
+        "4": {
+          "question": "¿Sube mis archivos a la nube o requiere cuenta?",
+          "answer": "No. Todo funciona 100 % local dentro del Sandbox de macOS, sin cuenta ni envíos externos, y tu licencia Pro se valida offline con StoreKit 2."
+        },
+        "5": {
+          "question": "¿Con qué Mac y versiones de macOS es compatible?",
+          "answer": "File Sortify v1.1.0 es un binario universal nativo para Apple Silicon (M1–M4) e Intel con macOS 13.0 (Ventura) o posterior, en 15 idiomas."
+        }
+      }
+    },
+    "cta": {
+      "badge": "Descarga gratis · Pro $9.99 pago único",
+      "heading": "Recupera tu carpeta de Descargas en 30 segundos.",
+      "subtitle": "Prueba gratis la vista previa y las reglas personalizadas hoy mismo; actualiza una sola vez cuando veas lo limpio que queda tu Mac.",
+      "button": "Descargar gratis en Mac App Store",
+      "buttonAria": "Descargar File Sortify gratis en Mac App Store",
+      "requirements": "Requiere macOS 13.0+ · Universal (Apple Silicon e Intel) · 100 % Local · Sin suscripción"
+    },
+    "footer": {
+      "brand": "File Sortify",
+      "logoAlt": "Logo de File Sortify",
+      "tagline": "Organización automática, rápida y privada de archivos para macOS.",
+      "downloadLink": "Mac App Store",
+      "supportLink": "Soporte",
+      "contactAria": "Contactar soporte por correo",
+      "privacyLink": "Privacidad",
+      "privacyAria": "Ver política de privacidad",
+      "termsLink": "Términos de servicio",
+      "termsAria": "Ver términos de servicio",
+      "copyright": "© {year} File Sortify · Creado por <link>TinyKit</link>."
     }
   },
   "Index": {

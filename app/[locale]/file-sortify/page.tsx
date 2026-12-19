@@ -1,122 +1,151 @@
-import Navigation from './components/Navigation';
+import './file-sortify.css';
+import { getTranslations } from 'next-intl/server';
 import SmoothScroll from '@/app/components/SmoothScroll';
-import StructuredData, {
-  ProductData,
-  Testimonial,
-} from '@/app/components/StructuredData';
-import { siteConfig, productConfig } from './data/site-config';
-import { features, screenshots, testimonials } from './data/page-data';
+import Navigation from './components/Navigation';
 import HeroSection from './components/HeroSection';
-import FeaturesSection from './components/FeaturesSection';
-import HowItWorksSection from './components/HowItWorksSection';
 import ScreenshotsSection from './components/ScreenshotsSection';
+import FeaturesSection from './components/FeaturesSection';
+import PrivacySection from './components/PrivacySection';
 import PricingSection from './components/PricingSection';
-import TestimonialsSection from './components/TestimonialsSection';
+import FaqSection from './components/FaqSection';
 import CTASection from './components/CTASection';
 import FooterSection from './components/FooterSection';
-import { getTranslations } from 'next-intl/server';
+import { productConfig } from './data/site-config';
+import { resolveScreenshotLocale, screenshots } from './data/page-data';
 
-// Define FAQs key references for File Sortify page structured data
-const faqKeys = [
-  { qKey: 'items.0.question', aKey: 'items.0.answer' },
-  { qKey: 'items.1.question', aKey: 'items.1.answer' },
-  { qKey: 'items.2.question', aKey: 'items.2.answer' },
-  { qKey: 'items.3.question', aKey: 'items.3.answer' },
-  { qKey: 'items.4.question', aKey: 'items.4.answer' },
-];
-
-export default async function Home({
+export default async function FileSortifyPage({
   params,
 }: {
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
-  const tFaq = await getTranslations({ locale, namespace: 'FileSortify.faq' });
+  const imgLocale = resolveScreenshotLocale(locale);
+
+  const tMeta = await getTranslations({ locale, namespace: 'FileSortify.meta' });
+  const tPage = await getTranslations({ locale, namespace: 'FileSortify.page' });
   const tBreadcrumb = await getTranslations({
     locale,
     namespace: 'FileSortify.breadcrumb',
   });
-  const tMeta = await getTranslations({
+  const tFeatures = await getTranslations({
     locale,
-    namespace: 'FileSortify.meta',
+    namespace: 'FileSortify.features',
   });
+  const tFaq = await getTranslations({ locale, namespace: 'FileSortify.faq' });
 
-  // Build FAQ list from translation keys
-  const fileSortifyFAQs = faqKeys.map((faq) => ({
-    name: tFaq.raw(faq.qKey),
-    text: tFaq.raw(faq.aKey),
-  }));
-
-  // Build testimonials with translated content
-  const tTestimonial = await getTranslations({
-    locale,
-    namespace: 'FileSortify.testimonials',
-  });
-  const fileSortifyTestimonials: Testimonial[] = testimonials.map((t) => ({
-    name: t.name,
-    role: t.role,
-    content: tTestimonial.raw(t.contentKey),
-    avatar: t.avatar,
-  }));
-
-  // Prepare ProductData for StructuredData component
-  const fileSortifyProductData: ProductData = {
-    name: 'File Sortify',
-    description: tMeta('jsonLdDescription'),
-    appStoreUrl: productConfig.appStoreUrl,
-    version: '1.0',
-    price: '9.99',
-    currency: 'USD',
-    screenshots: screenshots.map((s) => s.image),
-    features: features.map((f) => f.titleKey),
-    keywords: [
-      'file organizer mac',
-      'mac file management',
-      'auto file sorter',
-      'download folder organizer',
-      'file automation mac',
-      'file sortify',
-    ].join(', '),
-    faqs: fileSortifyFAQs,
-    testimonials: fileSortifyTestimonials,
-    // Product-specific config
-    url: `https://www.tinykit.app${locale === 'en' ? '' : `/${locale}`}/file-sortify`,
-    logo: siteConfig.logo,
-    email: siteConfig.email,
-    stats: siteConfig.stats,
-  };
-
-  // Define BreadcrumbList for StructuredData component
   const baseUrl = `https://www.tinykit.app${locale === 'en' ? '' : `/${locale}`}`;
-  const breadcrumbList = [
+  const pageUrl = `${baseUrl}/file-sortify`;
+
+  const featureList = [0, 1, 2, 3, 4, 5].map((i) =>
+    tFeatures(`items.${i}.title`),
+  );
+
+  const faqEntries = [0, 1, 2, 3, 4, 5].map((i) => ({
+    '@type': 'Question',
+    name: tFaq(`items.${i}.question`),
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: tFaq(`items.${i}.answer`),
+    },
+  }));
+
+  const screenshotUrls = screenshots.map(
+    (s) => `https://www.tinykit.app/file-sortify/screenshots/${imgLocale}/${s.slug}`,
+  );
+
+  const schemas = [
     {
-      name: tBreadcrumb('home'),
-      item: baseUrl,
+      '@context': 'https://schema.org',
+      '@type': 'SoftwareApplication',
+      name: 'File Sortify',
+      applicationCategory: 'UtilitiesApplication',
+      operatingSystem: 'macOS 13.0+',
+      softwareVersion: productConfig.version,
+      description: tMeta('jsonLdDescription'),
+      url: pageUrl,
+      image: 'https://www.tinykit.app/fileSortify-logo-1.png',
+      screenshot: screenshotUrls,
+      downloadUrl: `https://www.tinykit.app${productConfig.appStoreUrl}`,
+      featureList,
+      author: {
+        '@type': 'Organization',
+        name: 'TinyKit',
+        url: 'https://www.tinykit.app',
+      },
+      offers: [
+        {
+          '@type': 'Offer',
+          name: 'Free Plan',
+          price: '0',
+          priceCurrency: 'USD',
+          availability: 'https://schema.org/InStock',
+          url: `https://www.tinykit.app${productConfig.appStoreUrl}`,
+        },
+        {
+          '@type': 'Offer',
+          name: 'File Sortify Pro Lifetime Unlock',
+          price: productConfig.proPriceUsd,
+          priceCurrency: 'USD',
+          availability: 'https://schema.org/InStock',
+          url: `https://www.tinykit.app${productConfig.appStoreUrl}`,
+        },
+      ],
     },
     {
-      name: tBreadcrumb('product'),
-      item: `${baseUrl}/file-sortify`,
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: faqEntries,
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: tBreadcrumb('home'),
+          item: baseUrl,
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: tBreadcrumb('product'),
+          item: pageUrl,
+        },
+      ],
     },
   ];
 
   return (
     <>
+      <a
+        href='#main-content'
+        className='sr-only focus-visible:not-sr-only focus-visible:fixed focus-visible:top-4 focus-visible:left-4 focus-visible:z-[60] focus-visible:px-4 focus-visible:py-2 focus-visible:bg-[#0066D6] focus-visible:text-white focus-visible:rounded-lg focus-visible:font-semibold'
+      >
+        {tPage('skipToContent')}
+      </a>
+
       <SmoothScroll />
       <Navigation />
-      {/* Structured Data for File Sortify Product Page */}
-      <StructuredData
-        productData={fileSortifyProductData}
-        breadcrumbList={breadcrumbList}
-      />
 
-      {/* Page Sections */}
-      <HeroSection />
-      <FeaturesSection />
-      <HowItWorksSection />
-      <ScreenshotsSection />
-      <PricingSection />
-      <TestimonialsSection />
-      <CTASection />
+      {schemas.map((schema, idx) => (
+        <script
+          key={`filesortify-ld-${idx}`}
+          type='application/ld+json'
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+        />
+      ))}
+
+      <main id='main-content' lang={locale} className='overflow-x-hidden'>
+        <HeroSection />
+        <FeaturesSection />
+        <ScreenshotsSection />
+        <PrivacySection />
+        <PricingSection />
+        <FaqSection />
+        <CTASection />
+      </main>
+
       <FooterSection />
     </>
   );

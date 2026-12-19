@@ -1,117 +1,254 @@
-export const features = [
-  {
-    icon: 'fas fa-magic',
-    titleKey: '0.title',
-    descKey: '0.description',
-    bgColor: 'bg-blue-100',
-    iconColor: 'text-blue-600',
-  },
-  {
-    icon: 'fas fa-cog',
-    titleKey: '1.title',
-    descKey: '1.description',
-    bgColor: 'bg-green-100',
-    iconColor: 'text-green-600',
-  },
-  {
-    icon: 'fas fa-bell',
-    titleKey: '2.title',
-    descKey: '2.description',
-    bgColor: 'bg-purple-100',
-    iconColor: 'text-purple-600',
-  },
-  {
-    icon: 'fas fa-history',
-    titleKey: '3.title',
-    descKey: '3.description',
-    bgColor: 'bg-red-100',
-    iconColor: 'text-red-600',
-  },
-  {
-    icon: 'fas fa-shield-alt',
-    titleKey: '4.title',
-    descKey: '4.description',
-    bgColor: 'bg-yellow-100',
-    iconColor: 'text-yellow-600',
-  },
-  {
-    icon: 'fas fa-bolt',
-    titleKey: '5.title',
-    descKey: '5.description',
-    bgColor: 'bg-indigo-100',
-    iconColor: 'text-indigo-600',
-  },
-];
-
-export const howItWorks = [
-  {
-    step: 1,
-    titleKey: 'steps.0.title',
-    descKey: 'steps.0.description',
-    imageAltKey: 'steps.0.imageAlt',
-    image: 'https://cdn.tinykit.app/file-sortify/images/add.png',
-    gradientColors: 'from-purple-400 to-pink-400',
-  },
-  {
-    step: 2,
-    titleKey: 'steps.1.title',
-    descKey: 'steps.1.description',
-    imageAltKey: 'steps.1.imageAlt',
-    image: 'https://cdn.tinykit.app/file-sortify/images/rules.png',
-    gradientColors: 'from-blue-400 to-cyan-400',
-  },
-  {
-    step: 3,
-    titleKey: 'steps.2.title',
-    descKey: 'steps.2.description',
-    imageAltKey: 'steps.2.imageAlt',
-    image: 'https://cdn.tinykit.app/file-sortify/images/start.png',
-    gradientColors: 'from-green-400 to-teal-400',
-  },
-];
-
-export const screenshots = [
-  {
-    titleKey: '0.title',
-    descKey: '0.description',
-    image: 'https://cdn.tinykit.app/file-sortify/images/dashboard.png',
-  },
-  {
-    titleKey: '1.title',
-    descKey: '1.description',
-    image: 'https://cdn.tinykit.app/file-sortify/images/rules.png',
-  },
-  {
-    titleKey: '2.title',
-    descKey: '2.description',
-    image: 'https://cdn.tinykit.app/file-sortify/images/revert.png',
-  },
-];
-
-export const testimonials = [
-  {
-    name: 'Sarah Chen',
-    role: 'Designer',
-    contentKey: 'items.0',
-    avatar: 'https://cdn.tinykit.app/file-sortify/images/user5.jpg',
-  },
-  {
-    name: 'Mark Johnson',
-    role: 'Developer',
-    contentKey: 'items.1',
-    avatar: 'https://cdn.tinykit.app/file-sortify/images/user6.jpg',
-  },
-  {
-    name: 'Emily Rodriguez',
-    role: 'Photographer',
-    contentKey: 'items.2',
-    avatar: 'https://cdn.tinykit.app/file-sortify/images/user7.jpg',
-  },
-];
-
 export const navItems = [
-  { labelKey: 'items.0.label', href: '#features' },
-  { labelKey: 'items.1.label', href: '#how-it-works' },
+  { labelKey: 'items.0.label', href: '#workspace' },
+  { labelKey: 'items.1.label', href: '#features' },
   { labelKey: 'items.2.label', href: '#screenshots' },
-  { labelKey: 'items.3.label', href: '#pricing' },
+  { labelKey: 'items.3.label', href: '#privacy' },
+  { labelKey: 'items.4.label', href: '#pricing' },
+  { labelKey: 'items.5.label', href: '#faq' },
+] as const;
+
+export const SUPPORTED_SCREENSHOT_LOCALES = [
+  'en',
+  'zh',
+  'ja',
+  'ko',
+  'es',
+  'pt',
+  'de',
+  'ru',
+  'fr',
+] as const;
+
+export type ScreenshotLocale = (typeof SUPPORTED_SCREENSHOT_LOCALES)[number];
+
+export function resolveScreenshotLocale(locale: string): ScreenshotLocale {
+  return (SUPPORTED_SCREENSHOT_LOCALES as readonly string[]).includes(locale)
+    ? (locale as ScreenshotLocale)
+    : 'en';
+}
+
+export interface ScreenshotItem {
+  id: string;
+  slug: string;
+  tabKey: string;
+  titleKey: string;
+  descKey: string;
+}
+
+export const screenshots: ScreenshotItem[] = [
+  {
+    id: 'auto-sort',
+    slug: '01-auto-sort-downloads.webp',
+    tabKey: 'items.0.tab',
+    titleKey: 'items.0.title',
+    descKey: 'items.0.description',
+  },
+  {
+    id: 'monitoring',
+    slug: '02-realtime-monitoring.webp',
+    tabKey: 'items.1.tab',
+    titleKey: 'items.1.title',
+    descKey: 'items.1.description',
+  },
+  {
+    id: 'rules',
+    slug: '03-custom-rules.webp',
+    tabKey: 'items.2.tab',
+    titleKey: 'items.2.title',
+    descKey: 'items.2.description',
+  },
+  {
+    id: 'undo',
+    slug: '04-undo-history.webp',
+    tabKey: 'items.3.tab',
+    titleKey: 'items.3.title',
+    descKey: 'items.3.description',
+  },
+  {
+    id: 'dashboard',
+    slug: '05-local-privacy-dashboard.webp',
+    tabKey: 'items.4.tab',
+    titleKey: 'items.4.title',
+    descKey: 'items.4.description',
+  },
+];
+
+export type DemoCategoryKey =
+  | 'images'
+  | 'documents'
+  | 'archives'
+  | 'media'
+  | 'designCode';
+
+export interface DemoFile {
+  id: string;
+  name: string;
+  ext: string;
+  size: string;
+  category: DemoCategoryKey;
+  addedJustNow?: boolean;
+}
+
+export type DemoFolderId = 'downloads' | 'desktop';
+
+export const demoFolderFiles: Record<DemoFolderId, DemoFile[]> = {
+  downloads: [
+    {
+      id: 'dl-1',
+      name: 'Q4_Invoice_2026.pdf',
+      ext: '.pdf',
+      size: '428 KB',
+      category: 'documents',
+    },
+    {
+      id: 'dl-2',
+      name: 'Screenshot_2026-12-19.png',
+      ext: '.png',
+      size: '1.8 MB',
+      category: 'images',
+    },
+    {
+      id: 'dl-3',
+      name: 'Client_Assets_Pack.zip',
+      ext: '.zip',
+      size: '42.6 MB',
+      category: 'archives',
+    },
+    {
+      id: 'dl-4',
+      name: 'Product_Demo_4K.mov',
+      ext: '.mov',
+      size: '128 MB',
+      category: 'media',
+    },
+    {
+      id: 'dl-5',
+      name: 'Landing_Redesign.fig',
+      ext: '.fig',
+      size: '9.4 MB',
+      category: 'designCode',
+    },
+    {
+      id: 'dl-6',
+      name: 'IMG_4821.heic',
+      ext: '.heic',
+      size: '3.2 MB',
+      category: 'images',
+    },
+    {
+      id: 'dl-7',
+      name: 'Contract_Signed.docx',
+      ext: '.docx',
+      size: '215 KB',
+      category: 'documents',
+    },
+    {
+      id: 'dl-8',
+      name: 'Homebrew_Tools.dmg',
+      ext: '.dmg',
+      size: '64.1 MB',
+      category: 'archives',
+    },
+    {
+      id: 'dl-9',
+      name: 'Podcast_Episode_12.mp3',
+      ext: '.mp3',
+      size: '24.8 MB',
+      category: 'media',
+    },
+    {
+      id: 'dl-10',
+      name: 'sort_rules.json',
+      ext: '.json',
+      size: '14 KB',
+      category: 'designCode',
+    },
+  ],
+  desktop: [
+    {
+      id: 'dk-1',
+      name: 'Screen_Shot_10.42.png',
+      ext: '.png',
+      size: '2.1 MB',
+      category: 'images',
+    },
+    {
+      id: 'dk-2',
+      name: 'Tax_Summary_2026.pdf',
+      ext: '.pdf',
+      size: '612 KB',
+      category: 'documents',
+    },
+    {
+      id: 'dk-3',
+      name: 'Keynote_Slides_Final.pptx',
+      ext: '.pptx',
+      size: '18.3 MB',
+      category: 'documents',
+    },
+    {
+      id: 'dk-4',
+      name: 'Backup_Dec.tar.gz',
+      ext: '.tar.gz',
+      size: '84.0 MB',
+      category: 'archives',
+    },
+    {
+      id: 'dk-5',
+      name: 'Hero_Banner_v3.svg',
+      ext: '.svg',
+      size: '186 KB',
+      category: 'images',
+    },
+    {
+      id: 'dk-6',
+      name: 'AppRouter.tsx',
+      ext: '.tsx',
+      size: '8 KB',
+      category: 'designCode',
+    },
+  ],
+};
+
+export const demoIncomingDownloads: DemoFile[] = [
+  {
+    id: 'inc-1',
+    name: 'Flight_Receipt_SFO.pdf',
+    ext: '.pdf',
+    size: '192 KB',
+    category: 'documents',
+    addedJustNow: true,
+  },
+  {
+    id: 'inc-2',
+    name: 'Studio_Photo_Raw.png',
+    ext: '.png',
+    size: '4.6 MB',
+    category: 'images',
+    addedJustNow: true,
+  },
+  {
+    id: 'inc-3',
+    name: 'Release_v1.1.0.zip',
+    ext: '.zip',
+    size: '16.2 MB',
+    category: 'archives',
+    addedJustNow: true,
+  },
+  {
+    id: 'inc-4',
+    name: 'UI_Icon_Set.fig',
+    ext: '.fig',
+    size: '5.1 MB',
+    category: 'designCode',
+    addedJustNow: true,
+  },
+];
+
+export const DEMO_CATEGORY_ORDER: DemoCategoryKey[] = [
+  'documents',
+  'images',
+  'archives',
+  'media',
+  'designCode',
 ];

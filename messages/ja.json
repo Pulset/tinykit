@@ -233,201 +233,306 @@
     "viewTerms": "利用規約を見る"
   },
   "FileSortify": {
+    "meta": {
+      "applicationName": "File Sortify",
+      "title": "File Sortify for Mac — 無料の自動ファイル整理＆リアルタイム監視ツール",
+      "description": "Mac App Storeで無料ダウンロード。整理前プレビュー、カスタムルール、ワンクリック元に戻す、月20件の無料整理枠を搭載。$9.99の買い切りProで無制限整理とリアルタイム監視を永久解放。サブスクなし・100%ローカル動作。",
+      "ogTitle": "File Sortify for Mac — ダウンロード＆デスクトップをワンクリックで自動整理",
+      "ogDescription": "整理前プレビュー・元に戻す・カスタムルール・月20件整理が無料。$9.99の買い切りProで無制限＆自動監視を解放。サブスク不要。",
+      "ogImageAlt": "File Sortify — Mac用自動ファイル整理アプリ",
+      "twitterTitle": "File Sortify for Mac — 無料ファイル自動整理アプリ（買い切り）",
+      "twitterDescription": "散らかったダウンロードフォルダをワンクリックで整理。プレビュー＆元に戻す対応。無料開始、Proは$9.99買い切り。",
+      "jsonLdDescription": "整理前プレビュー、カスタム分類ルール、ワンクリック取り消し、リアルタイム監視を備えたmacOS専用ローカルファイル整理アプリ。月20件まで無料、$9.99買い切りでProを永久解放。",
+      "productType": "macOS ユーティリティアプリ",
+      "targetAudience": "サブスクなしでダウンロードやデスクトップを綺麗に保ちたいMacユーザー",
+      "keyFeatures": "整理前プレビュー、カスタムルール、リアルタイム監視、ワンクリック元に戻す、100%ローカル処理",
+      "useCases": "ダウンロードフォルダの自動整理、デスクトップのスクショ・PDF整理、作業フォルダの自動監視"
+    },
+    "page": {
+      "skipToContent": "メインコンテンツへスキップ"
+    },
     "breadcrumb": {
       "home": "ホーム",
       "product": "File Sortify"
     },
-    "cta": {
-      "button": "Mac App Storeでダウンロード",
-      "buttonAria": "Mac App StoreでFile Sortifyをダウンロード",
-      "heading": "デジタルライフを整理する準備はできましたか？",
-      "subtitle": "ファイル管理をシンプルにした数千人のMacユーザーに参加しませんか"
-    },
-    "faq": {
-      "items": {
-        "0": {
-          "answer": "File Sortifyは、ファイルタイプ、カスタムルール、リアルタイム監視に基づいてファイルを自動的に分類・整理するMac向けのインテリジェントファイル整理ツールです。ダウンロードフォルダーとデスクトップをきれいに整理された状態に保つのに完璧です。",
-          "question": "File Sortifyとは何ですか？"
-        },
-        "1": {
-          "answer": "File Sortifyはスマート自動分類を使用してファイルタイプ（ドキュメント、画像、ビデオなど）でファイルを整理し、特定のファイルタイプや名前向けのカスタムルール作成を可能にし、リアルタイムでフォルダーを監視して到達した新しいファイルを自動的に整理します。",
-          "question": "File Sortifyはファイルを整理しますか？"
-        },
-        "2": {
-          "answer": "File SortifyはmacOS専用に設計されています。macOSを実行するすべての最新Macコンピュータで動作し、Macファイルシステムとシームレスに統合します。",
-          "question": "File Sortifyは私のMacと互換性がありますか？"
-        },
-        "3": {
-          "answer": "File Sortifyは一回限りの購入20米ドルで利用可能です。これにはライフタイムアクセス、無制限使用、ライフタイムアップデート、サブスクリプション不要のすべての将来機能が含まれます。",
-          "question": "File Sortifyは料金はいくらですか？"
-        },
-        "4": {
-          "answer": "はい！File Sortifyには操作履歴機能が含まれており、必要に応じてファイル整理操作をレビューや元に戻し、ファイルが常に安全であることを保証します。",
-          "question": "ファイル整理の変更を元に戻せますか？"
-        }
-      }
-    },
-    "features": {
-      "heading": "パワフルな機能",
-      "items": {
-        "0": {
-          "description": "ファイルタイプ、名前、コンテンツパターンに基づいて、ファイルを適切なフォルダーに自動的に分類します。",
-          "title": "スマート自動分類"
-        },
-        "1": {
-          "description": "特定のワークフローと好みに合わせたパーソナル化された整理ルールを作成します。",
-          "title": "カスタムルールエンジン"
-        },
-        "2": {
-          "description": "フォルダーをリアルタイムで監視し、新しいファイルが到達したときに自動的に整理します。",
-          "title": "リアルタイム監視"
-        },
-        "3": {
-          "description": "包括的な履歴ログですべてのファイル移動を追跡し、必要に応じて変更を元に戻します。",
-          "title": "操作履歴"
-        },
-        "4": {
-          "description": "セキュリティを考慮して構築。ファイルはMacから離れることはなく、すべての操作は安全です。",
-          "title": "安全でセキュア"
-        },
-        "5": {
-          "description": "macOSネイティブパフォーマンス向けに最適化。数秒で数千のファイルを整理します。",
-          "title": "超高速"
-        }
-      },
-      "subtitle": "ファイルを完璧に整理するために必要なすべて"
-    },
-    "footer": {
-      "brand": "File Sortify",
-      "contactAria": "メールでお問い合わせ",
-      "copyright": "© {year} File Sortify。<link>TinyKit</link>が❤️で制作。",
-      "emailLabel": "メール",
-      "logoAlt": "File Sortifyロゴ",
-      "privacyAria": "プライバシーポリシーを見る",
-      "privacyLink": "プライバシーポリシー",
-      "termsAria": "利用規約を見る",
-      "termsLink": "利用規約"
-    },
-    "hero": {
-      "ctaDemo": "デモを見る",
-      "ctaDemoAria": "デモビデオを見る",
-      "ctaDownload": "Mac App Storeでダウンロード",
-      "ctaDownloadAria": "Mac App StoreでFile Sortifyをダウンロード",
-      "subtitle": "カオスなダウンロードフォルダーを整然とした楽園に変えます。File Sortifyはファイルタイプ、カスタムルール、リアルタイム監視に基づいてファイルをインテリジェントに分類します。",
-      "title": "ファイルを自動的に整理！"
-    },
-    "howItWorks": {
-      "heading": "使い方",
-      "stepAria": "ステップ{number}",
-      "steps": {
-        "0": {
-          "description": "整理したいフォルダーを選択 - 通常はダウンロードフォルダー",
-          "imageAlt": "フォルダー選択インターフェース",
-          "title": "フォルダーを選択"
-        },
-        "1": {
-          "description": "カスタムルールを設定するか、自動分類にスマートデフォルトを使用",
-          "imageAlt": "ルール設定インターフェース",
-          "title": "ルールを設定"
-        },
-        "2": {
-          "description": "File Sortifyがバックグラウンドでファイルを自動的に整理します",
-          "imageAlt": "座ってお楽しみインターフェース",
-          "title": "座ってお楽しみ"
-        }
-      },
-      "subtitle": "3つのシンプルなステップで整理"
-    },
-    "meta": {
-      "applicationName": "File Sortify",
-      "description": "File SortifyでMacファイルを自動的に整理します。ダウンロードフォルダー向けの自動分類、カスタムルール、リアルタイム監視機能を備えたスマートファイル管理ツール。",
-      "jsonLdDescription": "File Sortifyでファイルを自動的に整理します。ファイルタイプ、カスタムルール、リアルタイム監視に基づいてファイルを整理するインテリジェントファイル管理ツール。",
-      "keyFeatures": "自動分類、カスタムルール、リアルタイム監視、操作履歴",
-      "ogDescription": "File Sortifyでファイルを自動的に整理します。ファイルタイプ、カスタムルール、リアルタイム監視に基づいてファイルを整理するインテリジェントファイル管理ツール。",
-      "ogImageAlt": "Macファイルを自動整理 | File Sortify",
-      "ogTitle": "Macファイルを自動整理 | File Sortify",
-      "productType": "Macユーティリティソフトウェア",
-      "targetAudience": "ファイルを自動的に整理する必要のあるMacユーザー",
-      "title": "Macファイルを自動整理 | File Sortify",
-      "twitterDescription": "File Sortifyでファイルを自動的に整理します。インテリジェントファイル管理ツール。",
-      "twitterTitle": "Macファイルを自動整理 | File Sortify",
-      "useCases": "ダウンロードフォルダーの整理、ファイルタイプ別の整理、ファイル管理の自動化、デスクトップファイルのクリーンアップ"
-    },
     "nav": {
       "brand": "File Sortify",
-      "downloadForMac": "Mac版ダウンロード",
+      "logoAlt": "File Sortify ロゴ",
+      "badge": "macOS 13+",
+      "downloadForMac": "無料ダウンロード",
+      "downloadNow": "Mac App Storeで無料ダウンロード",
+      "downloadAria": "Mac App StoreでFile Sortifyを無料ダウンロード",
+      "openMenu": "メニューを開く",
+      "closeMenu": "メニューを閉じる",
       "items": {
         "0": {
-          "label": "機能"
+          "label": "ライブデモ"
         },
         "1": {
-          "label": "使い方"
+          "label": "機能"
         },
         "2": {
           "label": "スクリーンショット"
         },
         "3": {
+          "label": "プライバシー"
+        },
+        "4": {
           "label": "料金"
+        },
+        "5": {
+          "label": "FAQ"
         }
-      },
-      "logoAlt": "File Sortifyロゴ"
+      }
     },
-    "pricing": {
-      "badgeText": "最もお得",
-      "cta": "$9.99で購入",
-      "features": {
-        "0": "無料トライアルのすべて",
-        "1": "無制限使用",
-        "2": "ライフタイムアップデート",
-        "3": "すべての将来の機能",
-        "4": "一回の支払いで永久使用"
-      },
-      "heading": "一回限りの購入",
-      "licenseDescription": "すべての機能とアップデートを備えたFile Sortifyへのライフタイムアクセス",
-      "licenseName": "File Sortifyライフタイムライセンス",
-      "lifetimeTitle": "ライフタイムライセンス",
-      "period": "/一回限り",
-      "subtitle": "File Sortifyのライフタイムアクセスを取得"
+    "hero": {
+      "eyebrow": "Mac App Store 無料ダウンロード · サブスクなし · 100%ローカル",
+      "titleLine1": "散らかったダウンロードを、",
+      "titleLine2": "ワンクリックで美しく整理。",
+      "subtitle": "移動前にプレビューで確認し、ルールも自由にカスタマイズ。いつでもワンクリックで元に戻せます。まずは無料で始め、無制限整理とリアルタイム監視は$9.99の買い切りで永久解放。",
+      "ctaDownload": "Mac App Storeで無料ダウンロード",
+      "ctaDownloadAria": "Mac App StoreでFile Sortifyを無料ダウンロード",
+      "ctaTryDemo": "インタラクティブデモを試す",
+      "ctaDemo": "1分の紹介動画を見る",
+      "ctaDemoAria": "File Sortifyの紹介動画を見る",
+      "trust1": "無料：月20件整理 + 無制限プレビュー＆元に戻す",
+      "trust2": "Pro：$9.99買い切り · サブスク一切なし",
+      "trust3": "100%ローカル処理 · 外部アップロードなし"
+    },
+    "demo": {
+      "interactiveHint": "操作できるデモ — 「整理プレビュー」「今すぐ整理」「元に戻す」「新規ダウンロード模擬」をお試しください",
+      "monitoringLive": "リアルタイム監視中",
+      "statusMessy": "未整理 {count} 件",
+      "statusPreview": "プレビュー · {count} 件一致",
+      "statusOrganized": "{files} 件を {folders} フォルダへ整理済み",
+      "foldersHeading": "管理フォルダ",
+      "folderDownloads": "ダウンロード",
+      "folderDesktop": "デスクトップ",
+      "proMultiFolderBadge": "Pro · フォルダ無制限",
+      "quotaLabel": "今月の無料枠残り",
+      "quotaNote": "毎月1日にリセット · Proで無制限解放",
+      "btnPreview": "整理プレビュー",
+      "btnOrganizeNow": "今すぐ整理",
+      "btnBack": "戻る",
+      "btnConfirmOrganize": "{count} 件を整理する",
+      "btnSimulateDownload": "新規ダウンロードを模擬",
+      "btnUndoAll": "一括で元に戻す",
+      "previewBanner": "事前プレビュー：{count} 件のファイルが {folders} 個のフォルダへ移動します",
+      "previewZeroDeleted": "ファイル削除なし",
+      "fileCount": "{count} 件",
+      "autoSortedToast": "自動仕分け：{file} → {folder}/",
+      "movedCleanly": "整理完了 · 元に戻せます",
+      "footerSafety": "すべての移動履歴を保存 — ワンクリックで元の場所へ復元可能。",
+      "footerLocalTag": "macOS サンドボックス · オフライン",
+      "categories": {
+        "documents": "書類",
+        "images": "画像",
+        "archives": "アーカイブ",
+        "media": "動画・音声",
+        "designCode": "デザイン・コード"
+      }
+    },
+    "features": {
+      "eyebrow": "Macの現場で役立つ設計",
+      "heading": "速く、確実で、いつでもやり直せる",
+      "subtitle": "大量のファイルを安全に整理する安心感と、放置で整い続ける快適さを両立。",
+      "freeBadge": "無料対応",
+      "items": {
+        "0": {
+          "title": "整理前プレビュー（ドライラン）",
+          "description": "ファイルを動かす前に、対象件数・カテゴリ別の内訳・サンプルファイル名を一覧で確認できます。"
+        },
+        "1": {
+          "title": "12種の標準カテゴリ＆カスタムルール",
+          "description": "15言語に自動対応する12の標準分類に加え、独自のカテゴリや拡張子ルールも無料版のまま自由に編集できます。"
+        },
+        "2": {
+          "title": "リアルタイムフォルダ監視",
+          "description": "ダウンロード・デスクトップ・作業フォルダをバックグラウンド監視。新しいファイルが保存された瞬間に自動分類します。"
+        },
+        "3": {
+          "title": "ワンクリック元に戻す＆操作履歴",
+          "description": "最大1,000件の移動履歴に元のパスと移動先を記録。いつでも1クリックで安全に元の位置へ戻せます。"
+        },
+        "4": {
+          "title": "重複リネーム＆一時ファイル保護",
+          "description": "同名ファイルは上書きせず安全に連番リネーム。隠しファイルやダウンロード途中のファイルは自動でスキップします。"
+        },
+        "5": {
+          "title": "軽快なネイティブmacOS設計",
+          "description": "高速なRustコアとApple Silicon/Intelユニバーサル対応。メニューバー常駐・ログイン時起動・ダークモード完備。"
+        }
+      }
     },
     "screenshots": {
-      "heading": "美しく直観的なインターフェース",
+      "eyebrow": "アプリ画面",
+      "heading": "Finderに馴染むクリーンなUI",
+      "subtitle": "迷わず使えるシンプルなmacOSネイティブデザイン。",
+      "prevAria": "前のスクリーンショット",
+      "nextAria": "次のスクリーンショット",
       "items": {
         "0": {
-          "description": "すべてのファイル操作を監視・制御",
-          "title": "メインダッシュボード"
+          "tab": "自動仕分け",
+          "title": "ダウンロード＆デスクトップを一瞬で整頓",
+          "description": "雑多なPDF、スクリーンショット、ZIP、インストーラーを種類別フォルダへ瞬時に仕分けます。"
         },
         "1": {
-          "description": "パワフルな整理ルールを作成",
-          "title": "カスタムルール"
+          "tab": "リアルタイム監視",
+          "title": "複数フォルダを同時に自動監視",
+          "description": "ダウンロード、デスクトップ、案件フォルダをまとめて見守り、到着と同時に整理します。"
         },
         "2": {
-          "description": "すべてのファイル移動を追跡・レビュー",
-          "title": "操作履歴"
+          "tab": "カスタムルール",
+          "title": "拡張子とカテゴリを自分好みに",
+          "description": "12種の標準ルールに加え、自分だけの分類ルールを無料版から自由にカスタマイズ可能です。"
+        },
+        "3": {
+          "tab": "元に戻す履歴",
+          "title": "全移動履歴からワンクリック復元",
+          "description": "元のパスと移動先を正確に記録。意図しない移動もワンクリックで即座に復元できます。"
+        },
+        "4": {
+          "tab": "ローカル概要",
+          "title": "100%ローカルで安心のダッシュボード",
+          "description": "整理済みファイル数や監視ステータスを一目で確認。クラウド送信は一切ありません。"
         }
-      },
-      "subtitle": "macOS専用に設計"
+      }
     },
-    "testimonials": {
-      "heading": "Macユーザーに愛用",
-      "items": {
+    "privacy": {
+      "eyebrow": "安全性とプライバシー",
+      "heading": "ファイルがMacの外へ出ることはありません",
+      "subtitle": "大切なフォルダを任せるアプリだからこそ、Appleの厳格なApp Sandbox内で100%ローカル動作するよう設計しています。",
+      "points": {
         "0": {
-          "content": "File Sortifyは私のダウンロードフォルダーの管理方法を完全に変えました。ファイル整理用の個人アシスタントを持っているようです！",
-          "name": "Sarah Chen",
-          "role": "デザイナー"
+          "title": "クラウド送信ゼロ・アカウント不要",
+          "desc": "登録不要・トラッキングなし。スキャンから仕分けまですべてお使いのMac内で完結します。"
         },
         "1": {
-          "content": "カスタムルール機能は信じられないほどです。私の仕事用ファイルを完璧に整理するように設定しました。毎週何時間も節約しています！",
-          "name": "Mark Johnson",
-          "role": "デベロッパー"
+          "title": "事前プレビュー＆ワンクリック復元",
+          "desc": "移動内容を事前に確認でき、ファイル削除は一切行いません。すべての移動をいつでも元に戻せます。"
         },
         "2": {
-          "content": "ついに、ただ動作するMacアプリが登場！クリーンなインターフェース、パワフルな機能、プライバシーの尊重。強くおすすめします！",
-          "name": "Emily Rodriguez",
-          "role": "フォトグラファー"
+          "title": "選択フォルダ限定のサンドボックス権限",
+          "desc": "macOS Security-Scoped Bookmarksにより、あなたが明示的に許可したフォルダ以外には一切アクセスしません。"
         }
       },
-      "starRatingAria": "5つ星評価",
-      "subtitle": "お客様の声をご覧ください"
+      "sandboxTitle": "macOS サンドボックス権限",
+      "manifestUploadKey": "cloud-file-uploads",
+      "manifestUploadVal": "0 bytes · 送信なし",
+      "manifestIapKey": "pro-verification",
+      "sandboxCaption": "Mac App Store サンドボックス準拠 · ProライセンスはStoreKit 2でオフライン検証。",
+      "compareTitle": "File Sortify vs サブスク型整理ツール",
+      "compareOther": "一般的なサブスク型",
+      "compareRows": {
+        "0": {
+          "label": "料金",
+          "ours": "無料 + $9.99 買い切り",
+          "theirs": "年額 $30〜$60 課金"
+        },
+        "1": {
+          "label": "プライバシー",
+          "ours": "100%ローカル・登録不要",
+          "theirs": "アカウント＆解析送信"
+        },
+        "2": {
+          "label": "安全性",
+          "ours": "事前プレビュー＆復元",
+          "theirs": "確認なしの一括移動"
+        },
+        "3": {
+          "label": "軽快さ",
+          "ours": "軽量ネイティブ設計",
+          "theirs": "重い常駐プロセス"
+        }
+      }
+    },
+    "pricing": {
+      "eyebrow": "シンプルで誠実な料金",
+      "heading": "無料で試して、気に入ったら一度だけの買い切り",
+      "subtitle": "まずは無料版でプレビューと整理を体感してください。大量整理や自動監視が必要になったら、$9.99の買い切りでずっと使えます。",
+      "free": {
+        "badge": "ずっと無料",
+        "name": "無料プラン",
+        "price": "$0",
+        "period": "Mac App Storeで無料ダウンロード · カード不要",
+        "cta": "Mac App Storeで無料ダウンロード",
+        "features": {
+          "0": "無制限のフォルダスキャン＆整理前プレビュー",
+          "1": "毎月20ファイルまで無料整理（毎月1日にリセット）",
+          "2": "1フォルダ管理（ダウンロードやデスクトップ等）",
+          "3": "カスタムカテゴリ＆拡張子ルール完全対応（標準12種付）",
+          "4": "操作履歴と無制限のワンクリック元に戻す"
+        }
+      },
+      "pro": {
+        "badge": "買い切り · サブスクなし",
+        "name": "File Sortify Pro",
+        "price": "$9.99",
+        "unit": "買い切り",
+        "period": "アプリ内1回購入 — 同一Apple Accountの全Macで永久利用",
+        "cta": "無料ダウンロード · アプリ内でPro解放 ($9.99)",
+        "note": "実際の価格は各地域のMac App Store表示価格に準じます（米国基準 $9.99 USD）。Apple StoreKit 2でオフライン認証。",
+        "features": {
+          "0": "ファイル整理が無制限 — 数百件の溜まったファイルも一括整理",
+          "1": "リアルタイム自動監視で新規ファイルを瞬時に分類",
+          "2": "フォルダ数無制限（ダウンロード・デスクトップ・仕事用を同時管理）",
+          "3": "無料版の全機能＋確認なしで即ワンクリック整理",
+          "4": "今後のアップデート込み＆購入復元で複数Macに対応"
+        }
+      },
+      "legacyNoteTitle": "v1.1.0以前にご購入いただいた既存ユーザーの皆様へ",
+      "legacyNoteBody": "初期からのご支援ありがとうございます！v1.1.0へアップデート後も、Apple AppTransactionにより購入履歴が自動認証され、追加費用なしでPro機能が永久に解放されたままご利用いただけます。"
+    },
+    "faq": {
+      "eyebrow": "よくある質問",
+      "heading": "導入前の疑問にお答えします",
+      "items": {
+        "0": {
+          "question": "無料版でできることと、月20件の無料枠の仕組みは？",
+          "answer": "整理前プレビュー、ワンクリック元に戻す、カスタムルール編集、1フォルダ管理は回数無制限で無料です。実際のファイル移動は毎月20件まで無料（毎月1日に自動リセット）で、20件を超えるフォルダでも全体プレビュー後に最新20件をお試し整理できます。"
+        },
+        "1": {
+          "question": "$9.99のPro買い切りで何が解放されますか？月額課金はありますか？",
+          "answer": "月額・年額などのサブスクリプションは一切ありません。アプリ内で一度だけ$9.99 USDをお支払いいただくと、無制限整理、リアルタイム監視、無制限フォルダ管理が永久に解放されます。"
+        },
+        "2": {
+          "question": "v1.1.0より前に有料購入しましたが、再度購入が必要ですか？",
+          "answer": "いいえ、再購入は不要です。v1.1.0以前の購入履歴はAppleのAppTransactionで自動的にオフライン検証され、そのまま永久にPro機能をご利用いただけます。"
+        },
+        "3": {
+          "question": "ファイルが消えたり上書きされたりしませんか？",
+          "answer": "File Sortifyがファイルを削除したり上書きしたりすることはありません。同名ファイルは安全にリネームされ、整理前プレビューで事前確認でき、履歴からいつでもワンクリックで元に戻せます。"
+        },
+        "4": {
+          "question": "ファイルがクラウドにアップロードされたり、ネット接続が必要ですか？",
+          "answer": "一切ありません。アカウント登録不要で、すべての処理はmacOSサンドボックス内のローカルで完結します。Proライセンスの検証もStoreKit 2によりオフラインで動作します。"
+        },
+        "5": {
+          "question": "対応しているMacとmacOSのバージョンは？",
+          "answer": "Apple Silicon（M1/M2/M3/M4）およびIntel Mac対応のユニバーサルアプリで、macOS 13.0（Ventura）以降に対応しています。日本語を含む15言語をサポートしています。"
+        }
+      }
+    },
+    "cta": {
+      "badge": "無料ダウンロード · $9.99 買い切りPro",
+      "heading": "30秒で、すっきり整ったダウンロードフォルダへ。",
+      "subtitle": "まずは無料でプレビューとカスタムルールをお試しください。気に入った時だけ一度の買い切りでProを解放できます。",
+      "button": "Mac App Storeで無料ダウンロード",
+      "buttonAria": "Mac App StoreでFile Sortifyを無料ダウンロード",
+      "requirements": "macOS 13.0以降対応 · Apple Silicon & Intel ユニバーサル · 100%ローカル · サブスクなし"
+    },
+    "footer": {
+      "brand": "File Sortify",
+      "logoAlt": "File Sortify ロゴ",
+      "tagline": "シンプルで安全なmacOS専用ローカル自動ファイル整理ツール。",
+      "downloadLink": "Mac App Store",
+      "supportLink": "サポート",
+      "contactAria": "メールでサポートに問い合わせる",
+      "privacyLink": "プライバシーポリシー",
+      "privacyAria": "プライバシーポリシーを表示",
+      "termsLink": "利用規約",
+      "termsAria": "利用規約を表示",
+      "copyright": "© {year} File Sortify · Created by <link>TinyKit</link>."
     }
   },
   "Index": {

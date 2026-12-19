@@ -17,7 +17,7 @@ export default function UserAgreementPage() {
               File Sortify Terms of Service
             </h1>
             <p className='text-sm sm:text-base text-purple-100'>
-              Effective Date: October 29, 2025 | Version: 1.0
+              Effective Date: December 19, 2026 | Version: 1.1.0
             </p>
           </div>
 
@@ -89,6 +89,10 @@ export default function UserAgreementPage() {
               </p>
               <ul className='space-y-2 mb-6'>
                 <li className='text-gray-700'>
+                  <strong>•</strong> Organize Preview (dry run before moving
+                  files)
+                </li>
+                <li className='text-gray-700'>
                   <strong>•</strong> Automatic file classification and
                   organization
                 </li>
@@ -124,7 +128,7 @@ export default function UserAgreementPage() {
                 2.2 Service Scope
               </h3>
               <p className='text-gray-700 mb-6 leading-relaxed'>
-                This service is applicable to devices running macOS 10.13 and
+                This service is applicable to devices running macOS 13.0 and
                 above.
               </p>
 
@@ -266,42 +270,60 @@ export default function UserAgreementPage() {
               </h2>
 
               <h3 className='text-xl font-semibold text-gray-800 mb-4'>
-                5.1 One-Time Purchase
+                5.1 Free Download &amp; One-Time Pro Unlock
               </h3>
               <p className='text-gray-700 mb-4 leading-relaxed'>
-                The Application uses a one-time paid purchase model:
+                Starting with Version 1.1.0, File Sortify is free to download on
+                the Mac App Store and offers a single optional non-consumable
+                in-app purchase to unlock Pro permanently (no subscriptions):
               </p>
               <ul className='space-y-2 mb-6'>
                 <li className='text-gray-700'>
-                  <strong>Purchase Price:</strong> $9.99 (one-time payment)
+                  <strong>Free Version:</strong> Unlimited Organize Preview and
+                  1-click Undo, 1 managed folder, full custom classification
+                  rules, and up to 20 organized files per calendar month (resets
+                  on the 1st of each month)
                 </li>
                 <li className='text-gray-700'>
-                  <strong>Purchase Method:</strong> One-time payment through App
-                  Store
+                  <strong>Pro Lifetime Unlock:</strong> $9.99 USD (one-time
+                  non-consumable in-app purchase via Mac App Store; regional
+                  pricing applies)
                 </li>
                 <li className='text-gray-700'>
-                  <strong>License Type:</strong> Permanent use license
+                  <strong>License Type:</strong> Permanent offline-verified
+                  license via Apple StoreKit 2 — no recurring fees
+                </li>
+                <li className='text-gray-700'>
+                  <strong>Early Supporters (v1.0.x):</strong> Users who
+                  purchased File Sortify prior to Version 1.1.0 automatically
+                  retain permanent Pro access via Apple AppTransaction
+                  verification at no extra cost
                 </li>
               </ul>
 
               <h3 className='text-xl font-semibold text-gray-800 mb-4'>
-                5.2 User Benefits
+                5.2 Pro Benefits
               </h3>
               <p className='text-gray-700 mb-4 leading-relaxed'>
-                After purchase, you enjoy:
+                After unlocking Pro, you enjoy:
               </p>
               <ul className='space-y-2 mb-6'>
                 <li className='text-gray-700'>
-                  Permanent use of all core features
+                  Unlimited file organization with no monthly file quota
                 </li>
                 <li className='text-gray-700'>
-                  Unlimited file organization features
+                  Real-time background folder monitoring
                 </li>
-                <li className='text-gray-700'>Real-time folder monitoring</li>
-                <li className='text-gray-700'>Custom classification rules</li>
-                <li className='text-gray-700'>File operation history</li>
-                <li className='text-gray-700'>Statistics display</li>
-                <li className='text-gray-700'>In-app feature updates</li>
+                <li className='text-gray-700'>
+                  Unlimited managed folders simultaneously
+                </li>
+                <li className='text-gray-700'>
+                  All Free features including custom rules, Organize Preview,
+                  and 1-click Undo history
+                </li>
+                <li className='text-gray-700'>
+                  Lifetime updates for all v1.x releases
+                </li>
               </ul>
 
               <h3 className='text-xl font-semibold text-gray-800 mb-4'>
@@ -764,17 +786,17 @@ export default function UserAgreementPage() {
                 Thank You for Choosing File Sortify!
               </h3>
               <p className='text-sm sm:text-base text-purple-700 italic'>
-                This Agreement was last updated on October 29, 2025
+                This Agreement was last updated on December 19, 2026
               </p>
             </div>
 
             {/* Footer */}
             <div className='text-center pt-8 border-t border-gray-200'>
               <p className='text-gray-600 mb-2'>
-                <strong>Last Updated:</strong> October 29, 2025
+                <strong>Last Updated:</strong> December 19, 2026
               </p>
               <p className='text-gray-600 mb-2'>
-                <strong>Version:</strong> 1.0
+                <strong>Version:</strong> 1.1.0
               </p>
               <p className='text-gray-500 italic'>
                 These Terms of Service are provided in English. For other

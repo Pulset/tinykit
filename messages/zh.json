@@ -233,201 +233,306 @@
     "viewTerms": "查看服务条款"
   },
   "FileSortify": {
+    "meta": {
+      "applicationName": "File Sortify",
+      "title": "File Sortify — Mac 免费文件自动整理工具 · 整理前预览与实时监控",
+      "description": "Mac App Store 免费下载体验：支持无限次整理前预览、一键撤销、自定义分类规则与每月 20 个免费整理额度；可选 $9.99 一次性买断 Pro 解锁无限整理与实时后台监控，绝无订阅，100% 本地离线运行。",
+      "ogTitle": "File Sortify — 一键整理杂乱下载与桌面目录，100% 本地离线",
+      "ogDescription": "免费下载试用（无限预览与撤销、自定义规则 + 每月 20 个文件额度），$9.99 一次性买断永久解锁 Pro，告别订阅制。",
+      "ogImageAlt": "File Sortify — Mac 文件自动整理工具",
+      "twitterTitle": "File Sortify — Mac 免费文件自动整理器（绝无订阅）",
+      "twitterDescription": "一键清理杂乱下载目录，先预览再动手，随时一键撤销。免费下载，可选 $9.99 一次性买断。",
+      "jsonLdDescription": "专为 macOS 打造的本地自动文件整理工具，支持整理前预览（Dry Run）、自定义分类规则、一键撤销历史记录与多目录实时监控。免费下载（每月 20 个免费额度），可选 $9.99 一次性买断 Pro。",
+      "productType": "macOS 效率实用工具",
+      "targetAudience": "希望自动整理下载、桌面与工作目录且拒绝订阅制的 Mac 用户",
+      "keyFeatures": "整理前预览、自定义分类规则、实时后台监控、一键撤销、100% 本地离线",
+      "useCases": "一键清理杂乱下载文件夹、自动归类桌面截图与 PDF、多目录实时自动整理"
+    },
+    "page": {
+      "skipToContent": "跳至主要内容"
+    },
     "breadcrumb": {
       "home": "首页",
       "product": "File Sortify"
     },
-    "cta": {
-      "button": "在 Mac App Store 下载",
-      "buttonAria": "在 Mac App Store 下载 File Sortify",
-      "heading": "准备好整理您的数字生活了吗？",
-      "subtitle": "加入数千名已简化文件管理的 Mac 用户行列"
-    },
-    "faq": {
+    "nav": {
+      "brand": "File Sortify",
+      "logoAlt": "File Sortify 图标",
+      "badge": "macOS 13+",
+      "downloadForMac": "免费下载",
+      "downloadNow": "在 Mac App Store 免费下载",
+      "downloadAria": "前往 Mac App Store 免费下载 File Sortify",
+      "openMenu": "打开菜单",
+      "closeMenu": "关闭菜单",
       "items": {
         "0": {
-          "answer": "File Sortify 是一款专为 Mac 设计的智能文件整理工具，可基于类型、自定义规则和实时监控自动分类和整理您的文件。非常适合保持下载文件夹和桌面的整洁有序。",
-          "question": "什么是 File Sortify？"
+          "label": "在线体验"
         },
         "1": {
-          "answer": "File Sortify 使用智能自动分类功能按类型（文档、图片、视频等）整理文件，允许您为特定文件类型或名称创建自定义规则，并实时监控文件夹以自动整理新到达的文件。",
-          "question": "File Sortify 如何整理文件？"
+          "label": "核心功能"
         },
         "2": {
-          "answer": "File Sortify 专为 macOS 独家设计。适用于运行 macOS 的所有现代 Mac 计算机，并与 Mac 文件系统无缝集成。",
-          "question": "File Sortify 与我的 Mac 兼容吗？"
+          "label": "界面截图"
         },
         "3": {
-          "answer": "File Sortify 可通过一次性购买 20 美元获得。这包括终身访问、无限使用、终身更新和所有未来功能，无需订阅。",
-          "question": "File Sortify 需要多少钱？"
+          "label": "隐私安全"
         },
         "4": {
-          "answer": "可以！File Sortify 包含操作历史功能，允许您在需要时查看和恢复文件整理操作，确保您的文件始终安全。",
-          "question": "我可以撤消文件整理更改吗？"
+          "label": "定价方案"
+        },
+        "5": {
+          "label": "常见问题"
         }
       }
     },
+    "hero": {
+      "eyebrow": "Mac App Store 免费下载 · 绝无订阅 · 100% 本地离线",
+      "titleLine1": "杂乱的下载文件夹，",
+      "titleLine2": "一键恢复清爽有序。",
+      "subtitle": "移动文件前先预览分类汇总，自由定制规则，随时一键撤销还原。先免费下载试用，需要无限量清理与后台实时监控时，仅需 $9.99 一次买断永久解锁。",
+      "ctaDownload": "在 Mac App Store 免费下载",
+      "ctaDownloadAria": "前往 Mac App Store 免费下载 File Sortify",
+      "ctaTryDemo": "立即试玩交互演示",
+      "ctaDemo": "观看 1 分钟产品演示视频",
+      "ctaDemoAria": "观看 File Sortify 演示视频",
+      "trust1": "免费版：每月 20 个文件 + 无限预览与撤销",
+      "trust2": "Pro 买断：$9.99 一次性付费 · 绝无订阅",
+      "trust3": "100% 本地离线 · 文件绝不离开你的 Mac"
+    },
+    "demo": {
+      "interactiveHint": "可直接点击体验 — 试试下方的「整理预览」「一键整理」「一键撤销」或「模拟新下载」",
+      "monitoringLive": "实时监控中",
+      "statusMessy": "{count} 个待整理",
+      "statusPreview": "预览中 · 匹配 {count} 个文件",
+      "statusOrganized": "已归类 {files} 个文件 → {folders} 个目录",
+      "foldersHeading": "管理目录",
+      "folderDownloads": "下载",
+      "folderDesktop": "桌面",
+      "proMultiFolderBadge": "Pro · 无限目录",
+      "quotaLabel": "本月免费额度剩余",
+      "quotaNote": "下月 1 日自动重置 · Pro 解锁无限量",
+      "btnPreview": "整理预览",
+      "btnOrganizeNow": "一键整理",
+      "btnBack": "返回",
+      "btnConfirmOrganize": "确认整理这 {count} 个文件",
+      "btnSimulateDownload": "模拟新文件下载",
+      "btnUndoAll": "一键撤销",
+      "previewBanner": "整理前预览：共匹配 {count} 个文件，将归入 {folders} 个分类目录",
+      "previewZeroDeleted": "不删除任何文件",
+      "fileCount": "{count} 个文件",
+      "autoSortedToast": "已自动归类 {file} → {folder}/",
+      "movedCleanly": "已归位 · 支持随时撤销",
+      "footerSafety": "每一次移动都会记录原始与目标路径，随时在历史记录中一键还原。",
+      "footerLocalTag": "macOS 沙盒 · 纯本地运行",
+      "categories": {
+        "documents": "文档",
+        "images": "图片",
+        "archives": "压缩包",
+        "media": "视频与音频",
+        "designCode": "设计与代码"
+      }
+    },
     "features": {
-      "heading": "强大功能",
+      "eyebrow": "为真实 Mac 工作流打磨",
+      "heading": "快、稳、完全可控，而且随时能后悔",
+      "subtitle": "既有先预览再动手的踏实安全感，也有后台实时自动归位的丝滑省心。",
+      "freeBadge": "免费包含",
       "items": {
         "0": {
-          "description": "基于文件类型、名称和内容模式，自动将文件分类到相应的文件夹中。",
-          "title": "智能自动分类"
+          "title": "整理前预览（Dry Run）",
+          "description": "动手前先只读扫描目录，清晰展示待整理总数、各分类数量与示例文件名，心里有底再执行。"
         },
         "1": {
-          "description": "创建针对您特定工作流程和偏好量身定制的整理规则。",
-          "title": "自定义规则引擎"
+          "title": "12 组默认分类 + 自定义规则",
+          "description": "内置 12 组常用分类（随 15 国界面语言自动切换名称），并向免费版完整开放自定义分类与扩展名规则。"
         },
         "2": {
-          "description": "实时监控文件夹，并在新文件到达时自动整理。",
-          "title": "实时监控"
+          "title": "后台实时自动监控",
+          "description": "持续守候下载、桌面与工作目录，浏览器刚下完的 PDF、截图或压缩包瞬间自动飞进对应文件夹。"
         },
         "3": {
-          "description": "通过全面的历史记录跟踪所有文件移动，并在需要时撤消任何更改。",
-          "title": "操作历史"
+          "title": "一键撤销与 1,000 条操作历史",
+          "description": "完整记录每次移动的原始路径和目标位置，哪怕想恢复某一个文件，点一下就能原样放回。"
         },
         "4": {
-          "description": "以安全为核心构建。您的文件永远不会离开您的 Mac，所有操作都是安全的。",
-          "title": "安全可靠"
+          "title": "智能重名保护与临时文件跳过",
+          "description": "遇到同名文件自动安全重命名绝不覆盖；自动跳过系统隐藏文件与未下载完成的浏览器临时文件。"
         },
         "5": {
-          "description": "针对 macOS 原生性能优化。在几秒钟内整理数千个文件。",
-          "title": "闪电般快速"
+          "title": "原生轻量，快如闪电",
+          "description": "Rust 原生核心 + Apple Silicon/Intel 通用包，支持菜单栏常驻、开机自启与 macOS 浅色/深色模式。"
+        }
+      }
+    },
+    "screenshots": {
+      "eyebrow": "产品实景界面",
+      "heading": "纯粹的 macOS 原生质感",
+      "subtitle": "无广告、无多余弹窗，每个页面都像系统自带工具一样简洁顺手。",
+      "prevAria": "上一张截图",
+      "nextAria": "下一张截图",
+      "items": {
+        "0": {
+          "tab": "一键自动归类",
+          "title": "杂乱下载与桌面瞬间清爽",
+          "description": "散落的 PDF、截图、压缩包与安装包按类型一键归入清晰子目录，找文件不再翻半天。"
+        },
+        "1": {
+          "tab": "多目录实时监控",
+          "title": "同时守护下载、桌面与工作目录",
+          "description": "为多个文件夹独立开启实时监听，实时查看已整理数量与监控状态，彻底解放双手。"
+        },
+        "2": {
+          "tab": "自定义规则",
+          "title": "按你的工作流自由定制分类",
+          "description": "12 组智能默认分类开箱即用，也能按需增删分类与扩展名——免费版即可完整使用。"
+        },
+        "3": {
+          "tab": "一键撤销历史",
+          "title": "每一步移动都有账可查、随时还原",
+          "description": "清晰展示原始路径与当前位置，点一下「撤销」立刻恢复原位，放心整理不怕出错。"
+        },
+        "4": {
+          "tab": "本地概览面板",
+          "title": "100% 本地运行，一目了然",
+          "description": "快速总览已整理文件数、监控状态与快捷操作，全程不联网上传，专注高效与隐私。"
+        }
+      }
+    },
+    "privacy": {
+      "eyebrow": "安全与隐私承诺",
+      "heading": "你的文件，永远只留在你的 Mac 上",
+      "subtitle": "把下载和桌面目录交给一款工具，安全感永远排第一。File Sortify 严格遵守 Apple App Sandbox 沙盒规范，全程本地执行。",
+      "points": {
+        "0": {
+          "title": "零云端上传，无需注册账号",
+          "desc": "不登录、不埋点、不上传任何文件内容或文件名。所有扫描、规则匹配与移动都在你的 Mac 本地完成。"
+        },
+        "1": {
+          "title": "先预览再整理 + 随时一键撤销",
+          "desc": "先看清每个分类要动哪些文件再确认；整理后也绝不删除任何文件，随时在历史记录里一键复原。"
+        },
+        "2": {
+          "title": "仅访问你明确授权的文件夹",
+          "desc": "基于 macOS Security-Scoped Bookmarks 机制，软件只能读取你手动选中的目录，绝不越权扫描硬盘其他位置。"
         }
       },
-      "subtitle": "完美整理文件所需的一切"
+      "sandboxTitle": "macOS 沙盒权限清单",
+      "manifestUploadKey": "cloud-file-uploads",
+      "manifestUploadVal": "0 字节 · 零上传",
+      "manifestIapKey": "pro-verification",
+      "sandboxCaption": "已通过 Mac App Store 沙盒审核 · Pro 权限通过 Apple StoreKit 2 本地离线验证。",
+      "compareTitle": "File Sortify vs 订阅制整理软件",
+      "compareOther": "传统订阅制工具",
+      "compareRows": {
+        "0": {
+          "label": "收费方式",
+          "ours": "免费试用 + $9.99 买断",
+          "theirs": "年付 $30–$60 持续扣费"
+        },
+        "1": {
+          "label": "隐私保护",
+          "ours": "100% 本地，无需账号",
+          "theirs": "强绑账号与遥测统计"
+        },
+        "2": {
+          "label": "安全可控",
+          "ours": "整理前预览 + 一键撤销",
+          "theirs": "盲目批量移动难回退"
+        },
+        "3": {
+          "label": "资源占用",
+          "ours": "轻量原生内核",
+          "theirs": "后台臃肿吃内存"
+        }
+      }
+    },
+    "pricing": {
+      "eyebrow": "透明、无套路的定价",
+      "heading": "免费开始体验，一次买断永久使用",
+      "subtitle": "先免费下载把你的目录扫一遍、试整理看看效果。需要清理几百个积压文件或开启后台实时自动整理时，仅需一杯咖啡钱永久买断 Pro。",
+      "free": {
+        "badge": "永久免费体验",
+        "name": "免费版",
+        "price": "$0",
+        "period": "Mac App Store 免费下载 · 无需绑卡",
+        "cta": "前往 Mac App Store 免费下载",
+        "features": {
+          "0": "无限次扫描与「整理前预览（Dry Run）」",
+          "1": "每月 20 个文件免费整理额度（下月 1 日重置）",
+          "2": "管理 1 个常用目录（如下载或桌面）",
+          "3": "完整自定义分类与扩展名规则（含 12 组默认规则）",
+          "4": "完整操作历史与无限次一键撤销（不扣额度）"
+        }
+      },
+      "pro": {
+        "badge": "一次性买断 · 绝无订阅",
+        "name": "File Sortify Pro",
+        "price": "$9.99",
+        "unit": "一次买断",
+        "period": "应用内单次买断 — 同一 Apple 账户多台 Mac 永久通用",
+        "cta": "免费下载 · 应用内 $9.99 解锁 Pro",
+        "note": "实际价格以你所在地区 Mac App Store 显示为准（美区参考价 $9.99 USD）。通过 Apple StoreKit 2 离线验证。",
+        "features": {
+          "0": "无限次、无限量一键整理文件（彻底解除每月 20 个限制）",
+          "1": "后台实时自动监控，新文件落地瞬间自动归类",
+          "2": "同时管理无限个文件夹（下载、桌面、工作项目目录等）",
+          "3": "包含免费版全部能力，点击整理直接一键执行更爽快",
+          "4": "终身功能更新，支持在你的所有 Mac 上一键恢复购买"
+        }
+      },
+      "legacyNoteTitle": "v1.1.0 之前已经付费购买过 File Sortify 的老用户？",
+      "legacyNoteBody": "感谢你的早期支持！更新到 v1.1.0 后，系统会通过 Apple AppTransaction 自动离线识别历史购买记录，无需任何操作即可永久保留全部 Pro 权益。"
+    },
+    "faq": {
+      "eyebrow": "常见问题",
+      "heading": "下载与升级前，你可能关心这些问题",
+      "items": {
+        "0": {
+          "question": "免费版包含哪些功能？每月 20 个额度怎么计算？",
+          "answer": "免费下载后即可无限次使用整理前预览、一键撤销、自定义分类规则，并管理 1 个文件夹。每个自然月包含 20 个文件的免费整理额度（下月 1 日自动重置）；若目录内超过 20 个文件，你可以先完整预览分类汇总，再按修改时间从新到旧免费试整理最新 20 个文件。撤销操作不消耗额度。"
+        },
+        "1": {
+          "question": "$9.99 买断 Pro 解锁什么？以后会变订阅制吗？",
+          "answer": "绝无订阅制、绝无续费。仅需应用内一次性买断（美区 $9.99 USD，各区按 App Store 当地定价折算），即可永久解锁无限文件整理、后台实时监控与无限个管理目录，同一 Apple 账户下的多台 Mac 均可免费恢复购买，并享后续更新。"
+        },
+        "2": {
+          "question": "我之前在 v1.0 付费买过 File Sortify，现在改免费了怎么办？",
+          "answer": "放心，老用户零损失！凡是在 v1.1.0 之前购买过的用户，更新后 App 会通过 Apple 原生 AppTransaction 自动验证你的首次购买版本，无需任何手动操作，永久保持完整 Pro 权限。"
+        },
+        "3": {
+          "question": "整理文件安全吗？万一归错了能恢复吗？",
+          "answer": "非常安全。File Sortify 绝不删除文件，也不覆盖同名文件（遇重名自动安全编号）；移动前可以先用「整理预览」查看具体分类清单，移动后所有记录均保留原始路径，在「历史记录」里点一下「撤销」即可原位还原。"
+        },
+        "4": {
+          "question": "需要登录账号或联网吗？会上传我的文件信息吗？",
+          "answer": "完全不需要。无需注册登录，不收集任何个人数据，也不会上传你的文件内容或文件名。所有操作 100% 在 Mac 沙盒内本地完成，连 Pro 权限也支持 StoreKit 2 本地离线验证。"
+        },
+        "5": {
+          "question": "支持哪些 Mac 机型和系统版本？",
+          "answer": "File Sortify v1.1.0 为原生通用二进制包，完美支持 Apple Silicon（M1/M2/M3/M4）和 Intel Mac，要求 macOS 13.0（Ventura）及以上系统，内置简体中文等 15 种界面语言。"
+        }
+      }
+    },
+    "cta": {
+      "badge": "免费下载 · $9.99 一次性买断 Pro",
+      "heading": "30 秒，把杂乱的下载目录变成治愈风景",
+      "subtitle": "现在就免费下载体验整理前预览与自定义规则，好用再一次性买断永久解锁。",
+      "button": "在 Mac App Store 免费下载",
+      "buttonAria": "前往 Mac App Store 免费下载 File Sortify",
+      "requirements": "支持 macOS 13.0+ · Apple Silicon 与 Intel 通用 · 100% 本地离线 · 绝无订阅"
     },
     "footer": {
       "brand": "File Sortify",
-      "contactAria": "通过电子邮件联系我们",
-      "copyright": "© {year} File Sortify。由 <link>TinyKit</link> 用 ❤️ 打造。",
-      "emailLabel": "电子邮件",
-      "logoAlt": "File Sortify 标志",
-      "privacyAria": "查看隐私政策",
+      "logoAlt": "File Sortify 图标",
+      "tagline": "简洁、私密、高效的 macOS 本地自动文件整理工具。",
+      "downloadLink": "Mac App Store",
+      "supportLink": "技术支持",
+      "contactAria": "通过邮件联系技术支持",
       "privacyLink": "隐私政策",
+      "privacyAria": "查看隐私政策",
+      "termsLink": "服务条款",
       "termsAria": "查看服务条款",
-      "termsLink": "服务条款"
-    },
-    "hero": {
-      "ctaDemo": "观看演示",
-      "ctaDemoAria": "观看演示视频",
-      "ctaDownload": "在 Mac App Store 下载",
-      "ctaDownloadAria": "在 Mac App Store 下载 File Sortify",
-      "subtitle": "将您混乱的下载文件夹转变为整洁的天堂。File Sortify 基于类型、自定义规则和实时监控智能分类您的文件。",
-      "title": "自动整理您的文件！"
-    },
-    "howItWorks": {
-      "heading": "工作原理",
-      "stepAria": "第 {number} 步",
-      "steps": {
-        "0": {
-          "description": "选择要整理的文件夹 - 通常是您的下载文件夹",
-          "imageAlt": "选择文件夹界面",
-          "title": "选择文件夹"
-        },
-        "1": {
-          "description": "设置自定义规则或使用我们的智能默认值进行自动分类",
-          "imageAlt": "配置规则界面",
-          "title": "配置规则"
-        },
-        "2": {
-          "description": "File Sortify 在后台自动整理您的文件",
-          "imageAlt": "坐享其成界面",
-          "title": "坐享其成"
-        }
-      },
-      "subtitle": "3 个简单步骤完成整理"
-    },
-    "meta": {
-      "applicationName": "File Sortify",
-      "description": "使用 File Sortify 自动整理您的 Mac 文件。智能文件管理工具，支持自动分类、自定义规则和下载文件夹实时监控。",
-      "jsonLdDescription": "使用 File Sortify 自动整理您的文件。智能文件管理工具，支持按类型、自定义规则和实时监控整理文件。",
-      "keyFeatures": "自动分类、自定义规则、实时监控、操作历史",
-      "ogDescription": "使用 File Sortify 自动整理您的文件。智能文件管理工具，支持按类型、自定义规则和实时监控整理文件。",
-      "ogImageAlt": "自动整理 Mac 文件 | File Sortify",
-      "ogTitle": "自动整理 Mac 文件 | File Sortify",
-      "productType": "Mac 实用软件",
-      "targetAudience": "需要自动整理文件的 Mac 用户",
-      "title": "自动整理 Mac 文件 | File Sortify",
-      "twitterDescription": "使用 File Sortify 自动整理您的文件。智能文件管理工具。",
-      "twitterTitle": "自动整理 Mac 文件 | File Sortify",
-      "useCases": "整理下载文件夹、按类型排序文件、自动化文件管理、清理桌面文件"
-    },
-    "nav": {
-      "brand": "File Sortify",
-      "downloadForMac": "Mac 版下载",
-      "items": {
-        "0": {
-          "label": "功能"
-        },
-        "1": {
-          "label": "工作原理"
-        },
-        "2": {
-          "label": "截图"
-        },
-        "3": {
-          "label": "定价"
-        }
-      },
-      "logoAlt": "File Sortify 标志"
-    },
-    "pricing": {
-      "badgeText": "超值之选",
-      "cta": "购买 $9.99",
-      "features": {
-        "0": "免费试用中的所有功能",
-        "1": "无限使用",
-        "2": "终身更新",
-        "3": "所有未来功能",
-        "4": "一次付费，永久使用"
-      },
-      "heading": "一次性购买",
-      "licenseDescription": "终身访问 File Sortify，包含所有功能和更新",
-      "licenseName": "File Sortify 终身许可证",
-      "lifetimeTitle": "终身许可证",
-      "period": "/一次性",
-      "subtitle": "获得 File Sortify 的终身访问权限"
-    },
-    "screenshots": {
-      "heading": "美观直观的界面",
-      "items": {
-        "0": {
-          "description": "监控和控制所有文件操作",
-          "title": "主仪表板"
-        },
-        "1": {
-          "description": "创建强大的整理规则",
-          "title": "自定义规则"
-        },
-        "2": {
-          "description": "跟踪和查看所有文件移动",
-          "title": "操作历史"
-        }
-      },
-      "subtitle": "专为 macOS 设计"
-    },
-    "testimonials": {
-      "heading": "Mac 用户喜爱的工具",
-      "items": {
-        "0": {
-          "content": "File Sortify 完全改变了我管理下载文件夹的方式。就像有一个专门处理文件整理的私人助理！",
-          "name": "Sarah Chen",
-          "role": "设计师"
-        },
-        "1": {
-          "content": "自定义规则功能令人难以置信。我已经设置好完美整理我的工作文件。每周为我节省数小时！",
-          "name": "Mark Johnson",
-          "role": "开发者"
-        },
-        "2": {
-          "content": "终于找到一个真正好用的 Mac 应用！界面简洁、功能强大，而且尊重我的隐私。强烈推荐！",
-          "name": "Emily Rodriguez",
-          "role": "摄影师"
-        }
-      },
-      "starRatingAria": "五星评分",
-      "subtitle": "听听我们的客户怎么说"
+      "copyright": "© {year} File Sortify · 由 <link>TinyKit</link> 匠心打造。"
     }
   },
   "Index": {

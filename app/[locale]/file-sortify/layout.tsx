@@ -1,5 +1,21 @@
 import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
+import { Plus_Jakarta_Sans, JetBrains_Mono } from 'next/font/google';
+import { resolveScreenshotLocale } from './data/page-data';
+
+const plusJakartaSans = Plus_Jakarta_Sans({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700', '800'],
+  variable: '--font-fs-sans',
+  display: 'swap',
+});
+
+const jetBrainsMono = JetBrains_Mono({
+  subsets: ['latin'],
+  weight: ['400', '500', '600'],
+  variable: '--font-fs-mono',
+  display: 'swap',
+});
 
 export async function generateMetadata({
   params,
@@ -8,6 +24,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'FileSortify.meta' });
+  const imgLocale = resolveScreenshotLocale(locale);
 
   const localeMap: Record<string, string> = {
     en: 'en_US',
@@ -21,28 +38,31 @@ export async function generateMetadata({
     fr: 'fr_FR',
   };
 
+  const localizedPath =
+    locale === 'en' ? '/file-sortify' : `/${locale}/file-sortify`;
+  const ogImageUrl = `https://www.tinykit.app/file-sortify/screenshots/${imgLocale}/01-auto-sort-downloads.webp`;
+
   return {
     title: t('title'),
     icons: {
       icon: '/file-sortify-icon.ico',
+      apple: '/fileSortify-logo-1.png',
     },
     description: t('description'),
     keywords: [
-      // 问题类关键词
       'messy downloads folder mac',
       'how to organize files on mac automatically',
       'mac auto sort files',
       'clean up downloads folder mac',
-      // 解决方案类关键词
       'automatic file organizer mac',
       'downloads folder organizer app',
       'mac file management software',
       'auto sort files by type mac',
-      // 品牌相关关键词 (保持在后面)
+      'free mac file organizer',
       'file sortify',
     ],
     alternates: {
-      canonical: locale === 'en' ? '/file-sortify' : `/${locale}/file-sortify`,
+      canonical: localizedPath,
       languages: {
         en: '/file-sortify',
         zh: '/zh/file-sortify',
@@ -59,15 +79,15 @@ export async function generateMetadata({
     openGraph: {
       type: 'website',
       locale: localeMap[locale] || 'en_US',
-      url: `https://www.tinykit.app${locale === 'en' ? '' : `/${locale}`}/file-sortify`,
+      url: `https://www.tinykit.app${localizedPath}`,
       title: t('ogTitle'),
       description: t('ogDescription'),
       siteName: 'TinyKit',
       images: [
         {
-          url: 'https://cdn.tinykit.app/file-sortify/images/og-image.png',
-          width: 1200,
-          height: 630,
+          url: ogImageUrl,
+          width: 1600,
+          height: 1000,
           alt: t('ogImageAlt'),
         },
       ],
@@ -76,11 +96,10 @@ export async function generateMetadata({
       card: 'summary_large_image',
       title: t('twitterTitle'),
       description: t('twitterDescription'),
-      images: ['https://cdn.tinykit.app/file-sortify/images/og-image.png'],
+      images: [ogImageUrl],
       creator: '@GeekfanBo',
     },
     other: {
-      // AI-friendly metadata for LLMs
       'application-name': t('applicationName'),
       'product-type': t('productType'),
       'target-audience': t('targetAudience'),
@@ -90,44 +109,16 @@ export async function generateMetadata({
   };
 }
 
-export default async function FileSortifyLayout({
+export default function FileSortifyLayout({
   children,
-  params,
 }: {
   children: React.ReactNode;
-  params: Promise<{ locale: string }>;
 }) {
-  const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: 'FileSortify.meta' });
-
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'SoftwareApplication',
-    name: t('applicationName'),
-    operatingSystem: 'macOS',
-    applicationCategory: 'UtilitiesApplication',
-    offers: {
-      '@type': 'Offer',
-      price: '9.99',
-      priceCurrency: 'USD',
-    },
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '5.0',
-      ratingCount: '10000',
-    },
-    image: 'https://cdn.tinykit.app/file-sortify/images/logo.png',
-    description: t('jsonLdDescription'),
-    url: `https://www.tinykit.app${locale === 'en' ? '' : `/${locale}`}/file-sortify`,
-  };
-
   return (
-    <>
-      <script
-        type='application/ld+json'
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+    <div
+      className={`${plusJakartaSans.variable} ${jetBrainsMono.variable} fs-page`}
+    >
       {children}
-    </>
+    </div>
   );
 }

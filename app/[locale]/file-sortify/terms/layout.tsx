@@ -12,7 +12,7 @@ export async function generateMetadata({
   return {
     title: 'Terms of Service - File Sortify',
     description:
-      'File Sortify Terms of Service - Legal terms and conditions for using File Sortify Mac application. One-time purchase, lifetime access, offline operation.',
+      'File Sortify Terms of Service - Free download on Mac App Store with optional $9.99 one-time Pro lifetime unlock, no subscriptions, 100% local offline operation.',
     keywords:
       'terms of service, tos, file sortify, license agreement, mac app terms, user agreement',
     alternates: {

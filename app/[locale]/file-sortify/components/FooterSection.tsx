@@ -1,92 +1,82 @@
 'use client';
 
-import { useTranslations } from 'next-intl';
-import Link from 'next/link';
 import Image from 'next/image';
-import FontAwesomeIcon from '@/app/components/FontAwesomeIcon';
-import { siteConfig } from '../data/site-config';
+import { useTranslations } from 'next-intl';
+import { Link } from '@/i18n/routing';
+import { productConfig, siteConfig } from '../data/site-config';
 
 export default function FooterSection() {
   const t = useTranslations('FileSortify.footer');
 
   return (
-    <footer className='bg-gray-900 text-white py-8 sm:py-12' role='contentinfo'>
-      <div className='container mx-auto px-6'>
-        <div className='flex flex-col md:flex-row justify-between items-center gap-5 sm:gap-8'>
-          <div className='flex items-center justify-center md:justify-start'>
-            <Image
-              src={siteConfig.logo}
-              alt={t('logoAlt')}
-              width={30}
-              height={30}
-              className='mr-3'
-            />
-            <span className='text-xl md:text-2xl font-bold text-gray-400'>
-              {t('brand')}
-            </span>
-          </div>
-          <nav
-            className='flex flex-wrap justify-center items-center gap-x-5 sm:gap-x-6 gap-y-2 sm:gap-y-4'
-            aria-label='Footer navigation'
+    <footer
+      className='bg-[#F5F6F8] border-t border-[#E2E6EE] py-10 sm:py-12'
+      role='contentinfo'
+    >
+      <div className='max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center'>
+        <div className='flex items-center justify-center gap-3 mb-2'>
+          <Image
+            src={siteConfig.logo}
+            alt={t('logoAlt')}
+            width={32}
+            height={32}
+            className='w-8 h-8 rounded-lg shadow-xs border border-black/5'
+          />
+          <span className='fs-display text-lg font-bold text-[#111827]'>
+            {t('brand')}
+          </span>
+        </div>
+
+        <p className='text-xs sm:text-sm text-[#4B5563] mb-6'>{t('tagline')}</p>
+
+        <nav
+          className='flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-[#4B5563] mb-6'
+          aria-label='Footer navigation'
+        >
+          <a
+            href={productConfig.appStoreUrl}
+            target='_blank'
+            rel='noopener noreferrer'
+            className='hover:text-[#0066D6] transition-colors py-1'
           >
-            <a
-              href={`mailto:${siteConfig.email}`}
-              className='text-gray-400 hover:text-white transition flex items-center text-sm sm:text-base'
-              target='_blank'
-              rel='noopener noreferrer'
-              aria-label={t('contactAria')}
-            >
-              <FontAwesomeIcon
-                name='fas fa-envelope'
-                className='mr-2'
-                aria-hidden='true'
-              />
-              <span className='hidden sm:inline'>{siteConfig.email}</span>
-              <span className='sm:hidden'>{t('emailLabel')}</span>
-            </a>
-            <Link
-              href='/file-sortify/privacy'
-              className='text-gray-400 hover:text-white transition flex items-center text-sm sm:text-base'
-              aria-label={t('privacyAria')}
-            >
-              <FontAwesomeIcon
-                name='fas fa-shield-alt'
-                className='mr-2'
-                aria-hidden='true'
-              />
-              {t('privacyLink')}
-            </Link>
-            <Link
-              href='/file-sortify/terms'
-              className='text-gray-400 hover:text-white transition flex items-center text-sm sm:text-base'
-              aria-label={t('termsAria')}
-            >
-              <FontAwesomeIcon
-                name='fas fa-file-contract'
-                className='mr-2'
-                aria-hidden='true'
-              />
-              {t('termsLink')}
-            </Link>
-          </nav>
-        </div>
-        <div className='border-t border-gray-800 mt-5 sm:mt-8 pt-4 sm:pt-6 text-center text-gray-400'>
-          <p className='text-sm'>
-            {t.rich('copyright', {
-              year: new Date().getFullYear(),
-              link: (chunks) => (
-                <a
-                  href='https://tinykit.app'
-                  target='_blank'
-                  rel='noopener noreferrer'
-                  className='text-gray-200 hover:text-white transition'
-                >
-                  {chunks}
-                </a>
-              ),
-            })}
-          </p>
-        </div>
+            {t('downloadLink')}
+          </a>
+          <a
+            href={`mailto:${siteConfig.email}`}
+            className='hover:text-[#0066D6] transition-colors py-1'
+            aria-label={t('contactAria')}
+          >
+            {t('supportLink')}
+          </a>
+          <Link
+            href='/file-sortify/privacy'
+            className='hover:text-[#0066D6] transition-colors py-1'
+            aria-label={t('privacyAria')}
+          >
+            {t('privacyLink')}
+          </Link>
+          <Link
+            href='/file-sortify/terms'
+            className='hover:text-[#0066D6] transition-colors py-1'
+            aria-label={t('termsAria')}
+          >
+            {t('termsLink')}
+          </Link>
+        </nav>
+
+        <p className='text-xs text-[#6B7280]'>
+          {t.rich('copyright', {
+            year: new Date().getFullYear(),
+            link: (chunks) => (
+              <Link
+                href='/'
+                className='text-[#111827] font-medium hover:text-[#0066D6] transition-colors'
+              >
+                {chunks}
+              </Link>
+            ),
+          })}
+        </p>
       </div>
     </footer>
   );

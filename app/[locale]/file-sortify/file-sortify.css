@@ -1,0 +1,122 @@
+/* Scoped visual system for the File Sortify landing page.
+   Aesthetic: Dieter Rams Functionalist + Apple macOS Native Craft. */
+
+.fs-page {
+  --fs-bg: #f8f9fb;
+  --fs-surface: #ffffff;
+  --fs-surface-low: #f4f6fa;
+  --fs-surface-muted: #eef1f6;
+  --fs-border: #e2e6ee;
+  --fs-border-strong: #cdd4e0;
+  --fs-ink: #111827;
+  --fs-ink-muted: #4b5563;
+  --fs-primary: #0066d6;
+  --fs-primary-bright: #007aff;
+  --fs-primary-soft: #eaf3ff;
+  --fs-primary-ink: #004696;
+  --fs-pro: #4f46e5;
+  --fs-pro-soft: #eef2ff;
+  --fs-emerald: #10b981;
+  --fs-emerald-soft: #ecfdf5;
+  --fs-emerald-ink: #065f46;
+  --fs-amber: #d97706;
+  --fs-amber-soft: #fffbeb;
+  --fs-amber-ink: #92400e;
+
+  background-color: var(--fs-bg);
+  color: var(--fs-ink);
+  font-family: var(--font-fs-sans), -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif;
+}
+
+.fs-display {
+  font-family: var(--font-fs-sans), -apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif;
+  letter-spacing: -0.028em;
+}
+
+.fs-mono {
+  font-family: var(--font-fs-mono), ui-monospace, 'SF Mono', Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle precision grid backdrop for Hero */
+.fs-hero-grid {
+  background-image:
+    linear-gradient(to right, rgba(0, 102, 214, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 102, 214, 0.045) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Realistic elevated macOS window shadow */
+.fs-window-shadow {
+  box-shadow:
+    0 1px 2px rgba(15, 23, 42, 0.06),
+    0 14px 36px -10px rgba(15, 23, 42, 0.14),
+    0 36px 72px -20px rgba(0, 102, 214, 0.14);
+}
+
+/* Tactile Dieter Rams card hover */
+.fs-card {
+  transition:
+    border-color 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.fs-card:hover {
+  border-color: var(--fs-border-strong);
+  box-shadow: 0 12px 28px -12px rgba(15, 23, 42, 0.1);
+  transform: translateY(-2px);
+}
+
+/* Dark architectural grid for privacy & sandbox section */
+.fs-dark-grid {
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.07) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+/* Subtle entrance animation */
+@keyframes fsReveal {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fs-reveal {
+  animation: fsReveal 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Live monitoring pulse dot */
+@keyframes fsPulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(1.35);
+  }
+}
+
+.fs-pulse {
+  animation: fsPulse 2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fs-reveal,
+  .fs-pulse {
+    animation: none;
+  }
+  .fs-card,
+  .fs-card:hover {
+    transition: none;
+    transform: none;
+  }
+}

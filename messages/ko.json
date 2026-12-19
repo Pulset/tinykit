@@ -233,201 +233,306 @@
     "viewTerms": "서비스 약관 보기"
   },
   "FileSortify": {
+    "meta": {
+      "applicationName": "File Sortify",
+      "title": "File Sortify for Mac — 무료 자동 파일 정리 및 실시간 폴더 모니터링",
+      "description": "Mac App Store에서 무료 다운로드. 정리 미리보기, 사용자 지정 규칙, 원클릭 실행 취소 및 매월 20개 무료 정리 제공. $9.99 일회성 Pro 구매로 무제한 정리와 실시간 모니터링 영구 잠금 해제. 구독 없음, 100% 로컬 작동.",
+      "ogTitle": "File Sortify for Mac — 다운로드·데스크톱 폴더 원클릭 자동 정리",
+      "ogDescription": "무제한 정리 미리보기·실행 취소·사용자 지정 규칙·월 20개 무료 정리 지원. 구독 없이 $9.99 일회성 구매로 Pro 영구 잠금 해제.",
+      "ogImageAlt": "File Sortify — Mac 자동 파일 정리 앱",
+      "twitterTitle": "File Sortify for Mac — 무료 자동 파일 정리기 (구독 없음)",
+      "twitterDescription": "지저분한 다운로드 폴더를 원클릭으로 정리하세요. 무료 다운로드, $9.99 평생 Pro 잠금 해제.",
+      "jsonLdDescription": "정리 미리보기(드라이 런), 사용자 지정 규칙, 원클릭 실행 취소 및 실시간 폴더 모니터링을 지원하는 macOS 로컬 파일 정리 앱. 월 20개 무료, $9.99 일회성 Pro 구매.",
+      "productType": "macOS 유틸리티 앱",
+      "targetAudience": "구독 없이 다운로드와 데스크톱 폴더를 깔끔하게 관리하려는 Mac 사용자",
+      "keyFeatures": "정리 미리보기, 사용자 지정 규칙, 실시간 모니터링, 원클릭 실행 취소, 100% 로컬 오프라인",
+      "useCases": "다운로드 폴더 정리, 데스크톱 스크린샷·PDF 자동 분류, 작업 폴더 실시간 모니터링"
+    },
+    "page": {
+      "skipToContent": "본문으로 건너뛰기"
+    },
     "breadcrumb": {
       "home": "홈",
       "product": "File Sortify"
     },
-    "cta": {
-      "button": "Mac App Store에서 다운로드",
-      "buttonAria": "Mac App Store에서 File Sortify 다운로드",
-      "heading": "디지털 환경을 정리할 준비가 되셨나요?",
-      "subtitle": "파일 관리를 간소화한 수천 명의 Mac 사용자와 함께하세요"
-    },
-    "faq": {
-      "items": {
-        "0": {
-          "answer": "File Sortify는 파일 유형, 사용자 정의 규칙 및 실시간 모니터링을 기반으로 파일을 자동으로 분류하고 정리하는 Mac 전용 스마트 파일 관리 도구입니다. 다운로드 폴더와 데스크탑을 깔끔하게 유지하는 데 완벽한 솔루션입니다.",
-          "question": "File Sortify란 무엇인가요?"
-        },
-        "1": {
-          "answer": "File Sortify는 스마트 자동 분류 기능을 사용하여 파일 유형(문서, 이미지, 비디오 등)별로 파일을 정리합니다. 특정 파일 유형이나 이름에 대한 사용자 정의 규칙을 만들 수 있으며, 폴더를 실시간으로 감시하여 새로운 파일이 들어오는 즉시 자동으로 정리합니다.",
-          "question": "File Sortify는 어떻게 파일을 정리하나요?"
-        },
-        "2": {
-          "answer": "File Sortify는 macOS 전용으로 설계되었습니다. macOS를 실행하는 모든 최신 Mac에서 작동하며 Mac 파일 시스템과 완벽하게 통합됩니다.",
-          "question": "File Sortify는 내 Mac과 호환되나요?"
-        },
-        "3": {
-          "answer": "File Sortify는 20달러(USD)의 일회성 구매로 이용 가능합니다. 평생 이용권, 무제한 사용, 평생 업데이트 및 향후 추가될 모든 기능을 포함하며 구독료가 전혀 없습니다.",
-          "question": "File Sortify의 가격은 얼마인가요?"
-        },
-        "4": {
-          "answer": "네! File Sortify에는 작업 내역 기능이 있어 파일 정리 작업을 검토하고 필요한 경우 되돌릴 수 있으므로 파일이 항상 안전하게 보호됩니다.",
-          "question": "파일 정리 작업을 취소할 수 있나요?"
-        }
-      }
-    },
-    "features": {
-      "heading": "강력한 기능",
-      "items": {
-        "0": {
-          "description": "파일 유형, 이름 및 내용 패턴을 기반으로 파일을 적절한 폴더로 자동 분류합니다.",
-          "title": "스마트 자동 분류"
-        },
-        "1": {
-          "description": "사용자의 워크플로우와 선호도에 맞춘 개인화된 정렬 규칙을 만듭니다.",
-          "title": "사용자 정의 규칙 엔진"
-        },
-        "2": {
-          "description": "폴더를 실시간으로 모니터링하여 새로운 파일이 들어오면 즉시 자동으로 정리합니다.",
-          "title": "실시간 모니터링"
-        },
-        "3": {
-          "description": "포괄적인 기록 로그를 통해 모든 파일 이동을 추적하고 필요한 경우 변경 사항을 되돌릴 수 있습니다.",
-          "title": "작업 내역"
-        },
-        "4": {
-          "description": "보안을 최우선으로 구축되었습니다. 파일은 Mac 외부로 나가지 않으며 모든 작업이 안전합니다.",
-          "title": "안전 및 보안"
-        },
-        "5": {
-          "description": "macOS 네이티브 성능에 최적화되어 수천 개의 파일을 몇 초 만에 정리합니다.",
-          "title": "압도적인 속도"
-        }
-      },
-      "subtitle": "파일을 완벽하게 정리하는 데 필요한 모든 기능"
-    },
-    "footer": {
-      "brand": "File Sortify",
-      "contactAria": "이메일 문의",
-      "copyright": "© {year} File Sortify. <link>TinyKit</link>에서 ❤️로 제작.",
-      "emailLabel": "이메일",
-      "logoAlt": "File Sortify 로고",
-      "privacyAria": "개인정보 처리방침 보기",
-      "privacyLink": "개인정보 처리방침",
-      "termsAria": "서비스 약관 보기",
-      "termsLink": "서비스 약관"
-    },
-    "hero": {
-      "ctaDemo": "데모 보기",
-      "ctaDemoAria": "데모 비디오 보기",
-      "ctaDownload": "Mac App Store에서 다운로드",
-      "ctaDownloadAria": "Mac App Store에서 File Sortify 다운로드",
-      "subtitle": "무질서한 다운로드 폴더를 정리된 낙원으로 바꿔보세요. File Sortify는 파일 유형, 사용자 정의 규칙 및 실시간 모니터링을 기반으로 파일을 지능적으로 분류합니다.",
-      "title": "파일 정리의 자동화!"
-    },
-    "howItWorks": {
-      "heading": "사용법",
-      "stepAria": "{number}단계",
-      "steps": {
-        "0": {
-          "description": "정리하려는 폴더를 선택하세요 (일반적으로 다운로드 폴더)",
-          "imageAlt": "폴더 선택 인터페이스",
-          "title": "폴더 선택"
-        },
-        "1": {
-          "description": "사용자 정의 규칙을 설정하거나 스마트 기본 설정으로 자동 분류하세요",
-          "imageAlt": "규칙 설정 인터페이스",
-          "title": "규칙 설정"
-        },
-        "2": {
-          "description": "File Sortify가 백그라운드에서 파일을 자동으로 정리합니다",
-          "imageAlt": "편안하게 기다리세요",
-          "title": "자동 정리"
-        }
-      },
-      "subtitle": "단 3단계로 끝나는 깔끔한 정리"
-    },
-    "meta": {
-      "applicationName": "File Sortify",
-      "description": "File Sortify로 Mac 파일을 자동으로 정리하세요. 다운로드 폴더를 위한 자동 분류, 사용자 정의 규칙 및 실시간 모니터링을 지원하는 스마트 파일 관리 도구입니다.",
-      "jsonLdDescription": "File Sortify로 파일을 자동으로 정리하세요. 파일 유형, 사용자 정의 규칙 및 실시간 모니터링을 통해 파일을 분류하는 지능형 파일 관리 도구입니다.",
-      "keyFeatures": "자동 분류, 사용자 정의 규칙, 실시간 모니터링, 작업 내역",
-      "ogDescription": "File Sortify로 파일을 자동으로 정리하세요. 파일 유형, 사용자 정의 규칙 및 실시간 모니터링을 통해 파일을 분류하는 지능형 파일 관리 도구입니다.",
-      "ogImageAlt": "Mac 파일 자동 정리 | File Sortify",
-      "ogTitle": "Mac 파일 자동 정리 | File Sortify",
-      "productType": "Mac 유틸리티 소프트웨어",
-      "targetAudience": "파일 자동 정리가 필요한 Mac 사용자",
-      "title": "Mac 파일 자동 정리 | File Sortify",
-      "twitterDescription": "File Sortify로 파일을 자동으로 정리하세요. 지능형 파일 관리 도구입니다.",
-      "twitterTitle": "Mac 파일 자동 정리 | File Sortify",
-      "useCases": "다운로드 폴더 정리, 파일 유형별 정렬, 파일 관리 자동화, 바탕화면 정리"
-    },
     "nav": {
       "brand": "File Sortify",
-      "downloadForMac": "Mac용 다운로드",
+      "logoAlt": "File Sortify 로고",
+      "badge": "macOS 13+",
+      "downloadForMac": "무료 다운로드",
+      "downloadNow": "Mac App Store에서 무료 다운로드",
+      "downloadAria": "Mac App Store에서 File Sortify 무료 다운로드",
+      "openMenu": "메뉴 열기",
+      "closeMenu": "메뉴 닫기",
       "items": {
         "0": {
-          "label": "기능"
+          "label": "라이브 데모"
         },
         "1": {
-          "label": "사용법"
+          "label": "기능"
         },
         "2": {
           "label": "스크린샷"
         },
         "3": {
+          "label": "개인정보 보호"
+        },
+        "4": {
           "label": "가격"
+        },
+        "5": {
+          "label": "FAQ"
         }
-      },
-      "logoAlt": "File Sortify 로고"
+      }
     },
-    "pricing": {
-      "badgeText": "최고의 가치",
-      "cta": "9.99달러에 구매",
-      "features": {
-        "0": "무료 체험판의 모든 기능",
-        "1": "무제한 사용",
-        "2": "평생 업데이트",
-        "3": "향후 모든 신기능",
-        "4": "일회성 결제로 평생 소장"
-      },
-      "heading": "일회성 구매",
-      "licenseDescription": "모든 기능과 업데이트를 포함하는 File Sortify 평생 이용권",
-      "licenseName": "File Sortify 평생 라이선스",
-      "lifetimeTitle": "평생 라이선스",
-      "period": "/일회성",
-      "subtitle": "File Sortify 평생 이용권을 확보하세요"
+    "hero": {
+      "eyebrow": "Mac App Store 무료 다운로드 · 구독 없음 · 100% 로컬",
+      "titleLine1": "어지러운 다운로드 폴더,",
+      "titleLine2": "원클릭으로 깔끔하게 정리.",
+      "subtitle": "파일을 옮기기 전에 먼저 미리보기로 확인하고, 나만의 규칙을 자유롭게 설정하며, 언제든 원클릭으로 되돌리세요. 무료로 시작하고 필요할 때 $9.99 일회성 구매로 무제한 정리와 실시간 모니터링을 영구 해제하세요.",
+      "ctaDownload": "Mac App Store에서 무료 다운로드",
+      "ctaDownloadAria": "Mac App Store에서 File Sortify 무료 다운로드",
+      "ctaTryDemo": "인터랙티브 데모 체험",
+      "ctaDemo": "1분 소개 영상 보기",
+      "ctaDemoAria": "File Sortify 소개 영상 보기",
+      "trust1": "무료: 월 20개 정리 + 무제한 미리보기·실행 취소",
+      "trust2": "Pro: $9.99 일회성 결제 · 구독 없음",
+      "trust3": "100% 로컬 오프라인 · 클라우드 업로드 없음"
+    },
+    "demo": {
+      "interactiveHint": "직접 눌러보세요 — 아래에서 정리 미리보기, 지금 정리, 실행 취소, 새 다운로드 시뮬레이션을 체험할 수 있습니다",
+      "monitoringLive": "실시간 감시 중",
+      "statusMessy": "미정리 {count}개",
+      "statusPreview": "미리보기 · {count}개 일치",
+      "statusOrganized": "{files}개 정리 완료 → {folders}개 폴더",
+      "foldersHeading": "관리 폴더",
+      "folderDownloads": "다운로드",
+      "folderDesktop": "데스크톱",
+      "proMultiFolderBadge": "Pro · 무제한 폴더",
+      "quotaLabel": "이번 달 무료 정리 잔여",
+      "quotaNote": "매월 1일 초기화 · Pro에서 무제한 해제",
+      "btnPreview": "정리 미리보기",
+      "btnOrganizeNow": "지금 정리",
+      "btnBack": "뒤로",
+      "btnConfirmOrganize": "{count}개 파일 정리하기",
+      "btnSimulateDownload": "새 다운로드 시뮬레이션",
+      "btnUndoAll": "원클릭 실행 취소",
+      "previewBanner": "미리보기: 일치하는 {count}개 파일이 {folders}개 폴더로 이동합니다",
+      "previewZeroDeleted": "파일 삭제 없음",
+      "fileCount": "{count}개 파일",
+      "autoSortedToast": "자동 분류됨: {file} → {folder}/",
+      "movedCleanly": "정리 완료 · 언제든 복원 가능",
+      "footerSafety": "모든 이동 기록이 저장되어 언제든 원클릭으로 원래 위치로 되돌릴 수 있습니다.",
+      "footerLocalTag": "macOS 앱 샌드박스 · 오프라인",
+      "categories": {
+        "documents": "문서",
+        "images": "이미지",
+        "archives": "압축 파일",
+        "media": "비디오 및 오디오",
+        "designCode": "디자인 및 코드"
+      }
+    },
+    "features": {
+      "eyebrow": "실제 Mac 워크플로에 최적화",
+      "heading": "빠르고 예측 가능하며 언제든 되돌릴 수 있습니다",
+      "subtitle": "수백 개의 쌓인 파일을 안전하게 비우고, 새 파일은 자동으로 제자리에 정리하세요.",
+      "freeBadge": "무료 포함",
+      "items": {
+        "0": {
+          "title": "정리 미리보기 (Dry Run)",
+          "description": "파일을 이동하기 전에 일치하는 파일 수, 카테고리별 분류 및 샘플 파일 이름을 미리 확인하세요."
+        },
+        "1": {
+          "title": "12개 기본 카테고리 및 사용자 지정 규칙",
+          "description": "15개 언어에 자동 대응하는 12개 기본 분류와 함께 사용자 지정 카테고리·확장자 규칙을 무료 버전에서도 자유롭게 편집할 수 있습니다."
+        },
+        "2": {
+          "title": "실시간 폴더 모니터링",
+          "description": "다운로드, 데스크톱, 업무 폴더를 백그라운드에서 감시하여 새 파일이 도착하는 즉시 자동 분류합니다."
+        },
+        "3": {
+          "title": "원클릭 실행 취소 및 작업 기록",
+          "description": "최대 1,000건의 이동 기록에 원래 경로와 현재 경로를 저장해 언제든 한 번의 클릭으로 복원합니다."
+        },
+        "4": {
+          "title": "스마트 충돌 방지 및 임시 파일 보호",
+          "description": "중복 파일명은 덮어쓰지 않고 안전하게 이름 변경하며, 숨김 파일과 다운로드 중인 임시 파일은 자동으로 건너뜁니다."
+        },
+        "5": {
+          "title": "가볍고 빠른 네이티브 macOS 설계",
+          "description": "고성능 Rust 코어와 Apple Silicon·Intel 유니버설 바이너리, 메뉴 막대 지원, 로그인 시 실행, 라이트/다크 모드를 제공합니다."
+        }
+      }
     },
     "screenshots": {
-      "heading": "아름답고 직관적인 인터페이스",
+      "eyebrow": "앱 인터페이스",
+      "heading": "Finder처럼 깔끔한 네이티브 디자인",
+      "subtitle": "불필요한 요소 없이 파일 정리에만 집중한 macOS 인터페이스.",
+      "prevAria": "이전 스크린샷",
+      "nextAria": "다음 스크린샷",
       "items": {
         "0": {
-          "description": "모든 파일 작업을 모니터링하고 제어하세요",
-          "title": "메인 대시보드"
+          "tab": "자동 분류",
+          "title": "다운로드와 데스크톱을 즉시 깔끔하게",
+          "description": "흩어진 PDF, 스크린샷, ZIP, 설치 파일을 단 몇 초 만에 유형별 폴더로 정리합니다."
         },
         "1": {
-          "description": "강력한 정리 규칙을 만드세요",
-          "title": "사용자 정의 규칙"
+          "tab": "실시간 모니터링",
+          "title": "여러 폴더를 동시에 실시간 감시",
+          "description": "다운로드, 데스크톱, 프로젝트 폴더를 동시에 모니터링하며 폴더별 상태를 한눈에 확인하세요."
         },
         "2": {
-          "description": "모든 파일 이동 내역을 추적하고 검토하세요",
-          "title": "작업 내역"
+          "tab": "사용자 지정 규칙",
+          "title": "내 워크플로에 맞춘 분류 규칙",
+          "description": "12개의 기본 분류 외에도 나만의 카테고리와 확장자 규칙을 무료로 자유롭게 구성할 수 있습니다."
+        },
+        "3": {
+          "tab": "원클릭 실행 취소",
+          "title": "정확한 경로 기록과 즉시 복원",
+          "description": "모든 이동 내역의 원본 경로와 현재 위치를 확인하고 원클릭으로 안전하게 되돌립니다."
+        },
+        "4": {
+          "tab": "로컬 대시보드",
+          "title": "100% 로컬 현황 및 빠른 작업",
+          "description": "정리된 파일 수와 감시 상태를 한눈에 확인하며 클라우드 업로드 없이 로컬에서 즉시 실행합니다."
         }
-      },
-      "subtitle": "macOS만을 위해 설계되었습니다"
+      }
     },
-    "testimonials": {
-      "heading": "Mac 사용자들이 사랑하는 앱",
-      "items": {
+    "privacy": {
+      "eyebrow": "안전성 및 개인정보 보호",
+      "heading": "파일은 절대 Mac 밖으로 나가지 않습니다",
+      "subtitle": "다운로드와 데스크톱 폴더 접근 권한은 철저한 신뢰가 필요합니다. File Sortify는 Apple의 macOS App Sandbox 내에서 100% 로컬로 동작합니다.",
+      "points": {
         "0": {
-          "content": "File Sortify는 제 다운로드 폴더 관리 방식을 완전히 바꿔 놓았습니다. 파일 정리를 위한 개인 비서를 둔 것 같아요!",
-          "name": "Sarah Chen",
-          "role": "디자이너"
+          "title": "클라우드 업로드 제로, 계정 불필요",
+          "desc": "회원가입, 추적, 외부 서버 전송이 전혀 없습니다. 스캔부터 이동까지 모든 작업이 Mac 내부에서 실행됩니다."
         },
         "1": {
-          "content": "사용자 정의 규칙 기능이 정말 훌륭합니다. 업무용 파일을 완벽하게 정리하도록 설정해 두었더니 매주 몇 시간의 업무 시간이 절약되네요!",
-          "name": "Mark Johnson",
-          "role": "개발자"
+          "title": "이동 전 미리보기 및 원클릭 복원",
+          "desc": "실행 전에 분류 결과를 먼저 확인하고, 삭제 없이 이동만 수행하며 언제든 한 번에 되돌릴 수 있습니다."
         },
         "2": {
-          "content": "드디어 제대로 작동하는 Mac 앱을 만났네요! 깔끔한 인터페이스, 강력한 기능, 그리고 개인정보 보호까지. 적극 추천합니다!",
-          "name": "Emily Rodriguez",
-          "role": "사진작가"
+          "title": "선택한 폴더만 접근하는 엄격한 샌드박스",
+          "desc": "macOS Security-Scoped Bookmarks를 사용해 사용자가 직접 허용한 폴더에만 접근합니다."
         }
       },
-      "starRatingAria": "5점 평점",
-      "subtitle": "고객들의 생생한 리뷰를 확인하세요"
+      "sandboxTitle": "macOS 샌드박스 권한",
+      "manifestUploadKey": "cloud-file-uploads",
+      "manifestUploadVal": "0 bytes · 없음",
+      "manifestIapKey": "pro-verification",
+      "sandboxCaption": "Mac App Store 샌드박스 검증 완료 · StoreKit 2 오프라인 라이선스 확인.",
+      "compareTitle": "File Sortify vs 구독형 정리 앱",
+      "compareOther": "일반 구독형 앱",
+      "compareRows": {
+        "0": {
+          "label": "가격",
+          "ours": "무료 + $9.99 1회 구매",
+          "theirs": "연 $30–$60 정기 결제"
+        },
+        "1": {
+          "label": "개인정보",
+          "ours": "100% 로컬, 계정 없음",
+          "theirs": "계정 및 분석 수집"
+        },
+        "2": {
+          "label": "안전성",
+          "ours": "미리보기 + 원클릭 복원",
+          "theirs": "확인 없는 일괄 이동"
+        },
+        "3": {
+          "label": "성능",
+          "ours": "가벼운 네이티브 코어",
+          "theirs": "무거운 백그라운드 점유"
+        }
+      }
+    },
+    "pricing": {
+      "eyebrow": "투명하고 합리적인 가격",
+      "heading": "무료로 체험하고, 한 번 구매로 평생 소장",
+      "subtitle": "부담 없이 무료로 폴더를 정리해 보세요. 무제한 파일 정리와 실시간 자동 감시가 필요할 때 단 한 번의 결제로 Pro를 영구 해제할 수 있습니다.",
+      "free": {
+        "badge": "평생 무료",
+        "name": "무료 버전",
+        "price": "$0",
+        "period": "Mac App Store 무료 다운로드 · 카드 불필요",
+        "cta": "Mac App Store에서 무료 다운로드",
+        "features": {
+          "0": "무제한 폴더 스캔 및 정리 미리보기 (Dry Run)",
+          "1": "매월 20개 파일 무료 정리 (매월 1일 자동 초기화)",
+          "2": "폴더 1개 관리 (다운로드, 데스크톱 등)",
+          "3": "사용자 지정 카테고리 및 확장자 규칙 완전 지원 (기본 12종)",
+          "4": "전체 이동 기록 및 무제한 원클릭 실행 취소"
+        }
+      },
+      "pro": {
+        "badge": "일회성 구매 · 구독 없음",
+        "name": "File Sortify Pro",
+        "price": "$9.99",
+        "unit": "일회성",
+        "period": "앱 내 1회 결제 — 같은 Apple 계정의 모든 Mac에서 평생 사용",
+        "cta": "무료 다운로드 · 앱 내 Pro 해제 ($9.99)",
+        "note": "실제 가격은 지역별 Mac App Store 표시 가격을 따릅니다($9.99 USD 기준). Apple StoreKit 2로 오프라인 검증됩니다.",
+        "features": {
+          "0": "무제한 파일 정리 — 수백 개 파일도 한 번에 즉시 정리",
+          "1": "백그라운드 실시간 폴더 모니터링으로 새 파일 즉시 자동 분류",
+          "2": "무제한 폴더 동시 관리 (다운로드, 데스크톱, 프로젝트 폴더)",
+          "3": "무료 버전의 모든 기능 + 추가 확인 없이 즉시 원클릭 정리",
+          "4": "평생 업데이트 및 구매 복원으로 여러 Mac 지원"
+        }
+      },
+      "legacyNoteTitle": "v1.1.0 이전에 File Sortify를 이미 구매하셨나요?",
+      "legacyNoteBody": "초기부터 응원해 주셔서 감사합니다! 별도 절차 없이 Apple AppTransaction 오프라인 검증을 통해 영구 Pro 권한이 자동으로 유지됩니다."
+    },
+    "faq": {
+      "eyebrow": "자주 묻는 질문",
+      "heading": "궁금한 점을 확인해 보세요",
+      "items": {
+        "0": {
+          "question": "무료 버전에 포함된 기능과 월 20개 한도는 어떻게 작동하나요?",
+          "answer": "무료 다운로드만으로 무제한 정리 미리보기, 무제한 원클릭 실행 취소, 사용자 지정 규칙, 폴더 1개 관리를 영구 사용할 수 있습니다. 매월 1일 초기화되는 20개 무료 정리 한도가 제공되며, 20개를 초과하는 폴더도 전체 분류 결과를 미리 본 뒤 최신 20개 파일을 무료로 시험 정리할 수 있습니다."
+        },
+        "1": {
+          "question": "$9.99 Pro 구매로 무엇이 열리나요? 정기 구독인가요?",
+          "answer": "구독이 전혀 아닙니다. 앱 내에서 $9.99 USD를 한 번만 결제하면 무제한 파일 정리, 실시간 백그라운드 모니터링, 무제한 폴더 관리가 평생 잠금 해제됩니다."
+        },
+        "2": {
+          "question": "v1.1.0 이전에 유료로 구매했는데 다시 결제해야 하나요?",
+          "answer": "아니요, 절대 다시 결제할 필요 없습니다. v1.1.0 이전 구매자는 업데이트 후 Apple AppTransaction을 통해 자동으로 영구 Pro 권한이 유지됩니다."
+        },
+        "3": {
+          "question": "파일이 삭제되거나 덮어씌워질 위험은 없나요?",
+          "answer": "File Sortify는 파일을 삭제하거나 덮어쓰지 않습니다. 중복 파일명은 안전하게 변경되며, 이동 전 미리보기로 확인하고 기록에서 원클릭으로 원래 위치로 복원할 수 있습니다."
+        },
+        "4": {
+          "question": "파일이 서버로 업로드되거나 인터넷 연결이 필요한가요?",
+          "answer": "아니요. 계정 없이 100% Mac 로컬의 앱 샌드박스 내에서 작동하며, 어떤 파일이나 파일명도 외부로 전송되지 않습니다. Pro 인증도 StoreKit 2로 오프라인 검증됩니다."
+        },
+        "5": {
+          "question": "어떤 Mac과 macOS 버전을 지원하나요?",
+          "answer": "Apple Silicon(M1/M2/M3/M4)과 Intel Mac을 모두 지원하는 유니버설 앱이며, macOS 13.0(Ventura) 이상에서 동작합니다. 한국어를 포함한 15개 언어를 지원합니다."
+        }
+      }
+    },
+    "cta": {
+      "badge": "무료 다운로드 · $9.99 일회성 Pro",
+      "heading": "30초 만에 깔끔한 다운로드 폴더를 되찾으세요.",
+      "subtitle": "오늘 무료로 정리 미리보기와 사용자 지정 규칙을 써보고, 마음에 들 때 단 한 번만 업그레이드하세요.",
+      "button": "Mac App Store에서 무료 다운로드",
+      "buttonAria": "Mac App Store에서 File Sortify 무료 다운로드",
+      "requirements": "macOS 13.0+ 필요 · Apple Silicon & Intel 유니버설 · 100% 로컬 · 구독 없음"
+    },
+    "footer": {
+      "brand": "File Sortify",
+      "logoAlt": "File Sortify 로고",
+      "tagline": "빠르고 안전한 macOS 로컬 자동 파일 정리 도구.",
+      "downloadLink": "Mac App Store",
+      "supportLink": "고객 지원",
+      "contactAria": "이메일로 지원팀에 문의",
+      "privacyLink": "개인정보 처리방침",
+      "privacyAria": "개인정보 처리방침 보기",
+      "termsLink": "이용약관",
+      "termsAria": "이용약관 보기",
+      "copyright": "© {year} File Sortify · Crafted by <link>TinyKit</link>."
     }
   },
   "Index": {
