@@ -131,7 +131,7 @@ export default function HomePage() {
                   <h3 className='text-2xl md:text-3xl font-bold text-gray-800'>
                     {t('tidyTally')}
                   </h3>
-                  <span className='bg-blue-100 text-blue-700 text-xs sm:text-sm font-semibold px-3 py-1 rounded-full w-fit'>
+                  <span className='bg-green-100 text-green-700 text-xs sm:text-sm font-semibold px-3 py-1 rounded-full w-fit'>
                     {t('availableNow')}
                   </span>
                 </div>
@@ -139,7 +139,7 @@ export default function HomePage() {
                   {t('tidyTallyDesc')}
                 </p>
               </div>
-              <div className='hidden sm:flex items-center justify-center w-10 h-10 rounded-full bg-blue-50 text-blue-600 transition-all duration-300 group-hover:bg-blue-100'>
+              <div className='hidden sm:flex items-center justify-center w-10 h-10 rounded-full bg-purple-50 text-purple-600 transition-all duration-300 group-hover:bg-purple-100'>
                 <svg
                   className='w-5 h-5'
                   fill='none'
