@@ -11,7 +11,7 @@ import FaqSection from './components/FaqSection';
 import CTASection from './components/CTASection';
 import FooterSection from './components/FooterSection';
 import { productConfig } from './data/site-config';
-import { resolveScreenshotLocale, screenshots } from './data/page-data';
+import { getScreenshotUrl, screenshots } from './data/page-data';
 
 export default async function FileSortifyPage({
   params,
@@ -19,7 +19,6 @@ export default async function FileSortifyPage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
-  const imgLocale = resolveScreenshotLocale(locale);
 
   const tMeta = await getTranslations({ locale, namespace: 'FileSortify.meta' });
   const tPage = await getTranslations({ locale, namespace: 'FileSortify.page' });
@@ -49,8 +48,8 @@ export default async function FileSortifyPage({
     },
   }));
 
-  const screenshotUrls = screenshots.map(
-    (s) => `https://www.tinykit.app/file-sortify/screenshots/${imgLocale}/${s.slug}`,
+  const screenshotUrls = screenshots.map((s) =>
+    getScreenshotUrl(locale, s.slug),
   );
 
   const schemas = [

@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
 import { Plus_Jakarta_Sans, JetBrains_Mono } from 'next/font/google';
-import { resolveScreenshotLocale } from './data/page-data';
+import { getScreenshotUrl } from './data/page-data';
 
 const plusJakartaSans = Plus_Jakarta_Sans({
   subsets: ['latin'],
@@ -24,7 +24,6 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'FileSortify.meta' });
-  const imgLocale = resolveScreenshotLocale(locale);
 
   const localeMap: Record<string, string> = {
     en: 'en_US',
@@ -40,7 +39,7 @@ export async function generateMetadata({
 
   const localizedPath =
     locale === 'en' ? '/file-sortify' : `/${locale}/file-sortify`;
-  const ogImageUrl = `https://www.tinykit.app/file-sortify/screenshots/${imgLocale}/01-auto-sort-downloads.webp`;
+  const ogImageUrl = getScreenshotUrl(locale, '01-auto-sort-downloads.webp');
 
   return {
     title: t('title'),
@@ -86,8 +85,8 @@ export async function generateMetadata({
       images: [
         {
           url: ogImageUrl,
-          width: 1600,
-          height: 1000,
+          width: 2880,
+          height: 1800,
           alt: t('ogImageAlt'),
         },
       ],

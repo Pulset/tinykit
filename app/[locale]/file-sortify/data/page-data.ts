@@ -21,10 +21,18 @@ export const SUPPORTED_SCREENSHOT_LOCALES = [
 
 export type ScreenshotLocale = (typeof SUPPORTED_SCREENSHOT_LOCALES)[number];
 
+export const SCREENSHOT_CDN_BASE =
+  'https://cdn.tinykit.app/file-sortify/v1.1/screenshots';
+
 export function resolveScreenshotLocale(locale: string): ScreenshotLocale {
   return (SUPPORTED_SCREENSHOT_LOCALES as readonly string[]).includes(locale)
     ? (locale as ScreenshotLocale)
     : 'en';
+}
+
+export function getScreenshotUrl(locale: string, slug: string): string {
+  const imgLocale = resolveScreenshotLocale(locale);
+  return `${SCREENSHOT_CDN_BASE}/${imgLocale}/${slug}`;
 }
 
 export interface ScreenshotItem {

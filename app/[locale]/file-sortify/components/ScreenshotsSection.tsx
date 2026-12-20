@@ -4,19 +4,15 @@ import { useState } from 'react';
 import Image from 'next/image';
 import { useLocale, useTranslations } from 'next-intl';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
-import {
-  resolveScreenshotLocale,
-  screenshots,
-} from '../data/page-data';
+import { getScreenshotUrl, screenshots } from '../data/page-data';
 
 export default function ScreenshotsSection() {
   const t = useTranslations('FileSortify.screenshots');
   const locale = useLocale();
-  const imgLocale = resolveScreenshotLocale(locale);
   const [activeIndex, setActiveIndex] = useState(0);
 
   const active = screenshots[activeIndex];
-  const imgSrc = `/file-sortify/screenshots/${imgLocale}/${active.slug}`;
+  const imgSrc = getScreenshotUrl(locale, active.slug);
 
   const handlePrev = () => {
     setActiveIndex((prev) => (prev === 0 ? screenshots.length - 1 : prev - 1));
@@ -82,9 +78,9 @@ export default function ScreenshotsSection() {
               key={imgSrc}
               src={imgSrc}
               alt={t(active.titleKey)}
-              width={1600}
-              height={1000}
-              sizes='(max-width: 1024px) 100vw, 1024px'
+              width={2880}
+              height={1800}
+              unoptimized
               className='w-full h-auto block'
               priority={activeIndex === 0}
             />
