@@ -1,25 +1,53 @@
 'use client';
 
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import Image from 'next/image';
 import { useLocale, useTranslations } from 'next-intl';
-import { ChevronLeft, ChevronRight } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Loader2 } from 'lucide-react';
 import { getScreenshotUrl, screenshots } from '../data/page-data';
 
 export default function ScreenshotsSection() {
   const t = useTranslations('FileSortify.screenshots');
   const locale = useLocale();
+
   const [activeIndex, setActiveIndex] = useState(0);
+  const [displayedIndex, setDisplayedIndex] = useState(0);
+  const [loadedMap, setLoadedMap] = useState<Record<number, boolean>>({});
+  const imgRefs = useRef<(HTMLImageElement | null)[]>([]);
 
   const active = screenshots[activeIndex];
-  const imgSrc = getScreenshotUrl(locale, active.slug);
+  const isTransitioning = activeIndex !== displayedIndex && !loadedMap[activeIndex];
+
+  const goTo = (nextIndex: number) => {
+    setActiveIndex(nextIndex);
+    const img = imgRefs.current[nextIndex];
+    if (loadedMap[nextIndex] || (img?.complete && img.naturalWidth > 0)) {
+      setLoadedMap((prev) =>
+        prev[nextIndex] ? prev : { ...prev, [nextIndex]: true },
+      );
+      setDisplayedIndex(nextIndex);
+    }
+  };
 
   const handlePrev = () => {
-    setActiveIndex((prev) => (prev === 0 ? screenshots.length - 1 : prev - 1));
+    goTo(activeIndex === 0 ? screenshots.length - 1 : activeIndex - 1);
   };
 
   const handleNext = () => {
-    setActiveIndex((prev) => (prev === screenshots.length - 1 ? 0 : prev + 1));
+    goTo(activeIndex === screenshots.length - 1 ? 0 : activeIndex + 1);
+  };
+
+  const handleImageLoaded = (idx: number) => {
+    setLoadedMap((prev) => (prev[idx] ? prev : { ...prev, [idx]: true }));
+    if (idx === activeIndex) {
+      setDisplayedIndex(idx);
+    }
+  };
+
+  const handleImageError = (idx: number) => {
+    if (idx === activeIndex) {
+      setDisplayedIndex(idx);
+    }
   };
 
   return (
@@ -58,7 +86,7 @@ export default function ScreenshotsSection() {
                 type='button'
                 role='tab'
                 aria-selected={isSelected}
-                onClick={() => setActiveIndex(idx)}
+                onClick={() => goTo(idx)}
                 className={`px-4 py-2.5 min-h-[42px] rounded-xl text-xs sm:text-sm font-semibold transition-all cursor-pointer ${
                   isSelected
                     ? 'bg-[#18181B] text-white shadow-sm'
@@ -71,26 +99,59 @@ export default function ScreenshotsSection() {
           })}
         </div>
 
-        {/* Large Stage Showcase */}
+        {/* Large 16:10 Stage Showcase — all slides preloaded & cross-faded with zero black flash */}
         <div className='max-w-5xl mx-auto'>
-          <div className='relative rounded-2xl overflow-hidden border border-[#D5CFC4] bg-[#141417] fs-window-shadow'>
-            <Image
-              key={imgSrc}
-              src={imgSrc}
-              alt={t(active.titleKey)}
-              width={2880}
-              height={1800}
-              unoptimized
-              className='w-full h-auto block'
-              priority={activeIndex === 0}
-            />
+          <div className='relative aspect-[16/10] w-full rounded-2xl overflow-hidden border border-[#D5CFC4] bg-[#F3F1EC] fs-window-shadow'>
+            {screenshots.map((item, idx) => {
+              const src = getScreenshotUrl(locale, item.slug);
+              const isActive = idx === activeIndex;
+              const isShown = idx === displayedIndex;
+              const isReady = isActive && (isShown || loadedMap[idx]);
+
+              return (
+                <Image
+                  key={item.id}
+                  ref={(el) => {
+                    imgRefs.current[idx] = el;
+                  }}
+                  src={src}
+                  alt={t(item.titleKey)}
+                  width={2880}
+                  height={1800}
+                  unoptimized
+                  priority={idx === 0}
+                  loading={idx === 0 ? undefined : 'eager'}
+                  onLoad={() => handleImageLoaded(idx)}
+                  onError={() => handleImageError(idx)}
+                  aria-hidden={!isActive}
+                  className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-300 ease-out ${
+                    isReady
+                      ? 'opacity-100 z-10'
+                      : isShown
+                        ? 'opacity-100 z-[5]'
+                        : 'opacity-0 z-0 pointer-events-none'
+                  }`}
+                />
+              );
+            })}
+
+            {/* Subtle loading indicator only when switching to an uncached slide on slow networks */}
+            {isTransitioning && (
+              <div
+                className='absolute top-3.5 right-3.5 z-20 inline-flex items-center justify-center w-8 h-8 rounded-full bg-white/85 backdrop-blur-sm shadow-sm border border-black/10 text-[#18181B]'
+                role='status'
+                aria-label='Loading'
+              >
+                <Loader2 className='w-4 h-4 animate-spin' />
+              </div>
+            )}
 
             {/* Prev / Next Controls */}
             <button
               type='button'
               onClick={handlePrev}
               aria-label={t('prevAria')}
-              className='absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 hover:bg-white text-[#18181B] shadow-md border border-black/10 flex items-center justify-center transition-colors cursor-pointer'
+              className='absolute left-3 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-white/90 hover:bg-white text-[#18181B] shadow-md border border-black/10 flex items-center justify-center transition-colors cursor-pointer'
             >
               <ChevronLeft className='w-5 h-5' />
             </button>
@@ -98,7 +159,7 @@ export default function ScreenshotsSection() {
               type='button'
               onClick={handleNext}
               aria-label={t('nextAria')}
-              className='absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 hover:bg-white text-[#18181B] shadow-md border border-black/10 flex items-center justify-center transition-colors cursor-pointer'
+              className='absolute right-3 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-white/90 hover:bg-white text-[#18181B] shadow-md border border-black/10 flex items-center justify-center transition-colors cursor-pointer'
             >
               <ChevronRight className='w-5 h-5' />
             </button>
@@ -119,7 +180,7 @@ export default function ScreenshotsSection() {
                 <button
                   key={item.id}
                   type='button'
-                  onClick={() => setActiveIndex(idx)}
+                  onClick={() => goTo(idx)}
                   aria-label={t(item.tabKey)}
                   className={`h-2 rounded-full transition-all cursor-pointer ${
                     idx === activeIndex
