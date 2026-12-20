@@ -1,7 +1,6 @@
 'use client';
 
 import { useRef, useState } from 'react';
-import Image from 'next/image';
 import { useLocale, useTranslations } from 'next-intl';
 import { ChevronLeft, ChevronRight, Loader2 } from 'lucide-react';
 import { getScreenshotUrl, screenshots } from '../data/page-data';
@@ -16,7 +15,8 @@ export default function ScreenshotsSection() {
   const imgRefs = useRef<(HTMLImageElement | null)[]>([]);
 
   const active = screenshots[activeIndex];
-  const isTransitioning = activeIndex !== displayedIndex && !loadedMap[activeIndex];
+  const isTransitioning =
+    activeIndex !== displayedIndex && !loadedMap[activeIndex];
 
   const goTo = (nextIndex: number) => {
     setActiveIndex(nextIndex);
@@ -99,7 +99,7 @@ export default function ScreenshotsSection() {
           })}
         </div>
 
-        {/* Large 16:10 Stage Showcase — all slides preloaded & cross-faded with zero black flash */}
+        {/* Large 16:10 Stage Showcase — native <img> avoids next/image ownRef img.src re-assignment */}
         <div className='max-w-5xl mx-auto'>
           <div className='relative aspect-[16/10] w-full rounded-2xl overflow-hidden border border-[#D5CFC4] bg-[#F3F1EC] fs-window-shadow'>
             {screenshots.map((item, idx) => {
@@ -109,7 +109,8 @@ export default function ScreenshotsSection() {
               const isReady = isActive && (isShown || loadedMap[idx]);
 
               return (
-                <Image
+                // eslint-disable-next-line @next/next/no-img-element
+                <img
                   key={item.id}
                   ref={(el) => {
                     imgRefs.current[idx] = el;
@@ -118,9 +119,9 @@ export default function ScreenshotsSection() {
                   alt={t(item.titleKey)}
                   width={2880}
                   height={1800}
-                  unoptimized
-                  priority={idx === 0}
-                  loading={idx === 0 ? undefined : 'eager'}
+                  loading='eager'
+                  decoding='async'
+                  fetchPriority={idx === 0 ? 'high' : 'low'}
                   onLoad={() => handleImageLoaded(idx)}
                   onError={() => handleImageError(idx)}
                   aria-hidden={!isActive}
