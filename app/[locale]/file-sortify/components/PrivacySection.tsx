@@ -1,14 +1,7 @@
 'use client';
 
 import { useTranslations } from 'next-intl';
-import {
-  ShieldCheck,
-  HardDrive,
-  Undo2,
-  FolderLock,
-  Check,
-  X,
-} from 'lucide-react';
+import { HardDrive, Undo2, FolderLock, Check, X } from 'lucide-react';
 
 const POINT_ICONS = [HardDrive, Undo2, FolderLock];
 
@@ -31,7 +24,7 @@ export default function PrivacySection() {
       />
 
       <div className='max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10'>
-        <div className='grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start'>
+        <div className='grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center'>
           {/* Left Narrative */}
           <div className='lg:col-span-6'>
             <p className='fs-mono text-xs font-semibold uppercase tracking-widest text-[#2DD4BF] mb-3'>
@@ -69,76 +62,17 @@ export default function PrivacySection() {
             </div>
           </div>
 
-          {/* Right Column: Verified Sandbox Entitlements + Comparison */}
-          <div className='lg:col-span-6 space-y-6'>
-            {/* Real macOS Sandbox Manifest Card */}
+          {/* Right Column: File Sortify vs Subscription Cleaners Comparison */}
+          <div className='lg:col-span-6'>
             <div className='rounded-2xl bg-[#1C1C21] border border-white/10 overflow-hidden shadow-xl'>
-              <div className='px-4 py-3 bg-[#232329] border-b border-white/10 flex items-center justify-between gap-2'>
-                <div className='flex items-center gap-2 text-xs font-semibold text-white'>
-                  <ShieldCheck className='w-4 h-4 text-[#2DD4BF]' />
-                  <span>{t('sandboxTitle')}</span>
-                </div>
-                <span className='fs-mono text-[11px] text-[#2DD4BF]'>
-                  com.minimal.filesortify
-                </span>
-              </div>
-
-              <div className='p-5 fs-mono text-xs sm:text-[13px] space-y-2.5 leading-relaxed'>
-                <div className='flex items-center justify-between gap-2 py-1 border-b border-white/5'>
-                  <span className='text-[#A1A1AA] truncate'>app-sandbox</span>
-                  <span className='px-2 py-0.5 rounded bg-[#0D9488]/20 text-[#2DD4BF] font-semibold shrink-0'>
-                    true
-                  </span>
-                </div>
-                <div className='flex items-center justify-between gap-2 py-1 border-b border-white/5'>
-                  <span className='text-[#A1A1AA] truncate'>
-                    files.user-selected.read-write
-                  </span>
-                  <span className='px-2 py-0.5 rounded bg-[#0D9488]/20 text-[#2DD4BF] font-semibold shrink-0'>
-                    true
-                  </span>
-                </div>
-                <div className='flex items-center justify-between gap-2 py-1 border-b border-white/5'>
-                  <span className='text-[#A1A1AA] truncate'>
-                    files.bookmarks.app-scope
-                  </span>
-                  <span className='px-2 py-0.5 rounded bg-[#0D9488]/20 text-[#2DD4BF] font-semibold shrink-0'>
-                    true
-                  </span>
-                </div>
-                <div className='flex items-center justify-between gap-2 py-1 border-b border-white/5'>
-                  <span className='text-[#A1A1AA] truncate'>
-                    {t('manifestUploadKey')}
-                  </span>
-                  <span className='px-2 py-0.5 rounded bg-[#0D9488]/20 text-[#2DD4BF] font-semibold shrink-0'>
-                    {t('manifestUploadVal')}
-                  </span>
-                </div>
-                <div className='flex items-center justify-between gap-2 py-1'>
-                  <span className='text-[#A1A1AA] truncate'>
-                    {t('manifestIapKey')}
-                  </span>
-                  <span className='px-2 py-0.5 rounded bg-[#4F46E5]/25 text-[#A5B4FC] font-semibold shrink-0'>
-                    StoreKit 2
-                  </span>
-                </div>
-              </div>
-
-              <div className='px-5 py-2.5 bg-[#17171B] border-t border-white/5 text-[11px] text-[#A1A1AA]'>
-                {t('sandboxCaption')}
-              </div>
-            </div>
-
-            {/* File Sortify vs Subscription Cleaners Comparison */}
-            <div className='rounded-2xl bg-[#1C1C21] border border-white/10 overflow-hidden'>
-              <div className='px-5 py-3.5 border-b border-white/10'>
-                <h3 className='text-sm font-semibold text-white'>
+              <div className='px-5 py-4 border-b border-white/10 bg-[#232329]/70'>
+                <h3 className='text-sm sm:text-base font-semibold text-white'>
                   {t('compareTitle')}
                 </h3>
               </div>
 
               <div className='divide-y divide-white/5 text-xs sm:text-sm'>
-                <div className='grid grid-cols-12 px-5 py-2.5 bg-[#232329]/80 text-[11px] font-semibold uppercase tracking-wider text-[#A1A1AA]'>
+                <div className='grid grid-cols-12 px-5 py-3 bg-[#232329]/40 text-[11px] font-semibold uppercase tracking-wider text-[#A1A1AA]'>
                   <div className='col-span-4' />
                   <div className='col-span-4 text-[#2DD4BF]'>File Sortify</div>
                   <div className='col-span-4 text-[#A1A1AA]'>
@@ -149,7 +83,7 @@ export default function PrivacySection() {
                 {[0, 1, 2, 3].map((index) => (
                   <div
                     key={index}
-                    className='grid grid-cols-12 px-5 py-3 items-center gap-2'
+                    className='grid grid-cols-12 px-5 py-4 items-center gap-2'
                   >
                     <div className='col-span-4 font-medium text-[#D4D4D8]'>
                       {t(`compareRows.${index}.label`)}

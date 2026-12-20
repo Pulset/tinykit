@@ -435,7 +435,7 @@
         },
         "5": {
           "title": "Native Lightweight macOS Craft",
-          "description": "Built with a fast native Rust core, Apple Silicon & Intel universal binary, menu bar access, Launch at Login, and macOS Light/Dark mode."
+          "description": "Built with a fast native Rust core, Apple Silicon & Intel universal binary, menu bar access, Launch at Login, and 15 interface languages."
         }
       }
     },
@@ -488,14 +488,9 @@
         },
         "2": {
           "title": "Strict User-Selected Folder Sandbox",
-          "desc": "Uses macOS Security-Scoped Bookmarks so File Sortify can only access folders you explicitly pick — nothing else on your disk."
+          "desc": "File Sortify can only access the exact folders you explicitly grant permission to — never anywhere else on your Mac."
         }
       },
-      "sandboxTitle": "macOS Sandbox Entitlements",
-      "manifestUploadKey": "cloud-file-uploads",
-      "manifestUploadVal": "0 bytes · None",
-      "manifestIapKey": "pro-verification",
-      "sandboxCaption": "Verified Mac App Store sandbox · Pro license validated offline via StoreKit 2.",
       "compareTitle": "File Sortify vs. Subscription Cleaners",
       "compareOther": "Typical Subscriptions",
       "compareRows": {
@@ -546,7 +541,7 @@
         "unit": "one-time",
         "period": "Pay once in-app — lifetime Pro on all your Macs",
         "cta": "Download Free · Unlock Pro ($9.99)",
-        "note": "Exact price shown in your local currency in the Mac App Store ($9.99 USD reference). Verified offline via Apple StoreKit 2.",
+        "note": "Exact price shown in your local currency in the Mac App Store ($9.99 USD reference).",
         "features": {
           "0": "Unlimited file organization — clear 1,000+ files in one click",
           "1": "Real-time background folder monitoring as new files arrive",
@@ -580,7 +575,7 @@
         },
         "4": {
           "question": "Does File Sortify upload my files or require an internet connection?",
-          "answer": "No. All scanning, rule matching, monitoring, and file movement runs 100% locally on your Mac inside the macOS App Sandbox. No account is required, no files or filenames are uploaded, and your Pro entitlement is verified offline via StoreKit 2."
+          "answer": "No. All scanning, rule matching, monitoring, and file movement runs 100% locally on your Mac. No account is required, no files or filenames are uploaded, and your Pro purchase works offline."
         },
         "5": {
           "question": "Which Macs and macOS versions are supported?",

@@ -435,7 +435,7 @@
         },
         "5": {
           "title": "Leichtgewichtige native macOS-App",
-          "description": "Schneller Rust-Kern, Universal-Binary für Apple Silicon & Intel, Menüleisten-Zugriff, Autostart und Hell-/Dunkelmodus."
+          "description": "Schneller Rust-Kern, Universal-Binary für Apple Silicon & Intel, Menüleisten-Zugriff, Autostart und 15 Sprachen."
         }
       }
     },
@@ -488,14 +488,9 @@
         },
         "2": {
           "title": "Strikte Sandbox nur für gewählte Ordner",
-          "desc": "Dank macOS Security-Scoped Bookmarks greift die App ausschließlich auf Ordner zu, die Sie explizit auswählen."
+          "desc": "File Sortify greift ausschließlich auf Ordner zu, die Sie ausdrücklich freigeben — niemals auf andere Bereiche Ihres Macs."
         }
       },
-      "sandboxTitle": "macOS Sandbox-Berechtigungen",
-      "manifestUploadKey": "cloud-file-uploads",
-      "manifestUploadVal": "0 Bytes · Keine",
-      "manifestIapKey": "pro-verification",
-      "sandboxCaption": "Geprüfte Mac App Store Sandbox · Pro-Lizenz wird offline per StoreKit 2 verifiziert.",
       "compareTitle": "File Sortify vs. Abo-Cleaner",
       "compareOther": "Typische Abo-Tools",
       "compareRows": {
@@ -546,7 +541,7 @@
         "unit": "einmalig",
         "period": "Einmal in der App kaufen — lebenslang Pro auf allen Macs",
         "cta": "Gratis laden · Pro freischalten ($9.99)",
-        "note": "Maßgeblich ist der regionale Preis im Mac App Store ($9.99 USD Referenz). Offline-Verifizierung via Apple StoreKit 2.",
+        "note": "Maßgeblich ist der regionale Preis im Mac App Store ($9.99 USD Referenz).",
         "features": {
           "0": "Unbegrenzte Dateien — Hunderte Dateien mit einem Klick ordnen",
           "1": "Echtzeit-Hintergrundüberwachung für neue Dateien",
@@ -580,7 +575,7 @@
         },
         "4": {
           "question": "Lädt File Sortify Dateien hoch oder braucht es ein Konto?",
-          "answer": "Nein. Alles läuft zu 100 % lokal in der macOS App Sandbox — ohne Konto, ohne Cloud-Upload und mit Offline-Prüfung Ihrer Pro-Lizenz über StoreKit 2."
+          "answer": "Nein. Alles läuft zu 100 % lokal auf Ihrem Mac — ohne Konto, ohne Cloud-Upload und Ihre Pro-Lizenz funktioniert offline."
         },
         "5": {
           "question": "Welche Macs und macOS-Versionen werden unterstützt?",

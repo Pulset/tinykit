@@ -435,7 +435,7 @@
         },
         "5": {
           "title": "Nativo, leve e rápido para macOS",
-          "description": "Núcleo rápido em Rust, binário universal Apple Silicon e Intel, barra de menus, início no login e modo escuro."
+          "description": "Núcleo rápido em Rust, binário universal Apple Silicon e Intel, barra de menus, início no login e 15 idiomas."
         }
       }
     },
@@ -488,14 +488,9 @@
         },
         "2": {
           "title": "Sandbox restrito às pastas escolhidas",
-          "desc": "Com Security-Scoped Bookmarks do macOS, o app só acessa as pastas que você autorizar explicitamente."
+          "desc": "O File Sortify só acessa as pastas que você autorizar explicitamente — nunca outras áreas do seu Mac."
         }
       },
-      "sandboxTitle": "Permissões Sandbox do macOS",
-      "manifestUploadKey": "cloud-file-uploads",
-      "manifestUploadVal": "0 bytes · Nenhum",
-      "manifestIapKey": "pro-verification",
-      "sandboxCaption": "Sandbox verificado da Mac App Store · Licença Pro validada offline via StoreKit 2.",
       "compareTitle": "File Sortify vs. Apps por assinatura",
       "compareOther": "Assinaturas comuns",
       "compareRows": {
@@ -546,7 +541,7 @@
         "unit": "único",
         "period": "Pagamento único no app — Pro vitalício em todos os seus Macs",
         "cta": "Baixar grátis · Desbloquear Pro ($9.99)",
-        "note": "Preço regional aplicado na Mac App Store (referência $9.99 USD). Verificação offline via Apple StoreKit 2.",
+        "note": "Preço regional aplicado na Mac App Store (referência $9.99 USD).",
         "features": {
           "0": "Organização ilimitada — limpe centenas de arquivos em um clique",
           "1": "Monitoramento em tempo real assim que novos arquivos chegam",
@@ -580,7 +575,7 @@
         },
         "4": {
           "question": "O app envia meus arquivos para a nuvem ou exige conta?",
-          "answer": "Não. Todo o processamento ocorre 100% localmente no Sandbox do macOS, sem conta nem uploads, e sua licença Pro é validada offline pelo StoreKit 2."
+          "answer": "Não. Todo o processamento ocorre 100% localmente no seu Mac, sem conta nem uploads, e sua compra Pro funciona offline."
         },
         "5": {
           "question": "Quais Macs e versões do macOS são compatíveis?",

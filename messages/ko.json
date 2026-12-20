@@ -435,7 +435,7 @@
         },
         "5": {
           "title": "가볍고 빠른 네이티브 macOS 설계",
-          "description": "고성능 Rust 코어와 Apple Silicon·Intel 유니버설 바이너리, 메뉴 막대 지원, 로그인 시 실행, 라이트/다크 모드를 제공합니다."
+          "description": "고성능 Rust 코어와 Apple Silicon·Intel 유니버설 바이너리, 메뉴 막대 지원, 로그인 시 실행 및 15개 언어를 제공합니다."
         }
       }
     },
@@ -488,14 +488,9 @@
         },
         "2": {
           "title": "선택한 폴더만 접근하는 엄격한 샌드박스",
-          "desc": "macOS Security-Scoped Bookmarks를 사용해 사용자가 직접 허용한 폴더에만 접근합니다."
+          "desc": "사용자가 직접 허용한 폴더에만 접근하며, Mac의 다른 영역은 절대 스캔하지 않습니다."
         }
       },
-      "sandboxTitle": "macOS 샌드박스 권한",
-      "manifestUploadKey": "cloud-file-uploads",
-      "manifestUploadVal": "0 bytes · 없음",
-      "manifestIapKey": "pro-verification",
-      "sandboxCaption": "Mac App Store 샌드박스 검증 완료 · StoreKit 2 오프라인 라이선스 확인.",
       "compareTitle": "File Sortify vs 구독형 정리 앱",
       "compareOther": "일반 구독형 앱",
       "compareRows": {
@@ -546,7 +541,7 @@
         "unit": "일회성",
         "period": "앱 내 1회 결제 — 같은 Apple 계정의 모든 Mac에서 평생 사용",
         "cta": "무료 다운로드 · 앱 내 Pro 해제 ($9.99)",
-        "note": "실제 가격은 지역별 Mac App Store 표시 가격을 따릅니다($9.99 USD 기준). Apple StoreKit 2로 오프라인 검증됩니다.",
+        "note": "실제 가격은 지역별 Mac App Store 표시 가격을 따릅니다($9.99 USD 기준).",
         "features": {
           "0": "무제한 파일 정리 — 수백 개 파일도 한 번에 즉시 정리",
           "1": "백그라운드 실시간 폴더 모니터링으로 새 파일 즉시 자동 분류",
@@ -580,7 +575,7 @@
         },
         "4": {
           "question": "파일이 서버로 업로드되거나 인터넷 연결이 필요한가요?",
-          "answer": "아니요. 계정 없이 100% Mac 로컬의 앱 샌드박스 내에서 작동하며, 어떤 파일이나 파일명도 외부로 전송되지 않습니다. Pro 인증도 StoreKit 2로 오프라인 검증됩니다."
+          "answer": "아니요. 계정 없이 100% Mac 로컬에서 작동하며 어떤 파일이나 파일명도 외부로 전송되지 않습니다. Pro 구매도 오프라인에서 그대로 작동합니다."
         },
         "5": {
           "question": "어떤 Mac과 macOS 버전을 지원하나요?",

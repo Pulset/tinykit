@@ -435,7 +435,7 @@
         },
         "5": {
           "title": "原生轻量，快如闪电",
-          "description": "Rust 原生核心 + Apple Silicon/Intel 通用包，支持菜单栏常驻、开机自启与 macOS 浅色/深色模式。"
+          "description": "Rust 原生核心 + Apple Silicon/Intel 通用包，支持菜单栏常驻、开机自启与 15 种界面语言。"
         }
       }
     },
@@ -488,14 +488,9 @@
         },
         "2": {
           "title": "仅访问你明确授权的文件夹",
-          "desc": "基于 macOS Security-Scoped Bookmarks 机制，软件只能读取你手动选中的目录，绝不越权扫描硬盘其他位置。"
+          "desc": "仅访问你手动选中并授权的文件夹，绝不越权扫描硬盘上的其他任何位置。"
         }
       },
-      "sandboxTitle": "macOS 沙盒权限清单",
-      "manifestUploadKey": "cloud-file-uploads",
-      "manifestUploadVal": "0 字节 · 零上传",
-      "manifestIapKey": "pro-verification",
-      "sandboxCaption": "已通过 Mac App Store 沙盒审核 · Pro 权限通过 Apple StoreKit 2 本地离线验证。",
       "compareTitle": "File Sortify vs 订阅制整理软件",
       "compareOther": "传统订阅制工具",
       "compareRows": {
@@ -546,7 +541,7 @@
         "unit": "一次买断",
         "period": "应用内单次买断 — 同一 Apple 账户多台 Mac 永久通用",
         "cta": "免费下载 · 应用内 $9.99 解锁 Pro",
-        "note": "实际价格以你所在地区 Mac App Store 显示为准（美区参考价 $9.99 USD）。通过 Apple StoreKit 2 离线验证。",
+        "note": "实际价格以你所在地区 Mac App Store 显示为准（美区参考价 $9.99 USD）。",
         "features": {
           "0": "无限次、无限量一键整理文件（彻底解除每月 20 个限制）",
           "1": "后台实时自动监控，新文件落地瞬间自动归类",
@@ -580,7 +575,7 @@
         },
         "4": {
           "question": "需要登录账号或联网吗？会上传我的文件信息吗？",
-          "answer": "完全不需要。无需注册登录，不收集任何个人数据，也不会上传你的文件内容或文件名。所有操作 100% 在 Mac 沙盒内本地完成，连 Pro 权限也支持 StoreKit 2 本地离线验证。"
+          "answer": "完全不需要。无需注册登录，不收集任何个人数据，也不会上传你的文件内容或文件名。所有操作 100% 在 Mac 本地完成，Pro 权限同样支持离线使用。"
         },
         "5": {
           "question": "支持哪些 Mac 机型和系统版本？",

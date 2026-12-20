@@ -435,7 +435,7 @@
         },
         "5": {
           "title": "Application macOS native et légère",
-          "description": "Cœur Rust rapide, binaire universel Apple Silicon & Intel, icône dans la barre des menus, lancement au démarrage et mode sombre."
+          "description": "Cœur Rust rapide, binaire universel Apple Silicon & Intel, barre des menus, lancement au démarrage et 15 langues."
         }
       }
     },
@@ -488,14 +488,9 @@
         },
         "2": {
           "title": "Sandbox limité aux dossiers autorisés",
-          "desc": "S'appuie sur les Security-Scoped Bookmarks de macOS : l'app n'accède qu'aux dossiers que vous choisissez."
+          "desc": "File Sortify accède uniquement aux dossiers que vous autorisez explicitement — jamais ailleurs sur votre Mac."
         }
       },
-      "sandboxTitle": "Droits Sandbox macOS",
-      "manifestUploadKey": "cloud-file-uploads",
-      "manifestUploadVal": "0 octet · Aucun",
-      "manifestIapKey": "pro-verification",
-      "sandboxCaption": "Sandbox Mac App Store vérifié · Licence Pro validée hors ligne via StoreKit 2.",
       "compareTitle": "File Sortify vs. Utilitaires par abonnement",
       "compareOther": "Outils par abonnement",
       "compareRows": {
@@ -546,7 +541,7 @@
         "unit": "une seule fois",
         "period": "Achat intégré unique — Pro à vie sur tous vos Mac",
         "cta": "Gratuit · Débloquer Pro ($9.99)",
-        "note": "Le prix exact s'affiche dans votre devise sur le Mac App Store (réf. $9.99 USD). Vérification hors ligne via Apple StoreKit 2.",
+        "note": "Le prix exact s'affiche dans votre devise sur le Mac App Store (réf. $9.99 USD).",
         "features": {
           "0": "Tri illimité — rangez des centaines de fichiers en un clic",
           "1": "Surveillance en temps réel dès l'arrivée des nouveaux fichiers",
@@ -580,7 +575,7 @@
         },
         "4": {
           "question": "Mes fichiers sont-ils envoyés en ligne ou faut-il un compte ?",
-          "answer": "Non. Tout fonctionne 100 % localement dans le Sandbox macOS, sans compte ni téléversement, et la licence Pro est vérifiée hors ligne via StoreKit 2."
+          "answer": "Non. Tout fonctionne 100 % localement sur votre Mac, sans compte ni téléversement, et votre achat Pro fonctionne hors ligne."
         },
         "5": {
           "question": "Quels Mac et versions de macOS sont compatibles ?",

@@ -435,7 +435,7 @@
         },
         "5": {
           "title": "軽快なネイティブmacOS設計",
-          "description": "高速なRustコアとApple Silicon/Intelユニバーサル対応。メニューバー常駐・ログイン時起動・ダークモード完備。"
+          "description": "高速なRustコアとApple Silicon/Intelユニバーサル対応。メニューバー常駐・ログイン時起動・15言語に対応しています。"
         }
       }
     },
@@ -488,14 +488,9 @@
         },
         "2": {
           "title": "選択フォルダ限定のサンドボックス権限",
-          "desc": "macOS Security-Scoped Bookmarksにより、あなたが明示的に許可したフォルダ以外には一切アクセスしません。"
+          "desc": "あなたが明示的に許可したフォルダのみにアクセスし、Mac上の他の場所には一切触れません。"
         }
       },
-      "sandboxTitle": "macOS サンドボックス権限",
-      "manifestUploadKey": "cloud-file-uploads",
-      "manifestUploadVal": "0 bytes · 送信なし",
-      "manifestIapKey": "pro-verification",
-      "sandboxCaption": "Mac App Store サンドボックス準拠 · ProライセンスはStoreKit 2でオフライン検証。",
       "compareTitle": "File Sortify vs サブスク型整理ツール",
       "compareOther": "一般的なサブスク型",
       "compareRows": {
@@ -546,7 +541,7 @@
         "unit": "買い切り",
         "period": "アプリ内1回購入 — 同一Apple Accountの全Macで永久利用",
         "cta": "無料ダウンロード · アプリ内でPro解放 ($9.99)",
-        "note": "実際の価格は各地域のMac App Store表示価格に準じます（米国基準 $9.99 USD）。Apple StoreKit 2でオフライン認証。",
+        "note": "実際の価格は各地域のMac App Store表示価格に準じます（米国基準 $9.99 USD）。",
         "features": {
           "0": "ファイル整理が無制限 — 数百件の溜まったファイルも一括整理",
           "1": "リアルタイム自動監視で新規ファイルを瞬時に分類",
@@ -580,7 +575,7 @@
         },
         "4": {
           "question": "ファイルがクラウドにアップロードされたり、ネット接続が必要ですか？",
-          "answer": "一切ありません。アカウント登録不要で、すべての処理はmacOSサンドボックス内のローカルで完結します。Proライセンスの検証もStoreKit 2によりオフラインで動作します。"
+          "answer": "一切ありません。アカウント登録不要で、すべての処理はMac内のローカルで完結し、Proライセンスもオフラインで利用できます。"
         },
         "5": {
           "question": "対応しているMacとmacOSのバージョンは？",
