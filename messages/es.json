@@ -990,8 +990,6 @@
       "eyebrow": "Arquitectura Offline Verificable",
       "heading": "Tus documentos financieros nunca salen de tu Mac",
       "subtitle": "La mayoría de apps de recibos cobran suscripciones mensuales y suben tus facturas a servidores ajenos. TidyTally desactiva las conexiones salientes a nivel del sandbox de macOS.",
-      "sandboxTitle": "Sandbox de macOS y Manifiesto de Privacidad",
-      "sandboxCaption": "Garantías a nivel de compilación — funciona incluso con el Wi-Fi apagado",
       "points": [
         {
           "title": "Cero subidas a la nube",
@@ -1068,7 +1066,7 @@
           "Todas las actualizaciones v1.x + En Familia de Apple"
         ],
         "cta": "Obtener TidyTally en Mac App Store",
-        "note": "El precio exacto se muestra en tu moneda local en el Mac App Store. Verificación offline mediante StoreKit 2."
+        "note": "El precio exacto se muestra en tu moneda local en el Mac App Store. Funciona 100 % sin conexión tras la compra."
       }
     },
     "faq": {

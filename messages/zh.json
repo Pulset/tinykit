@@ -990,8 +990,6 @@
       "eyebrow": "可验证的离线架构",
       "heading": "你的财务票据，绝不成为任何云端的数据",
       "subtitle": "市面上大多数票据工具既收月费，又要把你的公司抬头、金额明细与银行账单上传到云端服务器。TidyTally 在 macOS 沙盒编译层面直接禁用出站网络连接。",
-      "sandboxTitle": "macOS 沙盒权限与隐私清单",
-      "sandboxCaption": "编译期系统级约束，无需凭信任口头承诺，断网即可验证",
       "points": [
         {
           "title": "零云端上传",
@@ -1068,7 +1066,7 @@
           "包含 v1.x 全版本免费更新 + 支持 Apple 家人共享"
         ],
         "cta": "前往 Mac App Store 获取",
-        "note": "具体价格以你所在地区 Mac App Store 显示为准（美区 $19.99 / 欧区 €19.99 / 国区 ¥68）。通过 Apple StoreKit 2 本地离线验证。"
+        "note": "具体价格以你所在地区 Mac App Store 显示为准，购买后离线也可永久使用。"
       }
     },
     "faq": {

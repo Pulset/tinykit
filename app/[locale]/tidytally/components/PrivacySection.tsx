@@ -1,7 +1,7 @@
 'use client';
 
 import { useTranslations } from 'next-intl';
-import { ShieldCheck, WifiOff, UserX, FolderCheck, Check, X } from 'lucide-react';
+import { WifiOff, UserX, FolderCheck, Check, X } from 'lucide-react';
 
 const POINT_ICONS = [WifiOff, UserX, FolderCheck];
 
@@ -23,8 +23,8 @@ export default function PrivacySection() {
       />
 
       <div className='max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10'>
-        {/* Top Split: Narrative + Sandbox Entitlements Manifest */}
-        <div className='grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start mb-14'>
+        {/* Split Layout: Narrative + Comparison Table */}
+        <div className='grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center'>
           <div className='lg:col-span-6'>
             <p className='tt-mono text-xs font-semibold uppercase tracking-widest text-[#34D399] mb-3'>
               {t('eyebrow')}
@@ -58,58 +58,9 @@ export default function PrivacySection() {
             </div>
           </div>
 
-          {/* Right Column: Verifiable Sandbox Manifest + Comparison Table */}
-          <div className='lg:col-span-6 space-y-6'>
-            {/* Sandbox Entitlements Card */}
+          {/* Right Column: TidyTally vs Cloud Comparison */}
+          <div className='lg:col-span-6'>
             <div className='rounded-2xl bg-[#111A2E] border border-white/10 overflow-hidden shadow-xl'>
-              <div className='px-4 py-3 bg-[#16223A] border-b border-white/10 flex items-center justify-between gap-2'>
-                <div className='flex items-center gap-2 text-xs font-semibold text-white'>
-                  <ShieldCheck className='w-4 h-4 text-[#34D399]' />
-                  <span>{t('sandboxTitle')}</span>
-                </div>
-                <span className='tt-mono text-[11px] text-[#34D399]'>
-                  com.tinykit.tidytally
-                </span>
-              </div>
-
-              <div className='p-5 tt-mono text-xs sm:text-[13px] space-y-2.5 leading-relaxed'>
-                <div className='flex items-center justify-between gap-2 py-1 border-b border-white/5'>
-                  <span className='text-[#94A3B8]'>ENABLE_APP_SANDBOX</span>
-                  <span className='px-2 py-0.5 rounded bg-[#10B981]/15 text-[#34D399] font-semibold'>
-                    YES
-                  </span>
-                </div>
-                <div className='flex items-center justify-between gap-2 py-1 border-b border-white/5'>
-                  <span className='text-[#94A3B8]'>
-                    ENABLE_OUTGOING_NETWORK_CONNECTIONS
-                  </span>
-                  <span className='px-2 py-0.5 rounded bg-[#10B981]/15 text-[#34D399] font-semibold'>
-                    NO
-                  </span>
-                </div>
-                <div className='flex items-center justify-between gap-2 py-1 border-b border-white/5'>
-                  <span className='text-[#94A3B8]'>NSPrivacyTracking</span>
-                  <span className='px-2 py-0.5 rounded bg-[#10B981]/15 text-[#34D399] font-semibold'>
-                    false
-                  </span>
-                </div>
-                <div className='flex items-center justify-between gap-2 py-1'>
-                  <span className='text-[#94A3B8]'>
-                    NSPrivacyCollectedDataTypes
-                  </span>
-                  <span className='px-2 py-0.5 rounded bg-[#10B981]/15 text-[#34D399] font-semibold'>
-                    []
-                  </span>
-                </div>
-              </div>
-
-              <div className='px-5 py-2.5 bg-[#0D1526] border-t border-white/5 text-[11px] text-[#94A3B8]'>
-                {t('sandboxCaption')}
-              </div>
-            </div>
-
-            {/* Compact TidyTally vs Cloud Comparison */}
-            <div className='rounded-2xl bg-[#111A2E] border border-white/10 overflow-hidden'>
               <div className='px-5 py-3.5 border-b border-white/10 flex items-center justify-between'>
                 <h3 className='text-sm font-semibold text-white'>
                   {t('compareTitle')}

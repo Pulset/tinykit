@@ -990,8 +990,6 @@
       "eyebrow": "Nachweisbare Offline-Architektur",
       "heading": "Ihre Finanzbelege gehören auf Ihren Mac — nicht in die Cloud",
       "subtitle": "Viele Beleg-Apps verlangen monatliche Gebühren und laden Rechnungen, Kunden- und Steuerdaten auf fremde Server. TidyTally deaktiviert ausgehende Netzwerkverbindungen direkt in der macOS-Sandbox.",
-      "sandboxTitle": "macOS App-Sandbox & Datenschutz-Manifest",
-      "sandboxCaption": "Auf Systemebene garantiert — auch bei deaktiviertem WLAN voll funktionsfähig",
       "points": [
         {
           "title": "Kein Cloud-Upload",
@@ -1068,7 +1066,7 @@
           "Alle v1.x-Updates inklusive + Apple Familienfreigabe"
         ],
         "cta": "TidyTally im Mac App Store holen",
-        "note": "Maßgeblich ist der im Mac App Store angezeigte Preis Ihrer Region (z. B. 19,99 € EU / $19.99 US). Offline-Verifizierung über StoreKit 2."
+        "note": "Der genaue Preis wird in Ihrer Landeswährung im Mac App Store angezeigt. Nach dem Kauf dauerhaft offline nutzbar."
       }
     },
     "faq": {

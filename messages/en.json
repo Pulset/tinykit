@@ -990,8 +990,6 @@
       "eyebrow": "Verifiable Offline Architecture",
       "heading": "Your financial records never touch a remote server",
       "subtitle": "Most receipt tools ask for a monthly subscription while uploading your bank bills, client names, and tax IDs to third-party clouds. TidyTally disables outgoing network connections at the macOS sandbox level.",
-      "sandboxTitle": "macOS Sandbox & Privacy Manifest",
-      "sandboxCaption": "Built-in compile-time guarantees — verifiable without taking our word for it",
       "points": [
         {
           "title": "Zero Cloud Uploads",
@@ -1068,7 +1066,7 @@
           "All v1.x updates forever + Apple Family Sharing included"
         ],
         "cta": "Get TidyTally on Mac App Store",
-        "note": "Regional pricing applies in the Mac App Store (e.g. $19.99 US / €19.99 EU / ¥68 CN). Verified offline via Apple StoreKit 2."
+        "note": "Final price is displayed in your local currency in the Mac App Store. Works 100% offline after purchase."
       }
     },
     "faq": {

@@ -990,8 +990,6 @@
       "eyebrow": "Architecture Hors Ligne Vérifiable",
       "heading": "Vos justificatifs financiers ne quittent jamais votre Mac",
       "subtitle": "La plupart des outils de gestion de reçus facturent un abonnement mensuel tout en envoyant vos factures sur des serveurs tiers. TidyTally désactive les connexions réseau sortantes au niveau de la sandbox macOS.",
-      "sandboxTitle": "Sandbox macOS & Manifeste de confidentialité",
-      "sandboxCaption": "Garanties compilées au niveau système — fonctionnel même Wi-Fi coupé",
       "points": [
         {
           "title": "Zéro envoi dans le cloud",
@@ -1068,7 +1066,7 @@
           "Mises à jour v1.x incluses + Partage familial Apple"
         ],
         "cta": "Obtenir TidyTally sur le Mac App Store",
-        "note": "Le prix exact s'affiche dans votre devise sur le Mac App Store (ex. 19,99 € UE / $19.99 US). Vérification hors ligne via StoreKit 2."
+        "note": "Le prix exact s'affiche dans votre devise locale sur le Mac App Store. Utilisable 100 % hors ligne après achat."
       }
     },
     "faq": {
