@@ -1,209 +1,289 @@
 {
   "AIHairstyle": {
-    "beforeAfter": {
-      "afterAlt": "After hairstyle transformation",
-      "afterDescription": "Stunning shoulder-length waves with volume and style",
-      "afterLabel": "After",
-      "beforeAlt": "Before hairstyle transformation",
-      "beforeDescription": "Short pixie cut with a fresh, modern look",
-      "beforeLabel": "Before",
-      "cta": "Try This Transformation",
-      "heading": "See the Magic",
-      "subtitle": "Drag the slider to reveal the transformation"
+    "page": {
+      "skipToContent": "Skip to main content"
     },
     "breadcrumb": {
       "home": "Home",
       "product": "AI Hairstyle Studio"
     },
-    "faq": {
-      "items": {
-        "0": {
-          "answer": "AI Hairstyle Studio is an innovative app that uses advanced AI technology to let you try on hundreds of different hairstyles and hair colors virtually. Upload your photo and see how you would look with a new hairstyle before making any commitment.",
-          "question": "What is AI Hairstyle Studio?"
-        },
-        "1": {
-          "answer": "Simply upload a clear front-facing photo of yourself, browse through our extensive collection of hairstyles and colors, and our AI instantly applies them to your photo with realistic results. You can try unlimited styles and save or share your favorites.",
-          "question": "How does AI Hairstyle Studio work?"
-        },
-        "2": {
-          "answer": "Absolutely! Your privacy is our top priority. All photos are processed securely and are never stored on our servers. Your images are deleted immediately after processing.",
-          "question": "Is my photo data safe?"
-        },
-        "3": {
-          "answer": "AI Hairstyle Studio is available for a one-time purchase of $9.99 USD. This gives you lifetime access with unlimited hairstyle try-ons, access to all collections, HD exports, and all future updates.",
-          "question": "How much does AI Hairstyle Studio cost?"
-        },
-        "4": {
-          "answer": "Yes! You can save your transformed photos in high-definition quality and easily share them with friends, family, or your hairstylist to show them exactly what you want.",
-          "question": "Can I save and share my new looks?"
-        }
-      }
-    },
-    "features": {
-      "heading": "Magical Features",
-      "items": {
-        "0": {
-          "description": "Advanced AI technology analyzes your face shape and features to realistically apply different hairstyles.",
-          "title": "AI-Powered Try-On"
-        },
-        "1": {
-          "description": "From classic cuts to trendy styles - explore a vast collection of hairstyles for every occasion.",
-          "title": "Hundreds of Styles"
-        },
-        "2": {
-          "description": "Try different hair colors instantly - blonde, brunette, red, pastel, or bold fantasy colors.",
-          "title": "Hair Color Simulator"
-        },
-        "3": {
-          "description": "Upload your photo and see realistic results in seconds. No waiting, no salon appointment needed.",
-          "title": "Instant Results"
-        },
-        "4": {
-          "description": "Your photos are processed securely. Complete privacy guaranteed.",
-          "title": "Privacy First"
-        },
-        "5": {
-          "description": "Save and share your new look in high-definition. Perfect for showing your stylist.",
-          "title": "HD Export"
-        }
-      },
-      "subtitle": "Everything you need to find your perfect look"
-    },
-    "footer": {
-      "brand": "AI Hairstyle Studio",
-      "contactLink": "Contact Us",
-      "copyright": "© {year} AI Hairstyle Studio. Built with ❤️ by <link>TinyKit</link>.",
-      "downloadLink": "Download",
-      "featuresLink": "Features",
-      "logoAlt": "AI Hairstyle Studio Logo",
-      "pricingLink": "Pricing",
-      "privacyLink": "Privacy Policy",
-      "supportLink": "Support",
-      "termsLink": "Terms of Service"
-    },
-    "hero": {
-      "aiAccuracyLabel": "AI Accuracy",
-      "aiAccuracyValue": "99.8%",
-      "appliedLabel": "Applied",
-      "badge": "✨ The #1 AI Hairstyle App",
-      "ctaDownload": "Download Now",
-      "ctaDownloadAria": "Download AI Hairstyle Studio on App Store",
-      "ctaHowItWorks": "See How It Works",
-      "ctaHowItWorksAria": "See how AI Hairstyle Studio works",
-      "lovedByLabel": "Loved by",
-      "lovedByValue": "50K+",
-      "screenshotAlt": "AI Hairstyle Studio app screenshot showing virtual hairstyle try-on result with side-by-side comparison of original and transformed hair",
-      "subtitle": "Transform your look instantly with our advanced AI. Try on hundreds of salon-quality hairstyles and colors in real-time before you commit to a cut.",
-      "titleLine1": "New 'Do,",
-      "titleLine2": "New You."
-    },
-    "howItWorks": {
-      "heading": "Simple Steps",
-      "steps": {
-        "0": {
-          "description": "Upload a clear front-facing photo of yourself",
-          "imageAlt": "AI Hairstyle Studio step 1: Upload Your Photo. Upload a clear front-facing photo of yourself",
-          "title": "Upload Your Photo"
-        },
-        "1": {
-          "description": "Browse hundreds of hairstyles and colors to try on",
-          "imageAlt": "AI Hairstyle Studio step 2: Choose a Style. Browse hundreds of hairstyles and colors to try on",
-          "title": "Choose a Style"
-        },
-        "2": {
-          "description": "AI instantly applies hairstyle to your photo - new look, new you!",
-          "imageAlt": "AI Hairstyle Studio step 3: See Yourself. AI instantly applies the hairstyle to your photo - new look, new you!",
-          "title": "See Yourself"
-        }
-      },
-      "subtitle": "3 steps to your new style"
-    },
     "meta": {
+      "title": "AI Hairstyle Studio — Virtual Haircut & Hair Color Try-On for iOS",
+      "description": "Preview your next haircut or hair color on your photo in seconds. Try 70+ women’s & men’s hairstyles and 30+ hair colors, or let AI Pick your best match. Free preview on iOS.",
+      "ogTitle": "AI Hairstyle Studio — See Your New Look Before the Salon",
+      "ogDescription": "Try 70+ women’s & men’s hairstyles and 30+ hair colors on your photo in seconds, or let AI Pick your best style.",
+      "ogImageAlt": "AI Hairstyle Studio preview showing women’s and men’s before-and-after virtual hairstyle try-on transformations",
+      "twitterTitle": "AI Hairstyle Studio — Virtual Haircut & Hair Color Try-On",
+      "twitterDescription": "Preview 70+ women’s & men’s hairstyles and 30+ hair colors on your own photo before your next salon visit.",
       "applicationName": "AI Hairstyle Studio",
-      "description": "Try on 100+ hairstyles & hair colors instantly with AI. Upload your photo, find the perfect look before your salon visit. Free download for iOS.",
-      "jsonLdDescription": "Try on 100+ hairstyles & hair colors instantly with AI. Upload your photo, find the perfect look before your salon visit. Free download for iOS.",
-      "jsonLdFeatureList": {
-        "0": "AI-powered hairstyle try-on",
-        "1": "Hundreds of hairstyle options",
-        "2": "Hair color simulator",
-        "3": "Instant results",
-        "4": "Privacy-focused",
-        "5": "HD photo export",
-        "6": "Regular style updates"
-      },
-      "keyFeatures": "AI-powered try-on, Hundreds of styles, Hair color simulator, Instant results, Privacy first, HD export",
-      "ogDescription": "See how you'd look with a new hairstyle before committing! AI-powered try-on with 100+ styles and colors.",
-      "ogImageAlt": "AI Hairstyle Studio - Virtual Hairstyle Try On App Interface",
-      "ogTitle": "AI Hairstyle Try On Free - Virtual Hair Makeover | TinyKit",
-      "productType": "AI Beauty & Lifestyle App",
-      "targetAudience": "Anyone looking to try different hairstyles before committing to a new look",
-      "title": "AI Hairstyle Try On Free - Virtual Hair Makeover",
-      "twitterDescription": "Try on 100+ hairstyles & colors instantly with AI. Transform your look before cutting.",
-      "twitterTitle": "AI Hairstyle Try On Free - Virtual Hair Makeover | TinyKit",
-      "useCases": "Try hairstyles before salon visit, Experiment with hair colors, Find perfect haircut, Share looks with stylist"
+      "productType": "AI Hairstyle & Hair Color Virtual Try-On App",
+      "targetAudience": "Women and men exploring a new haircut, bangs, or hair color before visiting a salon",
+      "keyFeatures": "AI Pick automatic style matching, 70+ women’s and men’s hairstyles, 30+ natural and fashion hair colors, side-by-side comparison, full-resolution HD album export, flexible credits and subscriptions",
+      "useCases": "Preview a haircut before the salon, try bangs or bob cuts risk-free, test hair dye colors, explore men’s fades and cuts, save a clear visual reference for your hairstylist",
+      "jsonLdDescription": "Upload a photo from your library and preview realistic women’s and men’s hairstyles and hair colors before you cut or dye. Includes AI Pick, 70+ hairstyles, 30+ hair colors, side-by-side comparison, free preview, pay-as-you-go credits, and unlimited subscriptions on iOS."
     },
     "nav": {
       "brand": "AI Hairstyle Studio",
-      "closeMenu": "Close menu",
-      "download": "Download",
-      "downloadAria": "Download AI Hairstyle Studio on the App Store",
-      "downloadNow": "Download Now",
+      "badge": "iOS",
+      "logoAlt": "AI Hairstyle Studio logo",
       "items": {
         "0": {
-          "label": "Magic"
+          "label": "Screenshots"
         },
         "1": {
-          "label": "Features"
+          "label": "For Men"
         },
         "2": {
-          "label": "How It Works"
+          "label": "Features"
         },
         "3": {
           "label": "Pricing"
+        },
+        "4": {
+          "label": "FAQ"
         }
       },
-      "logoAlt": "AI Hairstyle Logo",
-      "openMenu": "Open menu"
+      "download": "Download",
+      "downloadNow": "Download on App Store",
+      "downloadAria": "Download AI Hairstyle Studio on the App Store",
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu"
     },
-    "page": {
-      "skipToContent": "Skip to main content"
+    "hero": {
+      "eyebrow": "v1.1 · AI Virtual Try-On for iOS",
+      "titleLine1": "See Your New Look",
+      "titleLine2": "Before the Salon.",
+      "subtitle": "Upload a portrait from your photo library and preview 70+ women’s & men’s hairstyles and 30+ natural or fashion hair colors in seconds — or let AI Pick your best match.",
+      "ctaDownload": "Download on App Store",
+      "ctaDownloadAria": "Download AI Hairstyle Studio on the App Store",
+      "ctaScreenshots": "See App Screenshots",
+      "ctaScreenshotsAria": "View AI Hairstyle Studio app screenshots",
+      "trust1": "Free preview included",
+      "trust2": "70+ styles & 30+ colors",
+      "trust3": "AI Pick smart match",
+      "paletteNote": "30+ shades from natural browns to rose gold & silver"
     },
-    "pricing": {
-      "badgeText": "GET STARTED",
-      "cta": "Download Now",
-      "ctaAria": "Download AI Hairstyle Studio for free",
-      "features": {
-        "0": "Free to download",
-        "1": "Preview hairstyles",
-        "2": "Purchase credits for generations",
-        "3": "HD photo exports",
-        "4": "Regular style updates"
-      },
-      "freeTitle": "Free Download",
-      "period": "/forever",
-      "price": "$0"
+    "studio": {
+      "beforeLabel": "Before",
+      "afterLabel": "After",
+      "dragHint": "Drag the slider or tap a style to compare",
+      "chooseLookAria": "Choose a hairstyle preset to preview",
+      "beforeAlt": "Original portrait before virtual hairstyle try-on",
+      "afterAlt": "AI hairstyle preview showing {style}",
+      "presets": {
+        "westWomen": {
+          "waves": "Honey Waves",
+          "bob": "French Bob",
+          "rosegold": "Rose Gold",
+          "pixie": "Platinum Pixie"
+        },
+        "eastWomen": {
+          "waves": "Korean Waves",
+          "bob": "French Bob",
+          "rosegold": "Rose Gold",
+          "wolf": "Wolf Cut"
+        },
+        "westMen": {
+          "fade": "Textured Fade",
+          "slick": "Slicked Back",
+          "ash": "Silver Quiff"
+        },
+        "eastMen": {
+          "comma": "Comma Hair",
+          "wolf": "Wolf Cut",
+          "buzz": "Buzz Cut"
+        }
+      }
     },
-    "testimonials": {
-      "avatarAlt": "Avatar of {name}",
-      "heading": "User Love",
+    "screenshots": {
+      "eyebrow": "Inside the App",
+      "heading": "Every Screen Built for Fast, Natural Try-Ons",
+      "subtitle": "Explore the real v1.1 iOS experience — from instant before-and-after previews and AI Pick to men’s cuts and side-by-side results.",
+      "prevAria": "Previous screenshot",
+      "nextAria": "Next screenshot",
+      "zoomAria": "Inspect screenshot in full size",
+      "zoomLabel": "Zoom",
+      "closeLightboxAria": "Close full-size screenshot preview",
       "items": {
         "0": {
-          "content": "AI Hairstyle Studio saved me from a hair disaster! I tried a bob cut virtually first and realized it wasn't for me. Absolutely love this app!",
-          "name": "Jessica Taylor",
-          "role": "Fashion Blogger"
+          "tab": "Virtual Try-On",
+          "title": "See Your New Look First",
+          "desc": "Preview realistic haircuts and shades directly on your own photo in seconds before you book a salon visit."
         },
         "1": {
-          "content": "I've always wanted to try different hairstyles but was too scared to commit. This app lets me experiment risk-free. Game changer!",
-          "name": "Michael Chen",
-          "role": "College Student"
+          "tab": "AI Pick",
+          "title": "Let AI Pick Your Best Style",
+          "desc": "Not sure what suits you? Leave hairstyle or hair color on AI Pick and get an auto-matched look tailored to your photo."
         },
         "2": {
-          "content": "The AI is incredibly realistic! I showed my stylist the results and she knew exactly what I wanted. Worth every penny!",
-          "name": "Emma Williams",
-          "role": "Marketing Manager"
+          "tab": "70+ Styles & 30+ Colors",
+          "title": "70+ Hairstyles & 30+ Hair Colors",
+          "desc": "Browse bobs, bangs, layered waves, curls, and pixie cuts paired with natural tones or bold fashion shades."
+        },
+        "3": {
+          "tab": "For Men Too",
+          "title": "Sharp Cuts for Men Too",
+          "desc": "Clean fades, slicked back styles, quiffs, comma hair, wolf cuts, and buzz cuts with realistic hairline blending."
+        },
+        "4": {
+          "tab": "Compare & Save",
+          "title": "Compare Before & After in HD",
+          "desc": "Review your original and generated looks side by side, browse past results in History, and save crisp HD photos for your stylist."
+        }
+      }
+    },
+    "menSpotlight": {
+      "eyebrow": "For Men",
+      "heading": "Sharp Cuts for Men Too",
+      "subtitle": "Test a fresh fade, slicked back cut, silver quiff, wolf cut, or buzz cut before sitting in the barber chair. Tap any look below and drag to compare.",
+      "chooseStyleAria": "Choose a men’s hairstyle to preview",
+      "beforeAlt": "Original men’s portrait before virtual haircut try-on",
+      "afterAlt": "Men’s AI hairstyle preview showing {style}",
+      "cta": "Try Men’s Styles on iOS",
+      "helperNote": "Natural hairline blending · Works on your own selfie"
+    },
+    "features": {
+      "eyebrow": "Capabilities",
+      "heading": "Everything You Need Before Your Next Haircut",
+      "subtitle": "Thoughtfully designed to take the guesswork out of cutting, styling, or dyeing your hair.",
+      "items": {
+        "0": {
+          "title": "AI Pick Smart Match",
+          "description": "Unsure what haircut or dye suits your face? Leave it on AI Pick and let the model automatically suggest a flattering style and shade for your photo."
+        },
+        "1": {
+          "title": "70+ Women’s & Men’s Styles",
+          "description": "Explore curated looks across Female and Male tabs — from bobs, bangs, waves, and layers to wolf cuts, fades, slick backs, and buzz cuts."
+        },
+        "2": {
+          "title": "30+ Natural & Fashion Colors",
+          "description": "Test realistic shades across Natural and Fashion tabs, from soft black, chestnut brown, and honey blonde to rose gold, burgundy, and silver gray."
+        },
+        "3": {
+          "title": "Side-by-Side Comparison",
+          "description": "Compare your original photo right next to your generated look so you can spot subtle differences in length, framing, and color immediately."
+        },
+        "4": {
+          "title": "HD Salon Reference Export",
+          "description": "Unlock and save full-resolution results straight to your iPhone photo album — easy to share with friends or show your hairstylist."
+        },
+        "5": {
+          "title": "Private History & Full Control",
+          "description": "Revisit generated looks anytime in your private History tab, and delete individual items, clear your history, or delete your account whenever you choose."
+        }
+      }
+    },
+    "howItWorks": {
+      "eyebrow": "3 Easy Steps",
+      "heading": "From Selfie to Salon Reference in Seconds",
+      "subtitle": "No complex editing tools — just upload, pick a style or AI Pick, and compare.",
+      "steps": {
+        "0": {
+          "title": "Upload a Clear Photo",
+          "description": "Choose a well-lit front-facing portrait from your iPhone photo library (JPG, PNG, or HEIC)."
+        },
+        "1": {
+          "title": "Choose Style or AI Pick",
+          "description": "Browse 70+ women’s & men’s hairstyles and 30+ colors, or tap AI Pick to auto-match a flattering combination."
+        },
+        "2": {
+          "title": "Compare & Save in HD",
+          "description": "Review the before-and-after result side by side and save your favorite full-resolution look to your album."
+        }
+      }
+    },
+    "pricing": {
+      "eyebrow": "Flexible Pricing",
+      "heading": "Start with a Free Preview. Upgrade Your Way.",
+      "subtitle": "Try on a hairstyle before spending a cent, then choose pay-as-you-go credits that never expire or unlimited membership.",
+      "free": {
+        "badge": "Try First",
+        "name": "Free Preview",
+        "priceLabel": "Free",
+        "desc": "Download free on iOS and see how a new hairstyle looks on your own photo first.",
+        "cta": "Download Free",
+        "features": {
+          "0": "Free download on the App Store",
+          "1": "Free preview generation for new users",
+          "2": "Browse all 70+ hairstyles & 30+ colors",
+          "3": "Unlock full-resolution HD when you love a look"
         }
       },
-      "ratingAria": "Rating: 5 out of 5 stars"
+      "credits": {
+        "badge": "No Subscription",
+        "name": "Credit Packs",
+        "priceLabel": "Pay As You Go",
+        "desc": "Ideal for occasional makeovers before a salon visit — buy credits once and use them anytime.",
+        "cta": "View Packs in App",
+        "features": {
+          "0": "10 credits per hairstyle generation",
+          "1": "Flexible packs (50 to 650 credits with bonus)",
+          "2": "Credits never expire",
+          "3": "Full-resolution HD unlock & album save"
+        }
+      },
+      "subscription": {
+        "badge": "Weekly & Yearly",
+        "name": "Unlimited Pass",
+        "priceLabel": "Unlimited",
+        "desc": "Best for exploring dozens of cuts, bangs, and colors freely with priority speed.",
+        "cta": "Get Unlimited on iOS",
+        "features": {
+          "0": "Unlimited hairstyle & color generations",
+          "1": "Priority AI processing queue",
+          "2": "Instant full-resolution HD saves & sharing",
+          "3": "Manage or cancel anytime in iOS Settings"
+        }
+      },
+      "storeNote": "Exact prices are shown in your local currency on the App Store. Subscriptions renew automatically unless canceled at least 24 hours before the end of the current billing period in Settings > Apple ID > Subscriptions."
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "heading": "Frequently Asked Questions",
+      "items": {
+        "0": {
+          "question": "How does AI Hairstyle Studio work?",
+          "answer": "Upload a clear front-facing portrait from your iPhone photo library, pick from 70+ hairstyles and 30+ hair colors (or choose AI Pick), and generate a realistic preview in seconds. You can compare before and after side by side and save favorites to your album."
+        },
+        "1": {
+          "question": "What is AI Pick?",
+          "answer": "If you are unsure which haircut or hair color will flatter you, leave hairstyle, hair color, or both on AI Pick. The AI analyzes your photo and automatically recommends a natural, well-matched look."
+        },
+        "2": {
+          "question": "Does it include both women’s and men’s hairstyles?",
+          "answer": "Yes. The app includes dedicated Female and Male tabs covering 70+ styles — from French bobs, bangs, layered waves, curls, and wolf cuts to textured fades, slick backs, comma hair, quiffs, and buzz cuts — plus 30+ natural and fashion colors."
+        },
+        "3": {
+          "question": "How do Free Preview, Credits, and Subscriptions work?",
+          "answer": "AI Hairstyle Studio is free to download, and new users can try a free preview first. To unlock full-resolution results and generate more looks, you can buy pay-as-you-go credit packs (10 credits per generation, credits never expire) or subscribe to a Weekly or Yearly plan for unlimited generations and priority processing. Exact pricing is displayed in your local currency inside the App Store."
+        },
+        "4": {
+          "question": "How are my photos handled, and can I delete them?",
+          "answer": "Your photos are transmitted securely to generate your hairstyle previews and saved privately in your in-app History so you can revisit and compare results. You stay in full control: delete individual results, batch clear your history, or permanently delete your account and associated data directly in the app at any time."
+        },
+        "5": {
+          "question": "Can I save HD results to show my hairstylist?",
+          "answer": "Yes. Unlocked results can be saved at full resolution straight to your iPhone photo library or shared with friends and your hairstylist as a clear visual reference before cutting or dyeing."
+        }
+      }
+    },
+    "cta": {
+      "badge": "Available on iOS",
+      "heading": "Preview Your Next Haircut Before the First Snip",
+      "subtitle": "Download AI Hairstyle Studio free, try your first preview in seconds, and walk into the salon with confidence.",
+      "button": "Download on App Store",
+      "buttonAria": "Download AI Hairstyle Studio on the App Store",
+      "requirements": "iPhone · Free download with optional credits & subscriptions"
+    },
+    "footer": {
+      "brand": "AI Hairstyle Studio",
+      "logoAlt": "AI Hairstyle Studio logo",
+      "tagline": "Virtual AI haircut & hair color try-on before you visit the salon.",
+      "downloadLink": "App Store",
+      "supportLink": "Support",
+      "privacyLink": "Privacy Policy",
+      "termsLink": "Terms of Service",
+      "copyright": "© {year} AI Hairstyle Studio. Built by <link>TinyKit</link>."
     }
   },
   "Brand": {

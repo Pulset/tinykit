@@ -1,209 +1,289 @@
 {
   "AIHairstyle": {
-    "beforeAfter": {
-      "afterAlt": "发型改造后",
-      "afterDescription": "惊艳的齐肩波浪卷，丰盈时尚",
-      "afterLabel": "改造后",
-      "beforeAlt": "发型改造前",
-      "beforeDescription": "清新现代风格的短波波头",
-      "beforeLabel": "改造前",
-      "cta": "尝试此改造",
-      "heading": "见证魔法",
-      "subtitle": "拖动滑块查看改造效果"
-    },
-    "breadcrumb": {
-      "home": "首页",
-      "product": "AI Hairstyle Studio"
-    },
-    "faq": {
-      "items": {
-        "0": {
-          "answer": "AI Hairstyle Studio 是一款创新应用，利用先进的 AI 技术让您虚拟试用数百种不同发型和发色。上传您的照片，在做出任何承诺前查看自己换新发型的样子。",
-          "question": "什么是 AI Hairstyle Studio？"
-        },
-        "1": {
-          "answer": "只需上传一张清晰的正面照片，浏览我们丰富的发型和颜色收藏，我们的 AI 会即刻以逼真的效果将它们应用到您的照片上。您可以尝试无限风格并保存或分享您的最爱。",
-          "question": "AI Hairstyle Studio 如何工作？"
-        },
-        "2": {
-          "answer": "绝对安全！您的隐私是我们的首要任务。所有照片都经过安全处理，绝不会存储在我们的服务器上。您的图像会在处理后立即删除。",
-          "question": "我的照片数据安全吗？"
-        },
-        "3": {
-          "answer": "AI Hairstyle Studio 可通过一次性购买 9.99 美元获得。这为您提供终身访问，包括无限发型试用、访问所有收藏、高清导出和所有未来更新。",
-          "question": "AI Hairstyle Studio 需要多少钱？"
-        },
-        "4": {
-          "answer": "可以！您可以以高清晰度质量保存改造后的照片，并轻松与朋友、家人或发型师分享，向他们准确展示您想要的造型。",
-          "question": "我可以保存和分享我的新造型吗？"
-        }
-      }
-    },
-    "features": {
-      "heading": "魔法功能",
-      "items": {
-        "0": {
-          "description": "先进的 AI 技术分析您的脸型和特征，真实地应用不同发型。",
-          "title": "AI 驱动的试用"
-        },
-        "1": {
-          "description": "从经典剪裁到时尚风格 - 探索适合各种场合的丰富发型收藏。",
-          "title": "数百种风格"
-        },
-        "2": {
-          "description": "即刻尝试不同发色 - 金色、深色、红色、柔和色调或大胆的幻想色。",
-          "title": "发色模拟器"
-        },
-        "3": {
-          "description": "上传您的照片，几秒钟内看到真实效果。无需等待，无需预约沙龙。",
-          "title": "即时结果"
-        },
-        "4": {
-          "description": "您的照片将得到安全处理。完全保证隐私。",
-          "title": "隐私优先"
-        },
-        "5": {
-          "description": "以高清晰度保存和分享您的新造型。非常适合展示给您的发型师。",
-          "title": "高清导出"
-        }
-      },
-      "subtitle": "找到完美造型所需的一切"
-    },
-    "footer": {
-      "brand": "AI Hairstyle Studio",
-      "contactLink": "联系我们",
-      "copyright": "© {year} AI Hairstyle Studio。由 <link>TinyKit</link> 用 ❤️ 打造。",
-      "downloadLink": "下载",
-      "featuresLink": "功能",
-      "logoAlt": "AI Hairstyle Studio 标志",
-      "pricingLink": "定价",
-      "privacyLink": "隐私政策",
-      "supportLink": "支持",
-      "termsLink": "服务条款"
-    },
-    "hero": {
-      "aiAccuracyLabel": "AI 准确率",
-      "aiAccuracyValue": "99.8%",
-      "appliedLabel": "已应用",
-      "badge": "✨ #1 AI 发型应用",
-      "ctaDownload": "立即下载",
-      "ctaDownloadAria": "在 App Store 下载 AI Hairstyle Studio",
-      "ctaHowItWorks": "查看工作原理",
-      "ctaHowItWorksAria": "查看 AI Hairstyle Studio 的工作原理",
-      "lovedByLabel": "深受喜爱",
-      "lovedByValue": "50K+",
-      "screenshotAlt": "AI Hairstyle Studio 应用截图，展示虚拟发型试用结果，以及原始发型和改造后发型的并排对比",
-      "subtitle": "利用我们的先进 AI 即刻改变您的造型。在做出剪发决定前，实时尝试数百种沙龙级发型和颜色。",
-      "titleLine1": "焕新发型，",
-      "titleLine2": "焕新自我。"
-    },
-    "howItWorks": {
-      "heading": "简单步骤",
-      "steps": {
-        "0": {
-          "description": "上传一张清晰的正面照片",
-          "imageAlt": "AI Hairstyle Studio 步骤 1：上传您的照片。上传一张清晰的正面照片",
-          "title": "上传您的照片"
-        },
-        "1": {
-          "description": "浏览数百种可试用的发型和颜色",
-          "imageAlt": "AI Hairstyle Studio 步骤 2：选择风格。浏览数百种可试用的发型和颜色",
-          "title": "选择风格"
-        },
-        "2": {
-          "description": "AI 即刻将发型应用到您的照片 - 新造型，新你！",
-          "imageAlt": "AI Hairstyle Studio 步骤 3：查看效果。AI 即刻将发型应用到您的照片 - 新造型，新你！",
-          "title": "查看效果"
-        }
-      },
-      "subtitle": "3 步开启新造型"
-    },
-    "meta": {
-      "applicationName": "AI Hairstyle Studio",
-      "description": "利用 AI 即刻尝试 100+ 种发型和发色。上传您的照片，在光顾沙龙前找到完美造型。iOS 免费下载。",
-      "jsonLdDescription": "利用 AI 即刻尝试 100+ 种发型和发色。上传您的照片，在光顾沙龙前找到完美造型。iOS 免费下载。",
-      "jsonLdFeatureList": {
-        "0": "AI 驱动的发型试用",
-        "1": "数百种发型选项",
-        "2": "发色模拟器",
-        "3": "即时结果",
-        "4": "隐私保护",
-        "5": "高清照片导出",
-        "6": "定期风格更新"
-      },
-      "keyFeatures": "AI 驱动的试用、数百种风格、发色模拟器、即时结果、隐私优先、高清导出",
-      "ogDescription": "在做出决定前先看看自己换新发型的样子！AI 驱动的试用功能，提供 100+ 种风格和颜色。",
-      "ogImageAlt": "AI Hairstyle Studio - 虚拟发型试用应用界面",
-      "ogTitle": "AI 发型免费试用 - 虚拟发型改造 | TinyKit",
-      "productType": "AI 美妆与生活方式应用",
-      "targetAudience": "希望在承诺新造型前尝试不同发型的任何人",
-      "title": "AI 发型免费试用 - 虚拟发型改造",
-      "twitterDescription": "利用 AI 即刻尝试 100+ 种发型和颜色。在剪发前改变您的造型。",
-      "twitterTitle": "AI 发型免费试用 - 虚拟发型改造 | TinyKit",
-      "useCases": "在光顾沙龙前尝试发型、试验发色、找到完美发型、与发型师分享造型"
-    },
-    "nav": {
-      "brand": "AI Hairstyle Studio",
-      "closeMenu": "关闭菜单",
-      "download": "下载",
-      "downloadAria": "在 App Store 下载 AI Hairstyle Studio",
-      "downloadNow": "立即下载",
-      "items": {
-        "0": {
-          "label": "魔法"
-        },
-        "1": {
-          "label": "功能"
-        },
-        "2": {
-          "label": "工作原理"
-        },
-        "3": {
-          "label": "定价"
-        }
-      },
-      "logoAlt": "AI Hairstyle 标志",
-      "openMenu": "打开菜单"
-    },
     "page": {
       "skipToContent": "跳转到主要内容"
     },
-    "pricing": {
-      "badgeText": "立即开始",
-      "cta": "立即下载",
-      "ctaAria": "免费下载 AI Hairstyle Studio",
-      "features": {
-        "0": "免费下载",
-        "1": "预览发型",
-        "2": "购买生成积分",
-        "3": "高清照片导出",
-        "4": "定期风格更新"
-      },
-      "freeTitle": "免费下载",
-      "period": "/永久",
-      "price": "$0"
+    "breadcrumb": {
+      "home": "首页",
+      "product": "AI 换发型发色"
     },
-    "testimonials": {
-      "avatarAlt": "{name} 的头像",
-      "heading": "用户好评",
+    "meta": {
+      "title": "AI 换发型发色 — 剪发染发前先用照片虚拟试发（iOS）",
+      "description": "上传照片几秒预览新发型与发色！支持 AI 智能推荐、70+ 男女热门发型与 30+ 自然流行发色，前后对比高清保存。iOS 免费下载预览。",
+      "ogTitle": "AI 换发型发色 — 剪发染发前，先看新发型",
+      "ogDescription": "支持 AI 智能推荐、70+ 男女热门发型与 30+ 时尚发色，上传自拍几秒预览逼真前后对比效果。",
+      "ogImageAlt": "AI 换发型发色应用展示：男女虚拟试发与染发前后对比效果",
+      "twitterTitle": "AI 换发型发色 — 虚拟试发与染发造型相机",
+      "twitterDescription": "理发染发前先用照片试一试：70+ 男女发型、30+ 发色与 AI 智能推荐，几秒生成高清对比图。",
+      "applicationName": "AI Hairstyle Studio",
+      "productType": "AI 虚拟试发与染发预览应用",
+      "targetAudience": "在剪发、剪刘海或染发前希望提前看效果的女士与男士用户",
+      "keyFeatures": "AI 智能推荐匹配、70+ 男女热门发型、30+ 自然与流行发色、原图与生成图并排对比、高清保存给理发师参考、按次积分与会员订阅双方案",
+      "useCases": "理发前试波波头与刘海、染发前试奶茶棕与玫瑰金、男士试逗号发/狼尾/寸头、保存高清效果图直接给理发师参考",
+      "jsonLdDescription": "上传相册照片，在剪发或染发前用 AI 几秒预览真实发型与发色效果。支持 AI 智能推荐、70+ 男女热门发型、30+ 自然与流行发色、前后对比与高清保存，提供免费预览、永久有效积分包及周/年无限会员订阅。"
+    },
+    "nav": {
+      "brand": "AI 换发型发色",
+      "badge": "iOS",
+      "logoAlt": "AI 换发型发色标志",
       "items": {
         "0": {
-          "content": "AI Hairstyle Studio 拯救了我，避免了发型灾难！我先虚拟尝试了波波头，发现不适合我。绝对爱死这个应用了！",
-          "name": "Jessica Taylor",
-          "role": "时尚博主"
+          "label": "应用截图"
         },
         "1": {
-          "content": "我一直想尝试不同发型，但不敢下定决心。这个应用让我无风险地进行实验。改变游戏规则！",
-          "name": "Michael Chen",
-          "role": "大学生"
+          "label": "男士发型"
         },
         "2": {
-          "content": "AI 效果非常逼真！我给发型师看了效果，她完全明白我想要什么。物有所值！",
-          "name": "Emma Williams",
-          "role": "营销经理"
+          "label": "核心功能"
+        },
+        "3": {
+          "label": "方案定价"
+        },
+        "4": {
+          "label": "常见问题"
         }
       },
-      "ratingAria": "评分：5 星中的 5 星"
+      "download": "免费下载",
+      "downloadNow": "前往 App Store 下载",
+      "downloadAria": "在 App Store 下载 AI 换发型发色",
+      "openMenu": "打开菜单",
+      "closeMenu": "关闭菜单"
+    },
+    "hero": {
+      "eyebrow": "v1.1 · AI 虚拟试发 · iOS",
+      "titleLine1": "剪发染发前，",
+      "titleLine2": "先看你的新发型。",
+      "subtitle": "从相册上传一张正面照片，几秒预览 70+ 男女热门发型与 30+ 自然/流行发色——拿不定主意时，还能一键交给「AI 推荐」自动匹配。",
+      "ctaDownload": "前往 App Store 下载",
+      "ctaDownloadAria": "在 App Store 下载 AI 换发型发色",
+      "ctaScreenshots": "查看应用截图",
+      "ctaScreenshotsAria": "查看 AI 换发型发色应用截图",
+      "trust1": "新用户免费预览",
+      "trust2": "70+ 发型 · 30+ 发色",
+      "trust3": "AI 智能推荐匹配",
+      "paletteNote": "覆盖日常黑棕、显白奶茶色到玫瑰金、银灰等 30+ 发色"
+    },
+    "studio": {
+      "beforeLabel": "原图",
+      "afterLabel": "换发后",
+      "dragHint": "拖动滑块或点击下方发型实时对比",
+      "chooseLookAria": "选择发型预设进行对比预览",
+      "beforeAlt": "换发前的原始人像照片",
+      "afterAlt": "AI 换发效果预览：{style}",
+      "presets": {
+        "westWomen": {
+          "waves": "蜜糖大波浪",
+          "bob": "法式波波头",
+          "rosegold": "玫瑰金",
+          "pixie": "铂金精灵短发"
+        },
+        "eastWomen": {
+          "waves": "韩系大波浪",
+          "bob": "初恋波波头",
+          "rosegold": "显白玫瑰金",
+          "wolf": "层次锁骨狼尾"
+        },
+        "westMen": {
+          "fade": "纹理渐层",
+          "slick": "利落背头",
+          "ash": "银灰飞机头"
+        },
+        "eastMen": {
+          "comma": "韩系逗号发",
+          "wolf": "潮流狼尾",
+          "buzz": "利落寸头"
+        }
+      }
+    },
+    "screenshots": {
+      "eyebrow": "应用实景",
+      "heading": "专为高效、自然试发打造的每一个界面",
+      "subtitle": "一览 v1.1 最新 iOS 界面——从秒出前后对比与 AI 推荐，到男士专场与高清保存。",
+      "prevAria": "上一张截图",
+      "nextAria": "下一张截图",
+      "zoomAria": "放大查看高清截图",
+      "zoomLabel": "放大查看",
+      "closeLightboxAria": "关闭大图预览",
+      "items": {
+        "0": {
+          "tab": "虚拟试发",
+          "title": "剪发染发前，先看新发型",
+          "desc": "直接用自己的照片几秒预览逼真发型与发色效果，去理发店前心里更有底。"
+        },
+        "1": {
+          "tab": "AI 智能推荐",
+          "title": "拿不定主意？让 AI 帮你选",
+          "desc": "把发型或发色设为「AI 推荐」，一键根据你的照片自动匹配更显气质的组合。"
+        },
+        "2": {
+          "tab": "70+ 发型与 30+ 发色",
+          "title": "70+ 热门发型，30+ 时尚发色",
+          "desc": "波波头、刘海、大波浪、层次狼尾与自然黑棕、显白奶茶、玫瑰金随心组合。"
+        },
+        "3": {
+          "tab": "男士专属",
+          "title": "男士发型同样逼真自然",
+          "desc": "韩系逗号发、潮流狼尾、利落寸头、背头与渐层短发，发际线衔接自然不违和。"
+        },
+        "4": {
+          "tab": "对比与保存",
+          "title": "一键生成前后对比图",
+          "desc": "原图与生成图并排对比，历史记录随时回看，高清保存相册直接给理发师看。"
+        }
+      }
+    },
+    "menSpotlight": {
+      "eyebrow": "男士专属",
+      "heading": "男士发型，同样逼真自然",
+      "subtitle": "理发前先试试韩系逗号发、潮流狼尾、利落寸头或背头渐层。点击下方造型，拖动滑块直观对比效果。",
+      "chooseStyleAria": "选择男士发型预览",
+      "beforeAlt": "男士换发前原图",
+      "afterAlt": "男士 AI 换发预览：{style}",
+      "cta": "在 iPhone 上试男士发型",
+      "helperNote": "自然贴合发际线 · 支持上传自己的正面自拍"
+    },
+    "features": {
+      "eyebrow": "核心亮点",
+      "heading": "去理发店前，帮你避坑的所有工具",
+      "subtitle": "围绕真实剪发与染发决策场景打磨，省去反复纠结与翻车风险。",
+      "items": {
+        "0": {
+          "title": "AI 智能推荐（AI Pick）",
+          "description": "不知道什么发型或发色适合自己？一键开启 AI 推荐，自动为你的照片匹配自然耐看的造型组合。"
+        },
+        "1": {
+          "title": "70+ 男女热门发型",
+          "description": "女士与男士分区浏览，涵盖大波浪、法式波波头、齐刘海、狼尾、精灵短发，以及逗号发、渐层、背头、寸头。"
+        },
+        "2": {
+          "title": "30+ 自然与流行发色",
+          "description": "区分自然色系与时尚色系，从深棕、亚麻、显白奶茶色到玫瑰金、酒红、雾霾银灰应有尽有。"
+        },
+        "3": {
+          "title": "原图与效果并排对比",
+          "description": "原图与换发结果同屏对比，长短、蓬松度、发色显白效果一眼看清，选款不再靠想象。"
+        },
+        "4": {
+          "title": "高清原图保存给理发师",
+          "description": "解锁后即可保存高清效果图到手机相册，直接拿给理发师当参考图，沟通零误差。"
+        },
+        "5": {
+          "title": "历史记录与自主删除控制",
+          "description": "生成记录私密保存在你的账号历史中方便随时翻看；支持单条删除、批量清空历史或随时注销账号删除数据。"
+        }
+      }
+    },
+    "howItWorks": {
+      "eyebrow": "三步换新颜",
+      "heading": "从自拍到理发师参考图，只需三步",
+      "subtitle": "无需复杂修图操作，上传照片即可在几秒内看到真实试发对比。",
+      "steps": {
+        "0": {
+          "title": "上传清晰正面照片",
+          "description": "从手机相册选择一张光线均匀的正面人像或自拍（支持 JPG、PNG、HEIC）。"
+        },
+        "1": {
+          "title": "选发型发色或用 AI 推荐",
+          "description": "在 70+ 发型与 30+ 发色中自由搭配，或直接选择「AI 推荐」一键匹配。"
+        },
+        "2": {
+          "title": "对比效果并高清保存",
+          "description": "查看前后对比效果，满意后将高清大图保存到相册，随时分享或带去理发店。"
+        }
+      }
+    },
+    "pricing": {
+      "eyebrow": "灵活方案",
+      "heading": "先免费预览，按需自由选择",
+      "subtitle": "不强制订阅——既可按次购买永久有效积分包，也可选择无限次会员方案。",
+      "free": {
+        "badge": "先试再决定",
+        "name": "免费预览体验",
+        "priceLabel": "免费下载",
+        "desc": "免费下载 iOS 应用，新用户可先用自己的照片体验一次生成预览。",
+        "cta": "免费下载体验",
+        "features": {
+          "0": "App Store 免费下载安装",
+          "1": "新用户支持免费预览体验",
+          "2": "完整浏览 70+ 发型与 30+ 发色",
+          "3": "满意后可按需解锁高清无损保存"
+        }
+      },
+      "credits": {
+        "badge": "无自动续费",
+        "name": "按次积分套餐",
+        "priceLabel": "按需购买",
+        "desc": "适合理发前偶尔试几款发型的用户，随买随用，不用担心到期浪费。",
+        "cta": "在 App 内查看套餐",
+        "features": {
+          "0": "每次生成消耗 10 积分",
+          "1": "多档积分包可选（50–650 积分含赠送）",
+          "2": "积分永久有效不过期",
+          "3": "支持高清原图解锁与相册保存"
+        }
+      },
+      "subscription": {
+        "badge": "周订阅 · 年订阅",
+        "name": "无限会员订阅",
+        "priceLabel": "无限次生成",
+        "desc": "适合想高频对比多款剪裁、刘海与发色的用户，畅享无限次生成。",
+        "cta": "在 iOS 解锁无限会员",
+        "features": {
+          "0": "无限次生成所有发型与发色",
+          "1": "优先 AI 处理队列，出图更快",
+          "2": "畅享高清原图保存与分享",
+          "3": "随时在 iOS 系统设置中管理或取消"
+        }
+      },
+      "storeNote": "具体价格以您所在地区的 App Store 显示为准。订阅将在当前周期结束前 24 小时内自动续费，您可随时在设备的「设置 > Apple ID > 订阅」中关闭或管理。"
+    },
+    "faq": {
+      "eyebrow": "常见问题",
+      "heading": "关于试发、定价与隐私的解答",
+      "items": {
+        "0": {
+          "question": "AI 换发型发色是怎么使用的？",
+          "answer": "只需从手机相册上传一张清晰的正面照片，选择 70+ 男女发型与 30+ 发色（或直接选「AI 推荐」），几秒即可生成自然逼真的试发效果。你可以并排对比原图与新造型，并把喜欢的方案保存到相册。"
+        },
+        "1": {
+          "question": "什么是「AI 推荐（AI Pick）」？",
+          "answer": "如果你不知道自己适合短发还是长发、什么颜色更显白，只需把发型或发色保持在「AI 推荐」，AI 会结合你的照片自动匹配更自然、协调的发型与发色组合。"
+        },
+        "2": {
+          "question": "支持男士发型吗？",
+          "answer": "完全支持。应用内置独立的「女士」与「男士」发型分类，男士涵盖韩系逗号发、潮流狼尾、利落寸头、背头、渐层、飞机头等热门剪裁，同时支持 30+ 自然与潮流发色。"
+        },
+        "3": {
+          "question": "免费预览、积分套餐和会员订阅有什么区别？",
+          "answer": "应用免费下载，新用户可先免费预览体验一次生成效果。如需解锁高清原图或继续生成更多造型，可按需购买按次积分包（每次生成 10 积分，积分永久有效不过期），或开通周订阅/年订阅享受无限次生成与优先处理。具体金额以各区 App Store 实际定价为准。"
+        },
+        "4": {
+          "question": "我的照片安全吗？可以删除历史记录吗？",
+          "answer": "照片仅用于通过加密传输为你生成试发效果，并私密保存在你的个人历史记录中以便随时对比回看，绝不会公开分享。你拥有完全控制权：可随时在 App 内单条删除、批量清空历史记录，或在个人中心一键永久注销账号并清除相关数据。"
+        },
+        "5": {
+          "question": "生成的效果图可以保存下来给理发师看吗？",
+          "answer": "可以。解锁后的高清效果图支持一键保存到 iPhone 相册或分享给好友，去理发店时直接展示给发型师，沟通目标发型和颜色更直观准确。"
+        }
+      }
+    },
+    "cta": {
+      "badge": "现已上架 iOS",
+      "heading": "剪发染发前，先试出满意造型",
+      "subtitle": "免费下载 AI 换发型发色，几秒体验 AI 试发对比，放心走进理发店。",
+      "button": "前往 App Store 下载",
+      "buttonAria": "在 App Store 下载 AI 换发型发色",
+      "requirements": "支持 iPhone · 免费下载，内置可选积分与订阅方案"
+    },
+    "footer": {
+      "brand": "AI 换发型发色",
+      "logoAlt": "AI 换发型发色标志",
+      "tagline": "剪发染发前的 AI 虚拟试发与发色预览工具。",
+      "downloadLink": "App Store 下载",
+      "supportLink": "联系支持",
+      "privacyLink": "隐私政策",
+      "termsLink": "服务条款",
+      "copyright": "© {year} AI Hairstyle Studio. 由 <link>TinyKit</link> 打造。"
     }
   },
   "Brand": {

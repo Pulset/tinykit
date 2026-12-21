@@ -1,209 +1,289 @@
 {
   "AIHairstyle": {
-    "beforeAfter": {
-      "afterAlt": "Transformação de penteado depois",
-      "afterDescription": "Ondas fascinantes de comprimento até ombros com volume e estilo",
-      "afterLabel": "Depois",
-      "beforeAlt": "Transformação de penteado antes",
-      "beforeDescription": "Corte pixie curto com visual fresco e moderno",
-      "beforeLabel": "Antes",
-      "cta": "Experimente Esta Transformação",
-      "heading": "Veja a Magia",
-      "subtitle": "Arraste o controle deslizante para revelar a transformação"
+    "page": {
+      "skipToContent": "Pular para o conteúdo principal"
     },
     "breadcrumb": {
       "home": "Início",
       "product": "AI Hairstyle Studio"
     },
-    "faq": {
-      "items": {
-        "0": {
-          "answer": "AI Hairstyle Studio é um aplicativo inovador que usa tecnologia IA avançada para permitir experimentar virtualmente centenas de diferentes penteados e cores de cabelo. Envie sua foto e veja como você ficaria com um novo penteado antes de fazer qualquer compromisso.",
-          "question": "O que é AI Hairstyle Studio?"
-        },
-        "1": {
-          "answer": "Simplesmente envie uma foto frontal clara de si mesmo, navegue por nossa extensa coleção de penteados e cores, e nossa IA aplica instantaneamente na sua foto com resultados realistas. Você pode experimentar estilos ilimitados e salvar ou compartilhar seus favoritos.",
-          "question": "Como AI Hairstyle Studio funciona?"
-        },
-        "2": {
-          "answer": "Absolutamente! Sua privacidade é nossa máxima prioridade. Todas as fotos são processadas com segurança e nunca são armazenadas em nossos servidores. Suas imagens são excluídas imediatamente após o processamento.",
-          "question": "Meus dados de foto estão seguros?"
-        },
-        "3": {
-          "answer": "AI Hairstyle Studio está disponível por uma compra única de $9.99 USD. Isso lhe dá acesso vitalício com experimentações ilimitadas de penteados, acesso a todas as coleções, exportações HD e todas as atualizações futuras.",
-          "question": "Quanto custa AI Hairstyle Studio?"
-        },
-        "4": {
-          "answer": "Sim! Você pode salvar suas fotos transformadas em qualidade de alta definição e compartilhá-las facilmente com amigos, família ou seu estilista para mostrar exatamente o que você quer.",
-          "question": "Posso salvar e compartilhar meus novos visuais?"
-        }
-      }
-    },
-    "features": {
-      "heading": "Recursos Mágicos",
-      "items": {
-        "0": {
-          "description": "Tecnologia IA avançada analisa formato do rosto e características para aplicar realisticamente diferentes penteados.",
-          "title": "Experimentação Virtual com Alimentação por IA"
-        },
-        "1": {
-          "description": "Desde cortes clássicos até estilos modernos - explore uma vasta coleção de penteados para cada ocasião.",
-          "title": "Centenas de Estilos"
-        },
-        "2": {
-          "description": "Experimente diferentes cores de cabelo instantaneamente - loiro, castanho, ruivo, pastel ou cores fantasias ousadas.",
-          "title": "Simulador de Cor de Cabelo"
-        },
-        "3": {
-          "description": "Envie sua foto e veja resultados realistas em segundos. Sem esperar, sem compromisso de salão necessário.",
-          "title": "Resultados Instantâneos"
-        },
-        "4": {
-          "description": "Suas fotos são processadas com segurança. Privacidade completa garantida.",
-          "title": "Privacidade em Primeiro Lugar"
-        },
-        "5": {
-          "description": "Salve e compartilhe seu novo visual em alta definição. Perfeito para mostrar ao seu estilista.",
-          "title": "Exportação HD"
-        }
-      },
-      "subtitle": "Tudo o que você precisa para encontrar seu visual perfeito"
-    },
-    "footer": {
-      "brand": "AI Hairstyle Studio",
-      "contactLink": "Contato",
-      "copyright": "© {year} AI Hairstyle Studio. Feito com ❤️ pela <link>TinyKit</link>.",
-      "downloadLink": "Baixar",
-      "featuresLink": "Recursos",
-      "logoAlt": "Logo AI Hairstyle Studio",
-      "pricingLink": "Preços",
-      "privacyLink": "Política de Privacidade",
-      "supportLink": "Suporte",
-      "termsLink": "Termos de Serviço"
-    },
-    "hero": {
-      "aiAccuracyLabel": "Precisão IA",
-      "aiAccuracyValue": "99.8%",
-      "appliedLabel": "Aplicado",
-      "badge": "✨ O Aplicativo #1 de Penteados AI",
-      "ctaDownload": "Baixar Agora",
-      "ctaDownloadAria": "Baixar AI Hairstyle Studio na App Store",
-      "ctaHowItWorks": "Ver Como Funciona",
-      "ctaHowItWorksAria": "Ver como AI Hairstyle Studio funciona",
-      "lovedByLabel": "Amado por",
-      "lovedByValue": "50K+",
-      "screenshotAlt": "Captura de tela do aplicativo AI Hairstyle Studio mostrando resultado de experimentação virtual de penteados com comparação lado a lado de cabelo original e transformado",
-      "subtitle": "Transforme seu visual instantaneamente com nossa IA avançada. Experimente centenas de penteados de qualidade de salão e cores em tempo real antes de comprometer com um corte.",
-      "titleLine1": "Mude o penteado,",
-      "titleLine2": "mude de vida."
-    },
-    "howItWorks": {
-      "heading": "Passos Simples",
-      "steps": {
-        "0": {
-          "description": "Envie uma foto frontal clara de si mesmo",
-          "imageAlt": "AI Hairstyle Studio passo 1: Envie Sua Foto. Envie uma foto frontal clara de si mesmo",
-          "title": "Envie Sua Foto"
-        },
-        "1": {
-          "description": "Navegue por centenas de penteados e cores para experimentar",
-          "imageAlt": "AI Hairstyle Studio passo 2: Escolha um Estilo. Navegue por centenas de penteados e cores para experimentar",
-          "title": "Escolha um Estilo"
-        },
-        "2": {
-          "description": "IA aplica instantaneamente o penteado à sua foto - novo visual, novo você!",
-          "imageAlt": "AI Hairstyle Studio passo 3: Veja Você Mesmo. IA aplica instantaneamente o penteado à sua foto - novo visual, novo você!",
-          "title": "Veja Você Mesmo"
-        }
-      },
-      "subtitle": "3 passos para seu novo estilo"
-    },
     "meta": {
+      "title": "AI Hairstyle Studio — Teste Cortes e Cores de Cabelo com IA no iOS",
+      "description": "Teste 70+ cortes femininos e masculinos e 30+ cores de cabelo na sua foto em segundos, ou deixe a IA escolher por você. Prévia grátis no iOS.",
+      "ogTitle": "AI Hairstyle Studio — Veja seu Novo Visual Antes do Salão",
+      "ogDescription": "Experimente 70+ penteados femininos e masculinos, 30+ cores e Escolha IA na sua foto em segundos.",
+      "ogImageAlt": "Prévia de antes e depois de cortes femininos e masculinos no AI Hairstyle Studio",
+      "twitterTitle": "AI Hairstyle Studio — Simulador Virtual de Cortes e Cores",
+      "twitterDescription": "Teste 70+ cortes e 30+ cores na sua foto antes de cortar ou pintar. Com Escolha IA.",
       "applicationName": "AI Hairstyle Studio",
-      "description": "Teste 100+ penteados com IA. Envie sua foto, encontre o visual perfeito antes do salão. Download gratuito para iOS.",
-      "jsonLdDescription": "Experimente 100+ penteados e cores de cabelo instantaneamente com IA. Envie sua foto, encontre o visual perfeito antes de visitar o salão. Download gratuito para iOS.",
-      "jsonLdFeatureList": {
-        "0": "Experimentação virtual de penteados com alimentação por IA",
-        "1": "Centenas de opções de penteados",
-        "2": "Simulador de cor de cabelo",
-        "3": "Resultados instantâneos",
-        "4": "Focado em privacidade",
-        "5": "Exportação de foto em HD",
-        "6": "Atualizações regulares de estilos"
-      },
-      "keyFeatures": "Experimento virtual com alimentação por IA, Centenas de estilos, Simulador de cor de cabelo, Resultados instantâneos, Privacidade em primeiro lugar, Exportação HD",
-      "ogDescription": "Veja como você ficaria com um novo penteado antes de comprometer! Experimento virtual com alimentação por IA com 100+ estilos e cores.",
-      "ogImageAlt": "AI Hairstyle Studio - Interface de Aplicativo de Experimentação Virtual de Penteados",
-      "ogTitle": "Experimente Penteados AI Gratuitamente - Transformação Virtual de Cabelo | TinyKit",
-      "productType": "Aplicativo de Beleza e Estilo de Vida com IA",
-      "targetAudience": "Qualquer um procurando experimentar diferentes penteados antes de comprometer com um novo visual",
-      "title": "Experimente Penteados AI Gratuitamente - Transformação Virtual de Cabelo",
-      "twitterDescription": "Experimente 100+ penteados e cores instantaneamente com IA. Transforme seu visual antes de cortar.",
-      "twitterTitle": "Experimente Penteados AI Gratuitamente - Transformação Virtual de Cabelo | TinyKit",
-      "useCases": "Experimente penteados antes de visitar salão, Experimente cores de cabelo, Encontre o corte perfeito, Compartilhe visuais com estilista"
+      "productType": "App de Teste Virtual de Cabelos e Cores com IA",
+      "targetAudience": "Mulheres e homens que querem testar um novo corte, franja ou tintura antes do salão",
+      "keyFeatures": "Escolha IA automática, 70+ cortes femininos e masculinos, 30+ cores naturais e da moda, comparação antes e depois, exportação HD, créditos sem validade e assinaturas ilimitadas",
+      "useCases": "Testar cortes antes do salão, experimentar franja ou bob sem risco, simular tinturas, cortes masculinos e referência visual para o cabeleireiro",
+      "jsonLdDescription": "Envie uma foto da sua galeria e visualize cortes e cores realistas para mulheres e homens em segundos. Inclui Escolha IA, 70+ penteados, 30+ cores, comparação lado a lado, prévia gratuita, créditos que não expiram e assinaturas no iOS."
     },
     "nav": {
       "brand": "AI Hairstyle Studio",
-      "closeMenu": "Fechar menu",
-      "download": "Baixar",
-      "downloadAria": "Baixar AI Hairstyle Studio na App Store",
-      "downloadNow": "Baixar Agora",
+      "badge": "iOS",
+      "logoAlt": "Logo do AI Hairstyle Studio",
       "items": {
         "0": {
-          "label": "Magia"
+          "label": "Telas"
         },
         "1": {
+          "label": "Masculino"
+        },
+        "2": {
           "label": "Recursos"
         },
-        "2": {
-          "label": "Como Funciona"
-        },
         "3": {
-          "label": "Preços"
+          "label": "Planos"
+        },
+        "4": {
+          "label": "FAQ"
         }
       },
-      "logoAlt": "Logo AI Hairstyle",
-      "openMenu": "Abrir menu"
+      "download": "Baixar",
+      "downloadNow": "Baixar na App Store",
+      "downloadAria": "Baixar AI Hairstyle Studio na App Store",
+      "openMenu": "Abrir menu",
+      "closeMenu": "Fechar menu"
     },
-    "page": {
-      "skipToContent": "Pular para conteúdo principal"
+    "hero": {
+      "eyebrow": "v1.1 · Teste Virtual IA para iOS",
+      "titleLine1": "Veja seu Novo Visual",
+      "titleLine2": "Antes do Salão.",
+      "subtitle": "Envie um retrato da sua galeria e visualize 70+ cortes femininos e masculinos e 30+ tons naturais ou da moda em segundos — ou deixe a Escolha IA encontrar o visual ideal.",
+      "ctaDownload": "Baixar na App Store",
+      "ctaDownloadAria": "Baixar AI Hairstyle Studio na App Store",
+      "ctaScreenshots": "Ver Telas do App",
+      "ctaScreenshotsAria": "Ver capturas de tela do AI Hairstyle Studio",
+      "trust1": "Prévia gratuita incluída",
+      "trust2": "70+ cortes e 30+ cores",
+      "trust3": "Escolha IA automática",
+      "paletteNote": "30+ tons, de castanhos naturais a ouro rosé e prateado"
     },
-    "pricing": {
-      "badgeText": "COMECE AGORA",
-      "cta": "Baixar Agora",
-      "ctaAria": "Baixar AI Hairstyle Studio gratuitamente",
-      "features": {
-        "0": "Gratuito para baixar",
-        "1": "Visualizar penteados",
-        "2": "Comprar créditos para gerações",
-        "3": "Exportações de fotos HD",
-        "4": "Atualizações regulares de estilos"
-      },
-      "freeTitle": "Download Gratuito",
-      "period": "/para sempre",
-      "price": "$0"
+    "studio": {
+      "beforeLabel": "Antes",
+      "afterLabel": "Depois",
+      "dragHint": "Arraste o controle ou toque em um estilo para comparar",
+      "chooseLookAria": "Escolha um penteado para visualizar",
+      "beforeAlt": "Retrato original antes do teste virtual de cabelo",
+      "afterAlt": "Prévia de penteado com IA: {style}",
+      "presets": {
+        "westWomen": {
+          "waves": "Ondas Mel",
+          "bob": "Bob Francês",
+          "rosegold": "Ouro Rosé",
+          "pixie": "Pixie Platinado"
+        },
+        "eastWomen": {
+          "waves": "Ondas Coreanas",
+          "bob": "Bob Francês",
+          "rosegold": "Ouro Rosé",
+          "wolf": "Corte Wolf"
+        },
+        "westMen": {
+          "fade": "Degradê",
+          "slick": "Slick Back",
+          "ash": "Quiff Prata"
+        },
+        "eastMen": {
+          "comma": "Corte Vírgula",
+          "wolf": "Wolf Masculino",
+          "buzz": "Buzz Cut"
+        }
+      }
     },
-    "testimonials": {
-      "avatarAlt": "Avatar de {name}",
-      "heading": "Amor dos Usuários",
+    "screenshots": {
+      "eyebrow": "Por Dentro do App",
+      "heading": "Cada Tela Feita para Testes Rápidos e Naturais",
+      "subtitle": "Conheça a experiência real da versão v1.1 no iOS: comparação antes e depois, Escolha IA, cortes masculinos e salvamento em HD.",
+      "prevAria": "Tela anterior",
+      "nextAria": "Próxima tela",
+      "zoomAria": "Ampliar tela",
+      "zoomLabel": "Ampliar",
+      "closeLightboxAria": "Fechar visualização ampliada",
       "items": {
         "0": {
-          "content": "AI Hairstyle Studio me salvou de um desastre de cabelo! Experimente um corte bob virtualmente e percebi que não era para mim. Amo absolutamente este aplicativo!",
-          "name": "Jessica Taylor",
-          "role": "Blogueira de Moda"
+          "tab": "Teste Virtual",
+          "title": "Veja seu Novo Visual Antes",
+          "desc": "Visualize cortes e cores realistas na sua própria foto em segundos antes de agendar o salão."
         },
         "1": {
-          "content": "Sempre quis experimentar diferentes penteados mas estava com muito medo de comprometer. Este aplicativo me permite experimentar sem riscos. Mudador de jogo!",
-          "name": "Michael Chen",
-          "role": "Estudante Universitário"
+          "tab": "Escolha IA",
+          "title": "Deixe a IA Escolher seu Estilo",
+          "desc": "Em dúvida sobre o que combina com você? Ative a Escolha IA para receber uma sugestão sob medida."
         },
         "2": {
-          "content": "A IA é incrivelmente realista! Mostrei os resultados ao meu estilista e ela soube exatamente o que eu queria. Vale cada centavo!",
-          "name": "Emma Williams",
-          "role": "Gerente de Marketing"
+          "tab": "70+ Cortes e 30+ Cores",
+          "title": "70+ Penteados e 30+ Cores",
+          "desc": "De bob francês, ondas e franjas a pixie e wolf cut, com tons naturais ou cores modernas."
+        },
+        "3": {
+          "tab": "Masculino",
+          "title": "Cortes Precisos Também para Eles",
+          "desc": "Degradê, slick back, quiff prata, wolf e buzz cut com linha capilar realista."
+        },
+        "4": {
+          "tab": "Comparar e Salvar",
+          "title": "Compare Antes e Depois em HD",
+          "desc": "Veja a foto original ao lado do resultado e salve em alta definição para mostrar ao cabeleireiro."
+        }
+      }
+    },
+    "menSpotlight": {
+      "eyebrow": "Masculino",
+      "heading": "Cortes Precisos Também para Eles",
+      "subtitle": "Teste degradê, slick back ou quiff prata antes da barbearia. Toque em um estilo abaixo e arraste para comparar.",
+      "chooseStyleAria": "Escolha um corte masculino para visualizar",
+      "beforeAlt": "Retrato masculino original antes do corte virtual",
+      "afterAlt": "Prévia de corte masculino com IA: {style}",
+      "cta": "Testar Cortes no iOS",
+      "helperNote": "Acabamento natural na raiz · Funciona com sua selfie"
+    },
+    "features": {
+      "eyebrow": "Recursos",
+      "heading": "Tudo o que Você Precisa Antes do Próximo Corte",
+      "subtitle": "Criado para eliminar dúvidas antes de cortar ou pintar o cabelo.",
+      "items": {
+        "0": {
+          "title": "Escolha IA Inteligente",
+          "description": "Não sabe qual estilo combina com seu rosto? Deixe na Escolha IA para receber automaticamente um corte e tom ideais."
+        },
+        "1": {
+          "title": "70+ Cortes Femininos e Masculinos",
+          "description": "Abas dedicadas para mulheres e homens: bob, ondas, franjas, pixie, degradê, slick back, wolf e buzz cut."
+        },
+        "2": {
+          "title": "30+ Cores Naturais e da Moda",
+          "description": "Experimente tons clássicos como castanho e loiro mel até ouro rosé, bordô e cinza prateado."
+        },
+        "3": {
+          "title": "Comparação Lado a Lado",
+          "description": "Coloque sua foto original ao lado do visual gerado para avaliar comprimento, volume e cor com confiança."
+        },
+        "4": {
+          "title": "Exportação HD para o Salão",
+          "description": "Desbloqueie e salve em resolução total direto na galeria do iPhone para mostrar ao cabeleireiro."
+        },
+        "5": {
+          "title": "Histórico Privado e Controle Total",
+          "description": "Revise gerações anteriores no seu histórico privado e apague itens individuais, limpe tudo ou exclua sua conta quando quiser."
+        }
+      }
+    },
+    "howItWorks": {
+      "eyebrow": "Em 3 Passos",
+      "heading": "Da Selfie à Referência para o Salão em Segundos",
+      "subtitle": "Sem edição complicada: envie, escolha ou use a IA e compare.",
+      "steps": {
+        "0": {
+          "title": "Envie uma Foto Nítida",
+          "description": "Selecione um retrato frontal bem iluminado na galeria do iPhone (JPG, PNG ou HEIC)."
+        },
+        "1": {
+          "title": "Escolha Estilo ou Escolha IA",
+          "description": "Explore 70+ cortes e 30+ cores, ou deixe a Escolha IA combinar o melhor visual."
+        },
+        "2": {
+          "title": "Compare e Salve em HD",
+          "description": "Veja o antes e depois lado a lado e salve seus visuais favoritos na galeria."
+        }
+      }
+    },
+    "pricing": {
+      "eyebrow": "Planos Flexíveis",
+      "heading": "Comece com uma Prévia Grátis. Escolha como Preferir.",
+      "subtitle": "Teste antes de pagar e escolha entre créditos que nunca expiram ou assinatura ilimitada.",
+      "free": {
+        "badge": "Teste Primeiro",
+        "name": "Prévia Gratuita",
+        "priceLabel": "Grátis",
+        "desc": "Baixe grátis no iOS e gere uma prévia na sua própria foto antes de decidir.",
+        "cta": "Baixar Grátis",
+        "features": {
+          "0": "Download gratuito na App Store",
+          "1": "Prévia gratuita para novos usuários",
+          "2": "Navegue por 70+ cortes e 30+ cores",
+          "3": "Desbloqueie em HD quando amar um visual"
         }
       },
-      "ratingAria": "Avaliação: 5 de 5 estrelas"
+      "credits": {
+        "badge": "Sem Assinatura",
+        "name": "Pacotes de Créditos",
+        "priceLabel": "Pague por Uso",
+        "desc": "Perfeito para testar cortes ocasionalmente antes do salão, sem cobranças recorrentes.",
+        "cta": "Ver Pacotes no App",
+        "features": {
+          "0": "10 créditos por geração",
+          "1": "Pacotes flexíveis (50 a 650 créditos com bônus)",
+          "2": "Créditos nunca expiram",
+          "3": "Desbloqueio HD e salvamento na galeria"
+        }
+      },
+      "subscription": {
+        "badge": "Semanal e Anual",
+        "name": "Passe Ilimitado",
+        "priceLabel": "Ilimitado",
+        "desc": "Ideal para explorar dezenas de estilos e cores livremente com processamento prioritário.",
+        "cta": "Assinar no iOS",
+        "features": {
+          "0": "Gerações ilimitadas de cortes e cores",
+          "1": "Fila de processamento IA prioritária",
+          "2": "Salvamento HD e compartilhamento instantâneo",
+          "3": "Gerencie ou cancele quando quiser nos Ajustes do iOS"
+        }
+      },
+      "storeNote": "Os preços exatos aparecem na sua moeda local na App Store. Assinaturas renovam automaticamente, a menos que sejam canceladas pelo menos 24 horas antes do fim do período em Ajustes > Apple ID > Assinaturas."
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "heading": "Perguntas Frequentes",
+      "items": {
+        "0": {
+          "question": "Como funciona o AI Hairstyle Studio?",
+          "answer": "Envie uma foto frontal nítida da galeria do iPhone, escolha entre 70+ cortes e 30+ cores (ou Escolha IA) e gere uma prévia realista em segundos. Compare antes e depois e salve seus favoritos."
+        },
+        "1": {
+          "question": "O que é a Escolha IA (AI Pick)?",
+          "answer": "Quando estiver em dúvida sobre o corte ou cor ideal, deixe na opção Escolha IA para que o modelo sugira automaticamente uma combinação harmoniosa para a sua foto."
+        },
+        "2": {
+          "question": "O app tem cortes femininos e masculinos?",
+          "answer": "Sim. Há abas dedicadas para mulheres e homens com 70+ estilos — de bob, ondas, franjas e pixie a degradê, slick back, wolf e buzz cut — além de 30+ cores."
+        },
+        "3": {
+          "question": "Como funcionam a prévia grátis, os créditos e as assinaturas?",
+          "answer": "O download é gratuito e novos usuários podem fazer uma prévia grátis. Para liberar imagens em HD e gerar mais visuais, você pode comprar pacotes de créditos (10 créditos por geração, sem validade) ou assinar o plano Semanal ou Anual para uso ilimitado e prioridade. Os valores exatos aparecem na App Store."
+        },
+        "4": {
+          "question": "Como minhas fotos são tratadas? Posso excluí-las?",
+          "answer": "Suas fotos são enviadas de forma segura para gerar as prévias e ficam salvas de forma privada no seu histórico dentro do app. Você tem controle total para apagar itens individuais, limpar o histórico ou excluir permanentemente sua conta e dados a qualquer momento."
+        },
+        "5": {
+          "question": "Posso salvar fotos em HD para mostrar ao cabeleireiro?",
+          "answer": "Sim. Os resultados desbloqueados podem ser salvos em alta resolução direto no álbum de fotos do iPhone para levar como referência ao salão."
+        }
+      }
+    },
+    "cta": {
+      "badge": "Disponível no iOS",
+      "heading": "Teste seu Próximo Corte Antes da Tesoura",
+      "subtitle": "Baixe o AI Hairstyle Studio grátis e descubra o visual ideal em segundos.",
+      "button": "Baixar na App Store",
+      "buttonAria": "Baixar AI Hairstyle Studio na App Store",
+      "requirements": "iPhone · Download gratuito com créditos e assinaturas opcionais"
+    },
+    "footer": {
+      "brand": "AI Hairstyle Studio",
+      "logoAlt": "Logo do AI Hairstyle Studio",
+      "tagline": "Teste virtual de cortes e cores de cabelo com IA antes do salão.",
+      "downloadLink": "App Store",
+      "supportLink": "Suporte",
+      "privacyLink": "Política de Privacidade",
+      "termsLink": "Termos de Serviço",
+      "copyright": "© {year} AI Hairstyle Studio. Criado por <link>TinyKit</link>."
     }
   },
   "Brand": {

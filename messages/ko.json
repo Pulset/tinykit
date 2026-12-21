@@ -1,209 +1,289 @@
 {
   "AIHairstyle": {
-    "beforeAfter": {
-      "afterAlt": "헤어스타일 변환 이후",
-      "afterDescription": "풍성하고 스타일리시한 어깨 길이 웨이브",
-      "afterLabel": "이후",
-      "beforeAlt": "헤어스타일 변환 이전",
-      "beforeDescription": "상큼하고 현대적인 짧은 픽시 컷",
-      "beforeLabel": "이전",
-      "cta": "이 스타일 체험하기",
-      "heading": "마법 같은 변화",
-      "subtitle": "슬라이더를 드래그하여 변화를 확인하세요"
+    "page": {
+      "skipToContent": "본문으로 건너뛰기"
     },
     "breadcrumb": {
       "home": "홈",
       "product": "AI Hairstyle Studio"
     },
-    "faq": {
-      "items": {
-        "0": {
-          "answer": "AI Hairstyle Studio는 고급 AI 기술을 사용하여 수백 가지의 다양한 헤어스타일과 헤어 컬러를 가상으로 체험해 볼 수 있는 혁신적인 앱입니다. 사진을 업로드하여 실제 머리를 자르기 전에 새로운 스타일이 본인에게 어울리는지 미리 확인해 보세요.",
-          "question": "AI Hairstyle Studio란 무엇인가요?"
-        },
-        "1": {
-          "answer": "정면에서 찍은 본인의 선명한 사진을 업로드하고 방대한 헤어스타일 및 컬러 컬렉션을 둘러보세요. AI가 즉시 사진에 사실적인 스타일을 적용해 드립니다. 무제한으로 스타일을 체험하고 마음에 드는 룩을 저장하거나 공유할 수 있습니다.",
-          "question": "AI Hairstyle Studio는 어떻게 작동하나요?"
-        },
-        "2": {
-          "answer": "네, 전적으로 안전합니다! 사용자의 개인정보 보호는 저희의 최우선 과제입니다. 모든 사진은 안전하게 처리되며 서버에 저장되지 않습니다. 사진은 처리 즉시 삭제됩니다.",
-          "question": "내 사진 데이터는 안전한가요?"
-        },
-        "3": {
-          "answer": "AI Hairstyle Studio는 9.99달러(USD)의 일회성 구매로 이용 가능합니다. 한 번의 구매로 평생 무제한 헤어스타일 체험, 모든 컬렉션 이용, HD 내보내기 및 모든 향후 업데이트를 제공받으실 수 있습니다.",
-          "question": "AI Hairstyle Studio의 가격은 얼마인가요?"
-        },
-        "4": {
-          "answer": "네! 변환된 사진을 고화질로 저장하여 친구, 가족 또는 헤어 디자이너에게 보여주며 원하는 스타일을 정확하게 전달할 수 있습니다.",
-          "question": "새로운 스타일을 저장하고 공유할 수 있나요?"
-        }
-      }
-    },
-    "features": {
-      "heading": "마법 같은 기능",
-      "items": {
-        "0": {
-          "description": "고급 AI 기술이 얼굴형과 특징을 분석하여 다양한 헤어스타일을 사실적으로 적용합니다.",
-          "title": "AI 기반 가상 체험"
-        },
-        "1": {
-          "description": "클래식한 컷부터 최신 유행 스타일까지, 모든 상황에 어울리는 방대한 헤어스타일을 탐색하세요.",
-          "title": "수백 가지 스타일"
-        },
-        "2": {
-          "description": "금발, 갈색, 레드, 파스텔 또는 대담한 컬러까지 다양한 헤어 컬러를 즉시 적용해 보세요.",
-          "title": "헤어 컬러 시뮬레이터"
-        },
-        "3": {
-          "description": "사진을 업로드하면 몇 초 만에 사실적인 결과를 확인할 수 있습니다. 대기 시간이나 미용실 예약이 필요 없습니다.",
-          "title": "즉각적인 결과"
-        },
-        "4": {
-          "description": "모든 사진은 안전하게 처리됩니다. 완벽한 개인정보 보호를 보장합니다.",
-          "title": "개인정보 보호 우선"
-        },
-        "5": {
-          "description": "새로운 모습을 고화질로 저장하고 공유하세요. 헤어 디자이너에게 보여주기에 완벽합니다.",
-          "title": "HD 내보내기"
-        }
-      },
-      "subtitle": "완벽한 룩을 찾는 데 필요한 모든 기능"
-    },
-    "footer": {
-      "brand": "AI Hairstyle Studio",
-      "contactLink": "문의하기",
-      "copyright": "© {year} AI Hairstyle Studio. <link>TinyKit</link>에서 ❤️로 제작.",
-      "downloadLink": "다운로드",
-      "featuresLink": "기능",
-      "logoAlt": "AI Hairstyle Studio 로고",
-      "pricingLink": "가격",
-      "privacyLink": "개인정보 처리방침",
-      "supportLink": "지원",
-      "termsLink": "서비스 약관"
-    },
-    "hero": {
-      "aiAccuracyLabel": "AI 정확도",
-      "aiAccuracyValue": "99.8%",
-      "appliedLabel": "적용됨",
-      "badge": "✨ 1위 AI 헤어스타일 앱",
-      "ctaDownload": "지금 다운로드",
-      "ctaDownloadAria": "App Store에서 AI Hairstyle Studio 다운로드",
-      "ctaHowItWorks": "사용법 보기",
-      "ctaHowItWorksAria": "AI Hairstyle Studio 사용법 보기",
-      "lovedByLabel": "사용자 수",
-      "lovedByValue": "5만 명 이상",
-      "screenshotAlt": "AI Hairstyle Studio 앱 스크린샷: 원본과 가상 헤어스타일 적용 후의 나란히 비교 화면",
-      "subtitle": "고급 AI 기술로 즉시 외모를 바꿔보세요. 실제로 머리를 자르기 전에 수백 가지 미용실 품질의 헤어스타일과 컬러를 실시간으로 체험할 수 있습니다.",
-      "titleLine1": "새로운 머리,",
-      "titleLine2": "새로운 나."
-    },
-    "howItWorks": {
-      "heading": "간단한 단계",
-      "steps": {
-        "0": {
-          "description": "본인의 선명한 정면 사진을 업로드하세요",
-          "imageAlt": "AI Hairstyle Studio 1단계: 사진 업로드. 본인의 선명한 정면 사진을 업로드하세요",
-          "title": "사진 업로드"
-        },
-        "1": {
-          "description": "체험해 보고 싶은 수백 가지 헤어스타일과 컬러를 둘러보세요",
-          "imageAlt": "AI Hairstyle Studio 2단계: 스타일 선택. 체험해 보고 싶은 수백 가지 헤어스타일과 컬러를 둘러보세요",
-          "title": "스타일 선택"
-        },
-        "2": {
-          "description": "AI가 사진에 스타일을 즉시 적용합니다 - 새로운 스타일의 나를 확인하세요!",
-          "imageAlt": "AI Hairstyle Studio 3단계: 확인하기. AI가 사진에 헤어스타일을 즉시 적용합니다 - 새로운 스타일의 나를 확인하세요!",
-          "title": "결과 확인"
-        }
-      },
-      "subtitle": "단 3단계로 찾는 나만의 스타일"
-    },
     "meta": {
+      "title": "AI Hairstyle Studio — 미용실 가기 전 사진으로 가상 헤어·염색 체험 (iOS)",
+      "description": "내 사진 한 장으로 70+ 남녀 헤어스타일과 30+ 헤어 컬러를 몇 초 만에 미리 확인하세요. 고민될 땐 AI 추천 기능까지. iOS 무료 미리보기 지원.",
+      "ogTitle": "AI Hairstyle Studio — 미용실 가기 전 새 스타일 먼저 확인",
+      "ogDescription": "70+ 남녀 헤어스타일, 30+ 염색 컬러, AI 자동 추천으로 커트·염색 전 자연스러운 전후 비교.",
+      "ogImageAlt": "AI Hairstyle Studio 남녀 가상 헤어스타일 전후 비교 미리보기",
+      "twitterTitle": "AI Hairstyle Studio — AI 가상 헤어스타일 & 염색 체험",
+      "twitterDescription": "사진 한 장으로 70+ 헤어스타일과 30+ 컬러를 몇 초 만에 비교하세요. 남성 헤어·AI 추천 지원.",
       "applicationName": "AI Hairstyle Studio",
-      "description": "AI로 100가지 이상의 헤어스타일과 컬러를 즉시 체험하세요. 사진을 업로드하고 미용실 방문 전에 완벽한 스타일을 찾아보세요. iOS 무료 다운로드.",
-      "jsonLdDescription": "AI로 100가지 이상의 헤어스타일과 컬러를 즉시 체험하세요. 사진을 업로드하고 미용실 방문 전에 완벽한 스타일을 찾아보세요. iOS 무료 다운로드.",
-      "jsonLdFeatureList": {
-        "0": "AI 기반 가상 헤어 체험",
-        "1": "수백 가지 헤어스타일 옵션",
-        "2": "헤어 컬러 시뮬레이터",
-        "3": "즉각적인 결과",
-        "4": "개인정보 보호 중심",
-        "5": "HD 사진 내보내기",
-        "6": "정기적인 스타일 업데이트"
-      },
-      "keyFeatures": "AI 기반 체험, 수백 가지 스타일, 헤어 컬러 시뮬레이터, 즉각적인 결과, 개인정보 보호, HD 내보내기",
-      "ogDescription": "머리를 자르기 전에 새로운 스타일이 어울리는지 확인해 보세요! 100가지 이상의 스타일과 컬러를 지원하는 AI 가상 체험.",
-      "ogImageAlt": "AI Hairstyle Studio - 가상 헤어스타일 체험 앱 인터페이스",
-      "ogTitle": "AI 헤어스타일 무료 가상 체험 - 스타일 변신 | TinyKit",
-      "productType": "AI 뷰티 및 라이프스타일 앱",
-      "targetAudience": "새로운 헤어스타일을 시도하기 전에 미리 확인하고 싶은 분들",
-      "title": "AI 헤어스타일 무료 가상 체험 - 스타일 변신",
-      "twitterDescription": "AI로 100가지 이상의 헤어스타일과 컬러를 즉시 체험하세요. 자르기 전에 미리 확인하세요.",
-      "twitterTitle": "AI 헤어스타일 무료 가상 체험 - 스타일 변신 | TinyKit",
-      "useCases": "미용실 방문 전 스타일 확인, 헤어 컬러 실험, 완벽한 헤어컷 찾기, 디자이너와 스타일 공유"
+      "productType": "AI 가상 헤어스타일 & 염색 체험 앱",
+      "targetAudience": "커트, 앞머리, 염색 전에 어울리는 스타일을 미리 보고 싶은 남녀 사용자",
+      "keyFeatures": "AI 자동 추천, 70+ 남녀 헤어스타일, 30+ 자연·트렌드 컬러, 전후 나란히 비교, 고화질 앨범 저장, 무기한 크레딧 및 무제한 구독",
+      "useCases": "미용실 가기 전 커트 미리보기, 단발·앞머리·울프컷 체험, 염색 컬러 비교, 남자 머리 스타일링 테스트, 디자이너 참고용 고화질 사진 저장",
+      "jsonLdDescription": "사진 앨범에서 사진을 올려 커트나 염색 전에 자연스러운 남녀 헤어스타일과 컬러를 미리 확인하는 iOS 앱. AI 추천, 70+ 헤어스타일, 30+ 컬러, 전후 비교, 무료 미리보기, 크레딧 및 구독 플랜 지원."
     },
     "nav": {
       "brand": "AI Hairstyle Studio",
-      "closeMenu": "메뉴 닫기",
-      "download": "다운로드",
-      "downloadAria": "App Store에서 AI Hairstyle Studio 다운로드",
-      "downloadNow": "지금 다운로드",
+      "badge": "iOS",
+      "logoAlt": "AI Hairstyle Studio 로고",
       "items": {
         "0": {
-          "label": "체험"
+          "label": "앱 화면"
         },
         "1": {
-          "label": "기능"
+          "label": "남성 헤어"
         },
         "2": {
-          "label": "사용법"
+          "label": "주요 기능"
         },
         "3": {
-          "label": "가격"
+          "label": "요금 안내"
+        },
+        "4": {
+          "label": "FAQ"
         }
       },
-      "logoAlt": "AI Hairstyle 로고",
-      "openMenu": "메뉴 열기"
+      "download": "다운로드",
+      "downloadNow": "App Store에서 다운로드",
+      "downloadAria": "App Store에서 AI Hairstyle Studio 다운로드",
+      "openMenu": "메뉴 열기",
+      "closeMenu": "메뉴 닫기"
     },
-    "page": {
-      "skipToContent": "본문으로 건너뛰기"
+    "hero": {
+      "eyebrow": "v1.1 · AI 가상 헤어 체험 · iOS",
+      "titleLine1": "미용실 가기 전,",
+      "titleLine2": "새 스타일 먼저 확인.",
+      "subtitle": "앨범에서 정면 사진만 올리면 70+ 남녀 헤어스타일과 30+ 자연·트렌드 컬러를 몇 초 만에 비교할 수 있어요. 고민될 땐 AI 추천으로 어울리는 스타일을 자동 매칭해 보세요.",
+      "ctaDownload": "App Store에서 다운로드",
+      "ctaDownloadAria": "App Store에서 AI Hairstyle Studio 다운로드",
+      "ctaScreenshots": "앱 화면 보기",
+      "ctaScreenshotsAria": "AI Hairstyle Studio 앱 스크린샷 보기",
+      "trust1": "무료 미리보기 제공",
+      "trust2": "70+ 스타일 · 30+ 컬러",
+      "trust3": "AI 자동 추천 매칭",
+      "paletteNote": "자연스러운 브라운부터 밀크티, 로즈골드, 실버까지 30+ 컬러"
     },
-    "pricing": {
-      "badgeText": "시작하기",
-      "cta": "지금 다운로드",
-      "ctaAria": "AI Hairstyle Studio 무료 다운로드",
-      "features": {
-        "0": "무료 다운로드",
-        "1": "헤어스타일 미리보기",
-        "2": "생성을 위한 크레딧 구매",
-        "3": "HD 사진 내보내기",
-        "4": "정기적인 스타일 업데이트"
-      },
-      "freeTitle": "무료 다운로드",
-      "period": "/영구",
-      "price": "$0"
+    "studio": {
+      "beforeLabel": "전",
+      "afterLabel": "후",
+      "dragHint": "슬라이더를 움직이거나 스타일을 눌러 비교해 보세요",
+      "chooseLookAria": "미리 볼 헤어스타일 선택",
+      "beforeAlt": "헤어스타일 변경 전 원본 사진",
+      "afterAlt": "AI 헤어스타일 미리보기: {style}",
+      "presets": {
+        "westWomen": {
+          "waves": "허니 웨이브",
+          "bob": "프렌치 보브",
+          "rosegold": "로즈골드",
+          "pixie": "플래티넘 픽시"
+        },
+        "eastWomen": {
+          "waves": "레이어드 웨이브",
+          "bob": "단발 보브컷",
+          "rosegold": "로즈골드 핑크",
+          "wolf": "허쉬 울프컷"
+        },
+        "westMen": {
+          "fade": "텍스처 페이드",
+          "slick": "슬릭백",
+          "ash": "실버 퀴프"
+        },
+        "eastMen": {
+          "comma": "애즈 콤마펌",
+          "wolf": "남성 울프컷",
+          "buzz": "깔끔 버즈컷"
+        }
+      }
     },
-    "testimonials": {
-      "avatarAlt": "{name}의 아바타",
-      "heading": "사용자 리뷰",
+    "screenshots": {
+      "eyebrow": "앱 미리보기",
+      "heading": "빠르고 자연스러운 시뮬레이션을 위한 화면 구성",
+      "subtitle": "v1.1 iOS 앱의 실제 화면을 확인해 보세요. 전후 비교부터 AI 추천, 남성 헤어, 고화질 저장까지 한눈에 볼 수 있습니다.",
+      "prevAria": "이전 스크린샷",
+      "nextAria": "다음 스크린샷",
+      "zoomAria": "스크린샷 크게 보기",
+      "zoomLabel": "확대",
+      "closeLightboxAria": "확대 보기 닫기",
       "items": {
         "0": {
-          "content": "AI Hairstyle Studio 덕분에 머리를 망칠 뻔한 위기를 넘겼어요! 단발머리를 가상으로 해봤는데 저랑 안 어울린다는 걸 깨달았거든요. 정말 사랑스러운 앱이에요!",
-          "name": "Jessica Taylor",
-          "role": "패션 블로거"
+          "tab": "가상 체험",
+          "title": "미용실 가기 전 새 스타일 먼저 확인",
+          "desc": "내 사진으로 다양한 커트와 염색 결과를 몇 초 만에 자연스럽게 비교할 수 있습니다."
         },
         "1": {
-          "content": "항상 다른 스타일을 해보고 싶었지만 겁이 나서 못 했거든요. 이 앱은 위험 부담 없이 마음껏 실험해 볼 수 있게 해줘요. 정말 혁신적입니다!",
-          "name": "Michael Chen",
-          "role": "대학생"
+          "tab": "AI 추천",
+          "title": "고민될 땐 AI 추천으로 간편하게",
+          "desc": "어울리는 스타일이 고민이라면 AI 추천을 선택해 내 사진에 맞는 헤어와 컬러를 자동으로 제안받으세요."
         },
         "2": {
-          "content": "AI가 믿을 수 없을 정도로 사실적이에요! 헤어 디자이너분께 결과물을 보여드렸더니 제가 원하는 걸 정확히 이해하시더라고요. 돈이 전혀 아깝지 않아요!",
-          "name": "Emma Williams",
-          "role": "마케팅 매니저"
+          "tab": "70+ 스타일 · 30+ 컬러",
+          "title": "70+ 헤어스타일 & 30+ 헤어 컬러",
+          "desc": "단발 보브, 레이어드 웨이브, 앞머리, 울프컷과 자연·트렌드 염색 컬러를 자유롭게 조합하세요."
+        },
+        "3": {
+          "tab": "남성 헤어",
+          "title": "남자 머리도 감쪽같이 자연스럽게",
+          "desc": "애즈 콤마펌, 남성 울프컷, 깔끔 버즈컷, 페이드까지 헤어라인이 자연스럽게 어우러집니다."
+        },
+        "4": {
+          "tab": "비교 및 저장",
+          "title": "한눈에 보는 전후 비교 & 고화질 저장",
+          "desc": "원본과 결과를 나란히 비교하고 고화질로 저장해 디자이너에게 바로 보여주세요."
+        }
+      }
+    },
+    "menSpotlight": {
+      "eyebrow": "남성 헤어",
+      "heading": "남자 머리도 감쪽같이 자연스럽게",
+      "subtitle": "애즈 콤마펌, 울프컷, 버즈컷, 페이드 등 인기 남성 헤어를 자르기 전에 먼저 확인하세요. 아래 스타일을 누르고 슬라이더로 비교할 수 있습니다.",
+      "chooseStyleAria": "남성 헤어스타일 선택",
+      "beforeAlt": "남성 헤어 체험 전 원본 사진",
+      "afterAlt": "남성 AI 헤어스타일 미리보기: {style}",
+      "cta": "iOS에서 남성 헤어 체험하기",
+      "helperNote": "자연스러운 헤어라인 표현 · 내 셀카 사진 바로 적용"
+    },
+    "features": {
+      "eyebrow": "핵심 기능",
+      "heading": "실패 없는 헤어 변신을 위한 모든 기능",
+      "subtitle": "커트와 염색 전 고민을 덜어주는 실용적인 도구만 담았습니다.",
+      "items": {
+        "0": {
+          "title": "AI 자동 추천 (AI Pick)",
+          "description": "어떤 머리나 컬러가 어울릴지 모르겠다면 AI 추천을 선택하세요. 사진에 어울리는 조합을 자동으로 제안합니다."
+        },
+        "1": {
+          "title": "70+ 남녀 헤어스타일",
+          "description": "여성·남성 탭으로 구분된 70종 이상의 스타일 — 보브컷, 앞머리, 웨이브, 울프컷부터 콤마펌, 페이드, 버즈컷까지 지원합니다."
+        },
+        "2": {
+          "title": "30+ 자연 & 트렌드 컬러",
+          "description": "내추럴 블랙·브라운·밀크티부터 로즈골드, 버건디, 실버 그레이까지 다양한 염색 컬러를 미리 테스트하세요."
+        },
+        "3": {
+          "title": "원본과 결과 나란히 비교",
+          "description": "원본 사진과 생성 이미지를 나란히 보며 기장감, 분위기, 피부 톤과의 조화를 직관적으로 판단할 수 있습니다."
+        },
+        "4": {
+          "title": "디자이너 참고용 고화질 저장",
+          "description": "잠금 해제한 결과는 고화질 원본으로 앨범에 바로 저장해 친구나 헤어 디자이너와 쉽게 공유할 수 있습니다."
+        },
+        "5": {
+          "title": "개인 기록 관리 & 삭제 제어",
+          "description": "생성 기록은 개인 히스토리에 안전하게 보관되어 언제든 다시 볼 수 있으며, 개별 삭제·전체 삭제·계정 삭제를 앱에서 직접 관리할 수 있습니다."
+        }
+      }
+    },
+    "howItWorks": {
+      "eyebrow": "간단한 3단계",
+      "heading": "셀카 한 장으로 3단계 만에 시뮬레이션",
+      "subtitle": "복잡한 보정 없이 사진 선택부터 비교·저장까지 몇 초면 끝납니다.",
+      "steps": {
+        "0": {
+          "title": "정면 사진 업로드",
+          "description": "앨범에서 밝고 선명한 정면 사진을 선택하세요 (JPG, PNG, HEIC 지원)."
+        },
+        "1": {
+          "title": "스타일 선택 또는 AI 추천",
+          "description": "70+ 헤어와 30+ 컬러를 고르거나 AI 추천으로 자동 매칭해 보세요."
+        },
+        "2": {
+          "title": "전후 비교 및 고화질 저장",
+          "description": "원본과 결과를 비교한 뒤 마음에 드는 스타일을 앨범에 고화질로 저장하세요."
+        }
+      }
+    },
+    "pricing": {
+      "eyebrow": "유연한 요금제",
+      "heading": "무료 미리보기로 시작하고, 원하는 방식대로 선택하세요",
+      "subtitle": "만료 없는 크레딧 팩과 무제한 멤버십 중 사용 패턴에 맞게 선택할 수 있습니다.",
+      "free": {
+        "badge": "먼저 체험",
+        "name": "무료 미리보기",
+        "priceLabel": "무료",
+        "desc": "iOS에서 무료로 다운로드하고 내 사진으로 먼저 미리보기를 체험해 보세요.",
+        "cta": "무료 다운로드",
+        "features": {
+          "0": "App Store 무료 다운로드",
+          "1": "신규 사용자 무료 미리보기 체험",
+          "2": "70+ 스타일 & 30+ 컬러 전체 둘러보기",
+          "3": "마음에 들면 고화질 원본 잠금 해제 가능"
         }
       },
-      "ratingAria": "평점: 5점 만점에 5점"
+      "credits": {
+        "badge": "구독 부담 없음",
+        "name": "크레딧 팩",
+        "priceLabel": "필요할 때만",
+        "desc": "미용실 가기 전 가끔씩 여러 스타일을 비교하고 싶을 때 알맞은 충전 방식입니다.",
+        "cta": "앱에서 크레딧 보기",
+        "features": {
+          "0": "1회 생성당 10 크레딧 사용",
+          "1": "50~650 크레딧 팩 (보너스 포함)",
+          "2": "유효기간 없이 영구 사용 가능",
+          "3": "고화질 원본 잠금 해제 및 앨범 저장"
+        }
+      },
+      "subscription": {
+        "badge": "주간 · 연간 플랜",
+        "name": "무제한 멤버십",
+        "priceLabel": "무제한 생성",
+        "desc": "다양한 커트와 염색 컬러를 제한 없이 자유롭게 비교하고 싶은 분께 추천합니다.",
+        "cta": "iOS에서 무제한 시작",
+        "features": {
+          "0": "모든 헤어스타일 & 컬러 무제한 생성",
+          "1": "우선 AI 처리로 더 빠른 결과 확인",
+          "2": "고화질 무제한 저장 및 공유",
+          "3": "iOS 설정에서 언제든 관리 및 해지"
+        }
+      },
+      "storeNote": "정확한 가격은 거주 지역의 App Store에 현지 통화로 표시됩니다. 구독은 현재 기간 종료 최소 24시간 전에 iOS 설정 > Apple ID > 구독에서 취소하지 않으면 자동 갱신됩니다."
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "heading": "자주 묻는 질문",
+      "items": {
+        "0": {
+          "question": "AI Hairstyle Studio는 어떻게 사용하나요?",
+          "answer": "iPhone 앨범에서 선명한 정면 사진을 올린 뒤 70+ 헤어스타일과 30+ 컬러(또는 AI 추천)를 선택하면 몇 초 만에 자연스러운 시뮬레이션 결과가 생성됩니다. 전후 비교 후 마음에 드는 이미지를 앨범에 저장할 수 있습니다."
+        },
+        "1": {
+          "question": "AI 추천(AI Pick)은 어떤 기능인가요?",
+          "answer": "어떤 머리나 염색이 어울릴지 고민될 때 스타일이나 컬러를 AI 추천으로 두면, AI가 사진을 분석해 자연스럽고 잘 어울리는 조합을 자동으로 제안해 줍니다."
+        },
+        "2": {
+          "question": "남성 헤어스타일도 지원하나요?",
+          "answer": "네. 여성·남성 전용 탭이 따로 있어 애즈 콤마펌, 남성 울프컷, 버즈컷, 텍스처 페이드, 슬릭백 등 다양한 남성 스타일과 30+ 컬러를 모두 체험할 수 있습니다."
+        },
+        "3": {
+          "question": "무료 미리보기, 크레딧, 구독은 어떻게 다르나요?",
+          "answer": "앱은 무료로 다운로드할 수 있으며 신규 사용자는 무료 미리보기를 먼저 체험할 수 있습니다. 고화질 저장과 추가 생성을 원하면 만료되지 않는 크레딧 팩(생성당 10 크레딧)을 구매하거나, 무제한 생성과 우선 처리가 포함된 주간/연간 구독을 선택할 수 있습니다. 정확한 가격은 App Store에서 확인하실 수 있습니다."
+        },
+        "4": {
+          "question": "업로드한 사진은 안전하게 관리되나요? 삭제할 수 있나요?",
+          "answer": "사진은 암호화되어 안전하게 처리되며, 다시 비교할 수 있도록 개인 히스토리 탭에만 비공개로 저장됩니다. 앱 내에서 개별 항목 삭제, 히스토리 전체 삭제는 물론 계정과 관련 데이터를 언제든 영구 삭제할 수 있습니다."
+        },
+        "5": {
+          "question": "미용실 디자이너에게 보여줄 고화질 사진으로 저장할 수 있나요?",
+          "answer": "네. 잠금 해제된 결과는 고화질 원본 그대로 iPhone 사진 앨범에 저장하거나 공유할 수 있어 미용실 상담 시 참고 자료로 활용하기 좋습니다."
+        }
+      }
+    },
+    "cta": {
+      "badge": "iOS 출시",
+      "heading": "머리 자르기 전에, 어울리는 스타일부터 확인하세요",
+      "subtitle": "무료로 다운로드해 내 사진으로 몇 초 만에 새 헤어를 체험해 보세요.",
+      "button": "App Store에서 다운로드",
+      "buttonAria": "App Store에서 AI Hairstyle Studio 다운로드",
+      "requirements": "iPhone 지원 · 무료 다운로드 (인앱 크레딧 및 구독 제공)"
+    },
+    "footer": {
+      "brand": "AI Hairstyle Studio",
+      "logoAlt": "AI Hairstyle Studio 로고",
+      "tagline": "미용실 가기 전 사진으로 확인하는 AI 가상 헤어 & 염색 스튜디오.",
+      "downloadLink": "App Store",
+      "supportLink": "고객 지원",
+      "privacyLink": "개인정보 처리방침",
+      "termsLink": "이용약관",
+      "copyright": "© {year} AI Hairstyle Studio. Built by <link>TinyKit</link>."
     }
   },
   "Brand": {

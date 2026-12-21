@@ -1,67 +1,173 @@
 'use client';
 
-import FontAwesomeIcon from '@/app/components/FontAwesomeIcon';
 import { useTranslations } from 'next-intl';
-import type { ProductConfig } from '../data/site-config';
+import { CheckCircle2, Info } from 'lucide-react';
+import FontAwesomeIcon from '@/app/components/FontAwesomeIcon';
+import { productConfig } from '../data/site-config';
 
-interface PricingSectionProps {
-  productConfig: ProductConfig;
-}
-
-export default function PricingSection({ productConfig }: PricingSectionProps) {
+export default function PricingSection() {
   const t = useTranslations('AIHairstyle.pricing');
 
   return (
-    <section id='pricing' className='py-24 relative bg-white/50'>
-      <div className='container mx-auto px-6'>
-        <div className='max-w-md mx-auto relative group'>
-          {/* Soft Glow Effect */}
-          <div className='absolute -inset-1 bg-gradient-to-r from-[#ffd6e0] via-[#e6d5f7] to-[#ffd6e0] rounded-3xl blur opacity-60 group-hover:opacity-80 transition duration-1000 group-hover:duration-200'></div>
+    <section
+      id='pricing'
+      className='py-20 sm:py-24 bg-[#FFFBF8] border-b border-[#EFE2DA] scroll-mt-16'
+      aria-labelledby='pricing-heading'
+    >
+      <div className='max-w-6xl mx-auto px-4 sm:px-6 lg:px-8'>
+        <div className='text-center max-w-2xl mx-auto mb-12 sm:mb-14'>
+          <p className='text-xs font-bold uppercase tracking-widest text-[#B8564B] mb-3'>
+            {t('eyebrow')}
+          </p>
+          <h2
+            id='pricing-heading'
+            className='hs-display text-3xl sm:text-4xl font-extrabold text-[#2A1917] mb-4'
+          >
+            {t('heading')}
+          </h2>
+          <p className='text-base sm:text-lg text-[#6C554F] leading-relaxed'>
+            {t('subtitle')}
+          </p>
+        </div>
 
-          <div className='relative bg-white rounded-[22px] p-10 ring-1 ring-pink-200 text-center shadow-xl'>
-            <div className='absolute top-0 right-0 p-4'>
-              <span className='bg-gradient-to-r from-green-400 to-emerald-500 text-white text-xs font-bold px-3 py-1 rounded-full'>
-                {t('badgeText')}
+        <div className='grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch'>
+          {/* Tier 1: Free Preview */}
+          <div className='bg-white rounded-2xl border border-[#EFE2DA] p-7 flex flex-col justify-between'>
+            <div>
+              <span className='inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-[#FAF0EA] text-[#8E443B] border border-[#E6B8A2]/50 mb-5'>
+                {t('free.badge')}
               </span>
-            </div>
+              <h3 className='hs-display text-2xl font-bold text-[#2A1917] mb-2'>
+                {t('free.name')}
+              </h3>
+              <p className='hs-display text-3xl font-extrabold text-[#2A1917] mb-2'>
+                {t('free.priceLabel')}
+              </p>
+              <p className='text-sm text-[#6C554F] mb-6'>{t('free.desc')}</p>
 
-            <h3 className='text-2xl font-bold text-gray-800 mb-2'>
-              {t('freeTitle')}
-            </h3>
-            <div className='flex items-baseline justify-center mb-8'>
-              <span className='text-5xl font-bold text-gray-800 tracking-tight'>
-                {t('price')}
-              </span>
-              <span className='text-xl text-gray-600 ml-2'>{t('period')}</span>
-            </div>
-
-            <ul className='space-y-4 mb-10 text-left'>
-              {Array.from({ length: 5 }, (_, index) => (
-                <li key={index} className='flex items-center text-gray-600'>
-                  <div
-                    className='w-6 h-6 rounded-full bg-green-100 flex items-center justify-center mr-3 text-green-600 text-xs'
-                    aria-hidden='true'
+              <ul className='space-y-3 mb-8'>
+                {[0, 1, 2, 3].map((idx) => (
+                  <li
+                    key={idx}
+                    className='flex items-start gap-2.5 text-sm text-[#4A3834]'
                   >
-                    <FontAwesomeIcon name='fas fa-check' />
-                  </div>
-                  {t(`features.${index}`)}
-                </li>
-              ))}
-            </ul>
+                    <CheckCircle2 className='w-4 h-4 text-[#B8564B] shrink-0 mt-0.5' />
+                    <span>{t(`free.features.${idx}`)}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
 
             <a
               href={productConfig.appStoreUrl}
               target='_blank'
               rel='noopener noreferrer'
-              className='block w-full py-4 text-center rounded-xl bg-gradient-to-r from-[#d63384] to-[#e83e8c] text-white font-bold text-lg hover:from-[#e83e8c] hover:to-[#d63384] transition-all shadow-lg hover:shadow-xl transform hover:scale-105'
-              aria-label={t('ctaAria')}
+              className='w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 min-h-[48px] rounded-xl bg-[#FAF0EA] hover:bg-[#F4E4DA] text-[#2A1917] text-sm font-semibold border border-[#E6B8A2]/60 transition-colors'
             >
-              <span className='flex items-center justify-center gap-2'>
-                <FontAwesomeIcon name='fab fa-apple' className='text-xl' />
-                {t('cta')}
-              </span>
+              <FontAwesomeIcon
+                name='fab fa-apple'
+                className='text-base'
+                aria-hidden='true'
+              />
+              <span>{t('free.cta')}</span>
             </a>
           </div>
+
+          {/* Tier 2: Flexible Credit Packs */}
+          <div className='bg-white rounded-2xl border border-[#EFE2DA] p-7 flex flex-col justify-between'>
+            <div>
+              <span className='inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-[#FAF0EA] text-[#8E443B] border border-[#E6B8A2]/50 mb-5'>
+                {t('credits.badge')}
+              </span>
+              <h3 className='hs-display text-2xl font-bold text-[#2A1917] mb-2'>
+                {t('credits.name')}
+              </h3>
+              <p className='hs-display text-3xl font-extrabold text-[#2A1917] mb-2'>
+                {t('credits.priceLabel')}
+              </p>
+              <p className='text-sm text-[#6C554F] mb-6'>{t('credits.desc')}</p>
+
+              <ul className='space-y-3 mb-8'>
+                {[0, 1, 2, 3].map((idx) => (
+                  <li
+                    key={idx}
+                    className='flex items-start gap-2.5 text-sm text-[#4A3834]'
+                  >
+                    <CheckCircle2 className='w-4 h-4 text-[#B8564B] shrink-0 mt-0.5' />
+                    <span>{t(`credits.features.${idx}`)}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <a
+              href={productConfig.appStoreUrl}
+              target='_blank'
+              rel='noopener noreferrer'
+              className='w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 min-h-[48px] rounded-xl bg-white hover:bg-[#FAF0EA] text-[#2A1917] text-sm font-semibold border border-[#DEC8BC] transition-colors'
+            >
+              <FontAwesomeIcon
+                name='fab fa-apple'
+                className='text-base'
+                aria-hidden='true'
+              />
+              <span>{t('credits.cta')}</span>
+            </a>
+          </div>
+
+          {/* Tier 3: Unlimited Subscription (Highlighted) */}
+          <div className='bg-[#2A1917] text-white rounded-2xl border-2 border-[#2A1917] p-7 shadow-xl shadow-[#2A1917]/15 flex flex-col justify-between relative'>
+            <div>
+              <span className='inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-[#E6B8A2] text-[#2A1917] mb-5'>
+                {t('subscription.badge')}
+              </span>
+              <h3 className='hs-display text-2xl font-bold text-white mb-2'>
+                {t('subscription.name')}
+              </h3>
+              <p className='hs-display text-3xl font-extrabold text-[#E6B8A2] mb-2'>
+                {t('subscription.priceLabel')}
+              </p>
+              <p className='text-sm text-[#D6C6BF] mb-6'>
+                {t('subscription.desc')}
+              </p>
+
+              <ul className='space-y-3 mb-8'>
+                {[0, 1, 2, 3].map((idx) => (
+                  <li
+                    key={idx}
+                    className='flex items-start gap-2.5 text-sm text-[#F5ECE7]'
+                  >
+                    <CheckCircle2 className='w-4 h-4 text-[#E6B8A2] shrink-0 mt-0.5' />
+                    <span>{t(`subscription.features.${idx}`)}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <a
+              href={productConfig.appStoreUrl}
+              target='_blank'
+              rel='noopener noreferrer'
+              className='w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 min-h-[48px] rounded-xl bg-[#E6B8A2] hover:bg-[#DDB099] text-[#2A1917] text-sm font-bold shadow-md transition-colors'
+            >
+              <FontAwesomeIcon
+                name='fab fa-apple'
+                className='text-base'
+                aria-hidden='true'
+              />
+              <span>{t('subscription.cta')}</span>
+            </a>
+          </div>
+        </div>
+
+        {/* Regional App Store Pricing & Renewal Transparency Note */}
+        <div className='mt-8 rounded-2xl bg-[#FAF0EA]/75 border border-[#EFE2DA] px-5 py-4 flex items-start gap-3.5'>
+          <div className='w-8 h-8 rounded-lg bg-white border border-[#EFE2DA] text-[#B8564B] flex items-center justify-center shrink-0 mt-0.5'>
+            <Info className='w-4 h-4' />
+          </div>
+          <p className='text-xs sm:text-sm text-[#6C554F] leading-relaxed'>
+            {t('storeNote')}
+          </p>
         </div>
       </div>
     </section>

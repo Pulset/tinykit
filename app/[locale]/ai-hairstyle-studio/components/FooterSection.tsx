@@ -1,74 +1,76 @@
 'use client';
 
 import Image from 'next/image';
-import Link from 'next/link';
 import { useTranslations } from 'next-intl';
-import type { SiteConfig, ProductConfig } from '../data/site-config';
+import { Link } from '@/i18n/routing';
+import { productConfig, siteConfig } from '../data/site-config';
 
-interface FooterSectionProps {
-  siteConfig: SiteConfig;
-  productConfig: ProductConfig;
-}
-
-export default function FooterSection({
-  siteConfig,
-  productConfig,
-}: FooterSectionProps) {
+export default function FooterSection() {
   const t = useTranslations('AIHairstyle.footer');
 
   return (
-    <footer className='py-8 sm:py-12 border-t border-pink-200 bg-gradient-to-b from-white/50 to-[#fdfbf8]'>
-      <div className='container mx-auto px-6 text-center'>
-        <div className='flex items-center justify-center gap-3 mb-5 sm:mb-8'>
+    <footer
+      className='bg-[#FAF0EA] border-t border-[#EFE2DA] py-10 sm:py-12'
+      role='contentinfo'
+    >
+      <div className='max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center'>
+        <div className='flex items-center justify-center gap-3 mb-2'>
           <Image
-            src='https://cdn.tinykit.app/hairstyle/images/logo.png'
+            src={siteConfig.logo}
             alt={t('logoAlt')}
             width={32}
             height={32}
-            className='w-8 h-8 rounded-lg'
+            className='w-8 h-8 rounded-lg shadow-xs border border-[#EFE2DA]'
           />
-          <span className='text-lg sm:text-xl font-bold text-gray-800'>
+          <span className='hs-display text-lg font-bold text-[#2A1917]'>
             {t('brand')}
           </span>
         </div>
-        <div className='flex flex-wrap justify-center items-center gap-x-5 sm:gap-x-8 gap-y-2 sm:gap-y-4 mb-5 sm:mb-8 text-gray-600 text-sm sm:text-base'>
+
+        <p className='text-xs sm:text-sm text-[#6C554F] mb-6'>{t('tagline')}</p>
+
+        <nav
+          className='flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-[#6C554F] mb-6'
+          aria-label='Footer navigation'
+        >
           <a
             href={productConfig.appStoreUrl}
-            className='hover:text-[#d63384] transition flex items-center'
+            target='_blank'
+            rel='noopener noreferrer'
+            className='hover:text-[#B8564B] transition-colors py-1'
           >
             {t('downloadLink')}
           </a>
           <a
             href={`mailto:${siteConfig.email}`}
-            className='hover:text-[#d63384] transition flex items-center'
+            className='hover:text-[#B8564B] transition-colors py-1'
           >
             {t('supportLink')}
           </a>
           <Link
             href='/ai-hairstyle-studio/privacy'
-            className='hover:text-[#d63384] transition flex items-center'
+            className='hover:text-[#B8564B] transition-colors py-1'
           >
             {t('privacyLink')}
           </Link>
           <Link
             href='/ai-hairstyle-studio/terms'
-            className='hover:text-[#d63384] transition flex items-center'
+            className='hover:text-[#B8564B] transition-colors py-1'
           >
             {t('termsLink')}
           </Link>
-        </div>
-        <p className='text-gray-500 text-xs sm:text-sm'>
+        </nav>
+
+        <p className='text-xs text-[#8C746E]'>
           {t.rich('copyright', {
             year: new Date().getFullYear(),
             link: (chunks) => (
-              <a
-                href='https://tinykit.app'
-                target='_blank'
-                rel='noopener noreferrer'
-                className='text-gray-700 hover:text-[#d63384] transition'
+              <Link
+                href='/'
+                className='text-[#2A1917] font-medium hover:text-[#B8564B] transition-colors'
               >
                 {chunks}
-              </a>
+              </Link>
             ),
           })}
         </p>

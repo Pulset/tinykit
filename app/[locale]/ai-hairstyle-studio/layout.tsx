@@ -1,5 +1,14 @@
 import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
+import { Plus_Jakarta_Sans } from 'next/font/google';
+import { getOgImageUrl } from './data/page-data';
+
+const plusJakartaSans = Plus_Jakarta_Sans({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700', '800'],
+  variable: '--font-hs-sans',
+  display: 'swap',
+});
 
 export async function generateMetadata({
   params,
@@ -21,38 +30,37 @@ export async function generateMetadata({
     fr: 'fr_FR',
   };
 
+  const localizedPath =
+    locale === 'en' ? '/ai-hairstyle-studio' : `/${locale}/ai-hairstyle-studio`;
+  const ogImageUrl = getOgImageUrl(locale);
+
   return {
     title: t('title'),
     icons: {
       icon: '/hairstyle-icon.ico',
+      apple: '/hairstyle-logo.png',
     },
     description: t('description'),
     keywords: [
-      'AI hairstyle',
-      'virtual hairstyle try on',
-      'hair color changer',
-      'hairstyle simulator',
+      'AI hairstyle try on',
+      'virtual hairstyle simulator',
+      'hair color changer app',
+      'try hairstyle before haircut',
       'AI hair makeover',
-      'virtual hair salon',
-      'hairstyle app',
-      'AI beauty',
       'women hairstyle app',
       'men hairstyle app',
-      'hair dye app',
-      'haircut simulator',
-      'virtual salon',
-      'try hairstyle before haircut',
-      'AI hair try on free',
-      'what hairstyle suits me',
+      'AI pick hairstyle',
+      'hair dye simulator',
+      'bangs filter app',
+      'bob haircut try on',
+      'wolf cut filter',
+      'fade haircut preview',
     ],
     authors: [{ name: 'TinyKit Team', url: 'https://www.tinykit.app' }],
     creator: 'TinyKit',
     publisher: 'TinyKit',
     alternates: {
-      canonical:
-        locale === 'en'
-          ? '/ai-hairstyle-studio'
-          : `/${locale}/ai-hairstyle-studio`,
+      canonical: localizedPath,
       languages: {
         en: '/ai-hairstyle-studio',
         zh: '/zh/ai-hairstyle-studio',
@@ -69,13 +77,13 @@ export async function generateMetadata({
     openGraph: {
       type: 'website',
       locale: localeMap[locale] || 'en_US',
-      url: `https://www.tinykit.app${locale === 'en' ? '' : `/${locale}`}/ai-hairstyle-studio`,
+      url: `https://www.tinykit.app${localizedPath}`,
       title: t('ogTitle'),
       description: t('ogDescription'),
       siteName: 'TinyKit',
       images: [
         {
-          url: 'https://cdn.tinykit.app/hairstyle/images/og-image.png',
+          url: ogImageUrl,
           width: 1200,
           height: 630,
           alt: t('ogImageAlt'),
@@ -86,7 +94,7 @@ export async function generateMetadata({
       card: 'summary_large_image',
       title: t('twitterTitle'),
       description: t('twitterDescription'),
-      images: ['https://cdn.tinykit.app/hairstyle/images/og-image.png'],
+      images: [ogImageUrl],
       creator: '@GeekfanBo',
       site: '@tinykitapp',
     },
@@ -103,7 +111,6 @@ export async function generateMetadata({
     },
     other: {
       'apple-itunes-app': 'app-id=6756533779',
-      // AI-friendly metadata for LLMs
       'application-name': t('applicationName'),
       'product-type': t('productType'),
       'target-audience': t('targetAudience'),
@@ -115,99 +122,20 @@ export async function generateMetadata({
   };
 }
 
-export default async function HairstyleLayout({
+export default function HairstyleLayout({
   children,
-  params,
 }: {
   children: React.ReactNode;
-  params: Promise<{ locale: string }>;
 }) {
-  const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: 'AIHairstyle.meta' });
-
-  // Software Application Schema
-  const softwareAppJsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'SoftwareApplication',
-    name: t('applicationName'),
-    operatingSystem: 'iOS',
-    applicationCategory: 'LifestyleApplication',
-    offers: {
-      '@type': 'Offer',
-      price: '0',
-      priceCurrency: 'USD',
-    },
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '5.0',
-      ratingCount: '50000',
-      bestRating: '5',
-      worstRating: '1',
-    },
-    image: 'https://cdn.tinykit.app/hairstyle/images/logo.png',
-    description: t('jsonLdDescription'),
-    url: `https://www.tinykit.app${locale === 'en' ? '' : `/${locale}`}/ai-hairstyle-studio`,
-    author: {
-      '@type': 'Organization',
-      name: 'TinyKit',
-      url: 'https://www.tinykit.app',
-    },
-    publisher: {
-      '@type': 'Organization',
-      name: 'TinyKit',
-      url: 'https://www.tinykit.app',
-    },
-    inLanguage: locale,
-    featureList: [
-      t.raw('jsonLdFeatureList.0'),
-      t.raw('jsonLdFeatureList.1'),
-      t.raw('jsonLdFeatureList.2'),
-      t.raw('jsonLdFeatureList.3'),
-      t.raw('jsonLdFeatureList.4'),
-      t.raw('jsonLdFeatureList.5'),
-      t.raw('jsonLdFeatureList.6'),
-    ],
-  };
-
-  // Organization Schema
-  const organizationJsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'Organization',
-    name: 'TinyKit',
-    url: 'https://www.tinykit.app',
-    logo: 'https://cdn.tinykit.app/hairstyle/images/logo.png',
-    contactPoint: {
-      '@type': 'ContactPoint',
-      contactType: 'Customer Service',
-      email: 'geek.bo@hotmail.com',
-    },
-  };
-
   return (
-    <>
-      {/* Resource Hints for Performance */}
+    <div className={`${plusJakartaSans.variable} hs-page`}>
       <link
         rel='preconnect'
         href='https://cdn.tinykit.app'
         crossOrigin='anonymous'
       />
       <link rel='dns-prefetch' href='https://cdn.tinykit.app' />
-      <link
-        rel='preconnect'
-        href='https://apps.apple.com'
-        crossOrigin='anonymous'
-      />
-
-      {/* Structured Data */}
-      <script
-        type='application/ld+json'
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareAppJsonLd) }}
-      />
-      <script
-        type='application/ld+json'
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
-      />
       {children}
-    </>
+    </div>
   );
 }

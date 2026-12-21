@@ -1,191 +1,191 @@
 'use client';
 
-import Image from 'next/image';
-import {
-  ReactCompareSlider,
-  ReactCompareSliderHandle,
-} from 'react-compare-slider';
-import { useTranslations } from 'next-intl';
+import { useCallback, useRef, useState } from 'react';
+import { MoveHorizontal } from 'lucide-react';
+import { getPortraitUrl, type LookPreset } from '../data/page-data';
 
 interface BeforeAfterComparisonProps {
-  beforeImage: string;
-  afterImage: string;
-  beforeLabel?: string;
-  afterLabel?: string;
+  beforeImageName: string;
+  presets: LookPreset[];
+  activePresetId: string;
+  beforeLabel: string;
+  afterLabel: string;
+  activePresetLabel: string;
+  dragHintAria: string;
+  beforeAlt: string;
+  afterAlt: string;
+  theme?: 'light' | 'dark';
+  initialPosition?: number;
 }
 
 export default function BeforeAfterComparison({
-  beforeImage,
-  afterImage,
+  beforeImageName,
+  presets,
+  activePresetId,
   beforeLabel,
   afterLabel,
+  activePresetLabel,
+  dragHintAria,
+  beforeAlt,
+  afterAlt,
+  theme = 'light',
+  initialPosition = 50,
 }: BeforeAfterComparisonProps) {
-  const t = useTranslations('AIHairstyle.beforeAfter');
+  const [position, setPosition] = useState(initialPosition);
+  const [isDragging, setIsDragging] = useState(false);
+  const containerRef = useRef<HTMLDivElement | null>(null);
+
+  const updateFromClientX = useCallback((clientX: number) => {
+    const rect = containerRef.current?.getBoundingClientRect();
+    if (!rect || rect.width === 0) return;
+    const raw = ((clientX - rect.left) / rect.width) * 100;
+    const clamped = Math.min(96, Math.max(4, raw));
+    setPosition(clamped);
+  }, []);
+
+  const handlePointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
+    e.currentTarget.setPointerCapture(e.pointerId);
+    setIsDragging(true);
+    updateFromClientX(e.clientX);
+  };
+
+  const handlePointerMove = (e: React.PointerEvent<HTMLDivElement>) => {
+    if (!isDragging) return;
+    updateFromClientX(e.clientX);
+  };
+
+  const handlePointerUp = (e: React.PointerEvent<HTMLDivElement>) => {
+    if (e.currentTarget.hasPointerCapture(e.pointerId)) {
+      e.currentTarget.releasePointerCapture(e.pointerId);
+    }
+    setIsDragging(false);
+  };
+
+  const isDark = theme === 'dark';
+  const activePreset =
+    presets.find((p) => p.id === activePresetId) ?? presets[0];
 
   return (
-    <div className='w-full max-w-4xl mx-auto px-4'>
-      {/* Header */}
-      <div className='text-center mb-12'>
-        <h2 className='text-4xl md:text-5xl font-bold mb-4 text-gray-800'>
-          {t('heading')}{' '}
-          <span className='text-transparent bg-clip-text bg-gradient-to-r from-[#d63384] via-[#e83e8c] to-[#9775fa]'>
-            {t('subtitle')}
-          </span>
-        </h2>
+    <div
+      ref={containerRef}
+      onPointerDown={handlePointerDown}
+      onPointerMove={handlePointerMove}
+      onPointerUp={handlePointerUp}
+      onPointerCancel={handlePointerUp}
+      className={`relative aspect-[3/4] w-full rounded-[26px] overflow-hidden select-none touch-none cursor-ew-resize group ${
+        isDark
+          ? 'bg-[#241C1A] ring-1 ring-[#E6B8A2]/25 shadow-2xl shadow-black/50'
+          : 'bg-[#F6ECE6] ring-1 ring-[#E6B8A2]/45 hs-card-shadow'
+      }`}
+    >
+      {/* Base Layer: Before Portrait */}
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src={getPortraitUrl(beforeImageName)}
+        alt={beforeAlt}
+        width={864}
+        height={1152}
+        loading='eager'
+        decoding='async'
+        draggable={false}
+        className='absolute inset-0 w-full h-full object-cover object-top pointer-events-none'
+      />
+
+      {/* Clipped Layer: Preloaded After Portraits (cross-fade on preset switch) */}
+      <div
+        className='absolute inset-0 pointer-events-none'
+        style={{ clipPath: `inset(0 0 0 ${position}%)` }}
+      >
+        {presets.map((preset) => {
+          const isSelected = preset.id === activePreset.id;
+          return (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              key={preset.id}
+              src={getPortraitUrl(preset.imageName)}
+              alt={isSelected ? afterAlt : ''}
+              aria-hidden={!isSelected}
+              width={1080}
+              height={1440}
+              loading='eager'
+              decoding='async'
+              draggable={false}
+              className={`absolute inset-0 w-full h-full object-cover object-top transition-opacity duration-300 ease-out ${
+                isSelected ? 'opacity-100 z-10' : 'opacity-0 z-0'
+              }`}
+            />
+          );
+        })}
       </div>
 
-      {/* Before/After Container */}
-      <div className='relative rounded-3xl overflow-hidden shadow-2xl shadow-[#d63384]/20 aspect-[4/3] select-none group'>
-        <ReactCompareSlider
-          itemOne={
-            <div className='relative w-full h-full'>
-              <Image
-                src={beforeImage}
-                alt={t('beforeAlt')}
-                width={1200}
-                height={900}
-                className='w-full h-full object-cover'
-                draggable={false}
-              />
-              {/* Before Label */}
-              <div className='absolute top-6 left-6 px-4 py-2 bg-white/90 backdrop-blur-sm rounded-full shadow-lg border border-pink-200'>
-                <span className='text-sm font-bold text-gray-800'>
-                  {beforeLabel || t('beforeLabel')}
-                </span>
-              </div>
-            </div>
-          }
-          itemTwo={
-            <div className='relative w-full h-full'>
-              <Image
-                src={afterImage}
-                alt={t('afterAlt')}
-                width={1200}
-                height={900}
-                className='w-full h-full object-cover'
-                draggable={false}
-              />
-              {/* After Label */}
-              <div className='absolute top-6 right-6 px-4 py-2 bg-gradient-to-r from-[#d63384] to-[#e83e8c] rounded-full shadow-lg'>
-                <span className='text-sm font-bold text-white'>
-                  {afterLabel || t('afterLabel')}
-                </span>
-              </div>
-            </div>
-          }
-          handle={
-            <ReactCompareSliderHandle
-              className={`
-                absolute top-0 bottom-0 w-1 bg-white cursor-col-resize shadow-lg
-                group-hover:w-1.5 transition-all
-                before:content-[''] before:absolute before:top-1/2 before:left-1/2
-                before:transform before:-translate-x-1/2 before:-translate-y-1/2
-                before:w-12 before:h-12 before:bg-white before:rounded-full
-                before:shadow-xl before:flex before:items-center before:justify-center
-                before:border-4 before:border-[#d63384]
-                before:group-hover:scale-110 before:transition-transform
-                after:content-['←'] after:absolute after:top-1/2 after:left-1/2
-                after:transform after:-translate-x-1/2 after:-translate-y-1/2
-                after:text-gray-800 after:font-bold after:text-lg
-                after:mr-4 after:pointer-events-none
-              `}
-              style={{
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-              }}
-            >
-              {/* Custom handle with arrows */}
-              <div className='absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-12 h-12 bg-white rounded-full shadow-xl flex items-center justify-center border-4 border-[#d63384] group-hover:scale-110 transition-transform'>
-                <div className='flex items-center gap-2'>
-                  <svg
-                    className='w-5 h-5 text-gray-800'
-                    fill='none'
-                    stroke='currentColor'
-                    viewBox='0 0 24 24'
-                  >
-                    <path
-                      strokeLinecap='round'
-                      strokeLinejoin='round'
-                      strokeWidth={2.5}
-                      d='M15 19l-7-7 7-7'
-                    />
-                  </svg>
-                  <svg
-                    className='w-5 h-5 text-gray-800'
-                    fill='none'
-                    stroke='currentColor'
-                    viewBox='0 0 24 24'
-                  >
-                    <path
-                      strokeLinecap='round'
-                      strokeLinejoin='round'
-                      strokeWidth={2.5}
-                      d='M9 5l7 7-7 7'
-                    />
-                  </svg>
-                </div>
-              </div>
-            </ReactCompareSliderHandle>
-          }
-          position={50}
-          transition='0.3s'
-          style={{
-            width: '100%',
-            height: '100%',
-            display: 'flex',
-          }}
-        />
-
-        {/* Gradient Overlay for Depth */}
-        <div className='absolute inset-0 pointer-events-none bg-gradient-to-t from-black/10 via-transparent to-transparent rounded-3xl'></div>
-      </div>
-
-      {/* Feature Highlights */}
-      <div className='mt-12 grid md:grid-cols-2 gap-6'>
-        <div className='bg-white/80 backdrop-blur-sm p-6 rounded-2xl border border-pink-200 shadow-lg hover:shadow-xl transition-shadow'>
-          <div className='flex items-start gap-4'>
-            <div className='w-12 h-12 rounded-full bg-[#ffd6e0] flex items-center justify-center flex-shrink-0'>
-              <span className='text-2xl'>✂️</span>
-            </div>
-            <div>
-              <h3 className='font-bold text-gray-800 mb-1'>
-                {t('beforeLabel')}
-              </h3>
-              <p className='text-sm text-gray-600'>{t('beforeDescription')}</p>
-            </div>
-          </div>
-        </div>
-
-        <div className='bg-white/80 backdrop-blur-sm p-6 rounded-2xl border border-pink-200 shadow-lg hover:shadow-xl transition-shadow'>
-          <div className='flex items-start gap-4'>
-            <div className='w-12 h-12 rounded-full bg-gradient-to-br from-[#d63384] to-[#e83e8c] flex items-center justify-center flex-shrink-0'>
-              <span className='text-2xl'>✨</span>
-            </div>
-            <div>
-              <h3 className='font-bold text-gray-800 mb-1'>
-                {t('afterLabel')}
-              </h3>
-              <p className='text-sm text-gray-600'>{t('afterDescription')}</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      {/* CTA */}
-      <div className='mt-12 text-center'>
-        <a
-          href='/api/app-store/ai-hairstyle-studio'
-          target='_blank'
-          rel='noopener noreferrer'
-          className='inline-flex items-center gap-3 px-8 py-4 bg-gradient-to-r from-[#d63384] to-[#e83e8c] rounded-full font-bold text-white shadow-xl shadow-[#d63384]/30 hover:shadow-2xl hover:shadow-[#d63384]/40 transition-all hover:scale-105 active:scale-95'
+      {/* Top Labels */}
+      <div className='absolute top-4 left-4 right-4 z-20 flex items-center justify-between pointer-events-none'>
+        <span
+          className={`px-3.5 py-1 rounded-full text-xs font-bold tracking-wide shadow-sm backdrop-blur-md ${
+            isDark
+              ? 'bg-[#1A1413]/75 text-[#F5ECE7] border border-white/15'
+              : 'bg-white/90 text-[#2A1917] border border-[#EFE2DA]'
+          }`}
         >
-          <svg className='w-6 h-6' fill='currentColor' viewBox='0 0 24 24'>
-            <path d='M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z' />
-          </svg>
-          {t('cta')}
-        </a>
+          {beforeLabel}
+        </span>
+        <span
+          className={`px-3.5 py-1 rounded-full text-xs font-bold tracking-wide shadow-sm ${
+            isDark
+              ? 'bg-[#E6B8A2] text-[#2A1917]'
+              : 'bg-[#B8564B] text-white'
+          }`}
+        >
+          {afterLabel}
+        </span>
       </div>
+
+      {/* Vertical Split Hairline + Circular Knob */}
+      <div
+        className='absolute top-0 bottom-0 z-20 pointer-events-none'
+        style={{ left: `${position}%` }}
+      >
+        <div
+          className={`absolute top-0 bottom-0 -translate-x-1/2 w-[2px] ${
+            isDark
+              ? 'bg-[#E6B8A2]/90 shadow-[0_0_12px_rgba(230,184,162,0.5)]'
+              : 'bg-white/95 shadow-[0_0_12px_rgba(42,25,23,0.28)]'
+          }`}
+        />
+        <div
+          className={`absolute top-[74%] -translate-x-1/2 -translate-y-1/2 w-10 h-10 rounded-full flex items-center justify-center transition-transform duration-150 ${
+            isDragging ? 'scale-110' : 'group-hover:scale-105'
+          } ${
+            isDark
+              ? 'bg-[#1A1413] text-[#E6B8A2] border-2 border-[#E6B8A2] shadow-lg shadow-black/50'
+              : 'bg-white text-[#2A1917] border-2 border-white shadow-lg shadow-[#2A1917]/25'
+          }`}
+        >
+          <MoveHorizontal className='w-4 h-4' strokeWidth={2.4} />
+        </div>
+      </div>
+
+      {/* Bottom Active Style Pill */}
+      <div className='absolute bottom-4 left-1/2 -translate-x-1/2 z-20 pointer-events-none max-w-[90%]'>
+        <div className='inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#2A1917]/82 backdrop-blur-md text-[#FFF8F4] text-xs sm:text-[13px] font-semibold shadow-lg whitespace-nowrap border border-white/10'>
+          <span
+            className='w-2.5 h-2.5 rounded-full border border-white/80 shrink-0'
+            style={{ backgroundColor: activePreset.swatch }}
+          />
+          <span className='truncate'>{activePresetLabel}</span>
+        </div>
+      </div>
+
+      {/* Accessible Range Slider Overlay for Keyboard Users */}
+      <input
+        type='range'
+        min={4}
+        max={96}
+        value={Math.round(position)}
+        onChange={(e) => setPosition(Number(e.target.value))}
+        aria-label={dragHintAria}
+        className='sr-only focus-visible:not-sr-only focus-visible:absolute focus-visible:bottom-2 focus-visible:left-2 focus-visible:z-30'
+      />
     </div>
   );
 }

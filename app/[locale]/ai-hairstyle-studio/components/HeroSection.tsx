@@ -1,142 +1,194 @@
 'use client';
 
-import Image from 'next/image';
+import { useState } from 'react';
+import { useLocale, useTranslations } from 'next-intl';
+import { CheckCircle2, Images, Sparkles, Wand2 } from 'lucide-react';
 import FontAwesomeIcon from '@/app/components/FontAwesomeIcon';
-import { useTranslations } from 'next-intl';
-import type { ProductConfig } from '../data/site-config';
+import {
+  getRegionForLocale,
+  HAIR_COLOR_SWATCHES,
+  WOMEN_PORTRAITS,
+} from '../data/page-data';
+import { productConfig } from '../data/site-config';
+import BeforeAfterComparison from './BeforeAfterComparison';
 
-interface HeroSectionProps {
-  productConfig: ProductConfig;
-}
-
-export default function HeroSection({ productConfig }: HeroSectionProps) {
+export default function HeroSection() {
   const t = useTranslations('AIHairstyle.hero');
+  const tStudio = useTranslations('AIHairstyle.studio');
+  const locale = useLocale();
+  const region = getRegionForLocale(locale);
+  const portraitSet = WOMEN_PORTRAITS[region];
+
+  const [activePresetId, setActivePresetId] = useState(
+    portraitSet.presets[0].id,
+  );
+
+  const activePreset =
+    portraitSet.presets.find((p) => p.id === activePresetId) ??
+    portraitSet.presets[0];
 
   return (
-    <div className='relative min-h-screen flex items-center justify-center overflow-hidden'>
-      {/* Soft Pastel Background Elements - Decorative only */}
+    <section
+      id='studio'
+      className='relative overflow-hidden bg-gradient-to-b from-white via-[#FFFBF8] to-[#FAF0EA]/65 pt-10 sm:pt-14 lg:pt-16 pb-16 sm:pb-24 border-b border-[#EFE2DA]'
+      aria-labelledby='hero-heading'
+    >
+      {/* Subtle warm rose-peach salon glow */}
       <div
-        className='absolute top-0 left-0 w-full h-full overflow-hidden z-0'
+        className='pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 w-[820px] h-[420px] rounded-full opacity-45 blur-3xl'
+        style={{
+          background:
+            'radial-gradient(circle, rgba(230, 184, 162, 0.42) 0%, rgba(184, 86, 75, 0.12) 55%, transparent 78%)',
+        }}
         aria-hidden='true'
-      >
-        <div className='absolute top-[-10%] left-[-10%] w-[500px] h-[500px] bg-[#ffd6e0] rounded-full mix-blend-multiply filter blur-[128px] opacity-60 animate-blob'></div>
-        <div className='absolute top-[-10%] right-[-10%] w-[500px] h-[500px] bg-[#e6d5f7] rounded-full mix-blend-multiply filter blur-[128px] opacity-50 animate-blob animation-delay-2000'></div>
-        <div className='absolute bottom-[-20%] left-[20%] w-[500px] h-[500px] bg-[#fce4ec] rounded-full mix-blend-multiply filter blur-[128px] opacity-50 animate-blob animation-delay-4000'></div>
-      </div>
+      />
 
-      <div className='container mx-auto px-6 relative z-10 pt-20'>
-        <div className='flex flex-col lg:flex-row items-center gap-12'>
-          <div className='flex-1 text-center lg:text-left'>
-            <div className='inline-block px-4 py-2 mb-6 rounded-full bg-white/80 backdrop-blur-md border border-pink-200 text-[#d63384] font-medium text-sm animate-fade-in-up'>
-              {t('badge')}
+      <div className='max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10'>
+        <div className='grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center'>
+          {/* Left Editorial Column */}
+          <div className='lg:col-span-7 text-center lg:text-left hs-reveal'>
+            <div className='inline-flex items-center gap-2 px-3.5 py-1.5 mb-6 rounded-full bg-white border border-[#E6B8A2]/60 text-[#8E443B] text-xs sm:text-sm font-semibold shadow-xs'>
+              <Sparkles className='w-3.5 h-3.5 text-[#B8564B]' />
+              <span>{t('eyebrow')}</span>
             </div>
-            <h1 className='text-5xl md:text-7xl font-bold mb-6 leading-tight tracking-tight text-gray-800'>
-              {t('titleLine1')}{' '}
-              <span className='text-transparent bg-clip-text bg-gradient-to-r from-[#d63384] via-[#e83e8c] to-[#9775fa]'>
+
+            <h1
+              id='hero-heading'
+              className='hs-display text-4xl sm:text-5xl lg:text-[58px] font-extrabold text-[#2A1917] leading-[1.08] mb-5'
+            >
+              <span className='block'>{t('titleLine1')}</span>
+              <span className='block text-[#B8564B] mt-1'>
                 {t('titleLine2')}
               </span>
             </h1>
-            <p className='text-xl text-gray-600 mb-8 leading-relaxed max-w-2xl mx-auto lg:mx-0'>
+
+            <p
+              className='text-base sm:text-lg text-[#6C554F] leading-relaxed max-w-xl mx-auto lg:mx-0 mb-8'
+              role='doc-subtitle'
+            >
               {t('subtitle')}
             </p>
 
-            <div className='flex flex-col sm:flex-row gap-4 justify-center lg:justify-start'>
+            {/* Primary + Secondary CTAs */}
+            <div className='flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 mb-7'>
               <a
                 href={productConfig.appStoreUrl}
-                className='group relative px-8 py-4 bg-gradient-to-r from-[#d63384] to-[#e83e8c] rounded-full font-bold text-white shadow-lg shadow-[#d63384]/25 hover:shadow-[#d63384]/40 transition-all hover:scale-105 active:scale-95'
                 target='_blank'
                 rel='noopener noreferrer'
+                className='w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 min-h-[52px] rounded-xl bg-[#2A1917] hover:bg-[#3F2724] text-white text-base font-semibold shadow-md shadow-[#2A1917]/15 transition-colors'
                 aria-label={t('ctaDownloadAria')}
               >
-                <span className='flex items-center justify-center gap-2'>
-                  <FontAwesomeIcon name='fab fa-apple' className='text-xl' />
-                  {t('ctaDownload')}
-                </span>
-                <div className='absolute inset-0 rounded-full bg-white/20 blur-md opacity-0 group-hover:opacity-100 transition-opacity'></div>
+                <FontAwesomeIcon
+                  name='fab fa-apple'
+                  className='text-xl'
+                  aria-hidden='true'
+                />
+                <span>{t('ctaDownload')}</span>
               </a>
+
               <a
-                href='#how-it-works'
-                className='px-8 py-4 rounded-full font-bold text-gray-700 border border-pink-200 bg-white/80 backdrop-blur-sm hover:bg-pink-50 hover:border-pink-300 transition-all hover:scale-105'
-                aria-label={t('ctaHowItWorksAria')}
+                href='#screenshots'
+                className='w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 min-h-[52px] rounded-xl bg-white hover:bg-[#FAF0EA] text-[#2A1917] text-base font-semibold border border-[#DEC8BC] transition-colors'
+                aria-label={t('ctaScreenshotsAria')}
               >
-                <span className='flex items-center justify-center gap-2'>
-                  <FontAwesomeIcon
-                    name='fas fa-play'
-                    className='text-sm text-pink-500'
-                  />
-                  {t('ctaHowItWorks')}
-                </span>
+                <Images className='w-4 h-4 text-[#B8564B]' />
+                <span>{t('ctaScreenshots')}</span>
               </a>
+            </div>
+
+            {/* 3-Item Zero-Friction Trust Strip */}
+            <div className='flex flex-wrap items-center justify-center lg:justify-start gap-x-6 gap-y-2.5 text-xs sm:text-sm text-[#6C554F] mb-8'>
+              <span className='inline-flex items-center gap-1.5'>
+                <CheckCircle2 className='w-4 h-4 text-[#B8564B]' />
+                <span>{t('trust1')}</span>
+              </span>
+              <span className='inline-flex items-center gap-1.5'>
+                <Sparkles className='w-4 h-4 text-[#B8564B]' />
+                <span>{t('trust2')}</span>
+              </span>
+              <span className='inline-flex items-center gap-1.5'>
+                <Wand2 className='w-4 h-4 text-[#B8564B]' />
+                <span>{t('trust3')}</span>
+              </span>
+            </div>
+
+            {/* Compact Hair Color Palette Strip */}
+            <div className='inline-flex flex-col sm:flex-row items-center gap-3 px-4 py-3 rounded-2xl bg-white/90 border border-[#EFE2DA] shadow-xs'>
+              <div className='flex items-center -space-x-1.5'>
+                {HAIR_COLOR_SWATCHES.map((hex) => (
+                  <span
+                    key={hex}
+                    className='w-6 h-6 rounded-full border-2 border-white shadow-xs'
+                    style={{ backgroundColor: hex }}
+                    aria-hidden='true'
+                  />
+                ))}
+              </div>
+              <span className='text-xs font-medium text-[#6C554F]'>
+                {t('paletteNote')}
+              </span>
             </div>
           </div>
 
-          {/* Floating Hero Visuals */}
-          <div className='flex-1 relative w-full max-w-lg lg:max-w-none'>
-            <div className='relative aspect-square md:aspect-[4/3] rounded-3xl overflow-hidden border border-pink-200 shadow-2xl shadow-[#d63384]/10 bg-white/80 backdrop-blur-xl'>
-              {/* Abstract UI Representation */}
-              <div className='absolute inset-0 bg-gradient-to-br from-white to-pink-50 p-6 flex flex-col items-center'>
-                <div className='w-full h-full rounded-2xl overflow-hidden relative group'>
-                  <Image
-                    src='https://cdn.tinykit.app/hairstyle/images/step3.png'
-                    alt={t('screenshotAlt')}
-                    width={800}
-                    height={600}
-                    className='w-full h-full object-cover transition-transform duration-700 group-hover:scale-105'
-                  />
-                  {/* Overlay UI elements */}
-                  <div className='absolute bottom-4 left-4 right-4 p-4 bg-white/80 backdrop-blur-md rounded-xl border border-pink-200 flex items-center justify-between'>
-                    <div className='flex gap-2'>
-                      <div className='w-8 h-8 rounded-full bg-[#d63384] border-2 border-white shadow-sm'></div>
-                      <div className='w-8 h-8 rounded-full bg-[#9775fa] border-2 border-white opacity-80 shadow-sm'></div>
-                      <div className='w-8 h-8 rounded-full bg-[#ffd6e0] border-2 border-white opacity-70 shadow-sm'></div>
-                    </div>
-                    <div className='text-gray-700 ml-auto'>
-                      <FontAwesomeIcon
-                        name='fas fa-check-circle'
-                        className='text-green-500 mr-2'
-                      />
-                      <span className='text-sm font-medium'>
-                        {t('appliedLabel')}
-                      </span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
+          {/* Right Interactive Before/After Salon Preview */}
+          <div className='lg:col-span-5'>
+            <div className='max-w-[400px] mx-auto'>
+              <BeforeAfterComparison
+                beforeImageName={portraitSet.before}
+                presets={portraitSet.presets}
+                activePresetId={activePreset.id}
+                beforeLabel={tStudio('beforeLabel')}
+                afterLabel={tStudio('afterLabel')}
+                activePresetLabel={tStudio(activePreset.labelKey)}
+                dragHintAria={tStudio('dragHint')}
+                beforeAlt={tStudio('beforeAlt')}
+                afterAlt={tStudio('afterAlt', {
+                  style: tStudio(activePreset.labelKey),
+                })}
+                theme='light'
+              />
 
-            {/* Floating Cards */}
-            <div className='absolute -bottom-6 -left-6 bg-white/90 backdrop-blur-md p-4 rounded-2xl border border-pink-200 shadow-xl animate-float'>
-              <div className='flex items-center gap-3'>
-                <div className='w-10 h-10 rounded-full bg-[#e6d5f7] flex items-center justify-center text-[#9775fa]'>
-                  <FontAwesomeIcon name='fas fa-magic' />
+              {/* Style Preset Selector Pills */}
+              <div className='mt-4 p-2 rounded-2xl bg-white border border-[#EFE2DA] shadow-xs'>
+                <div
+                  className='grid grid-cols-2 gap-1.5'
+                  role='tablist'
+                  aria-label={tStudio('chooseLookAria')}
+                >
+                  {portraitSet.presets.map((preset) => {
+                    const isSelected = preset.id === activePreset.id;
+                    return (
+                      <button
+                        key={preset.id}
+                        type='button'
+                        role='tab'
+                        aria-selected={isSelected}
+                        onClick={() => setActivePresetId(preset.id)}
+                        className={`flex items-center justify-center gap-2 px-3 py-2.5 rounded-xl text-xs sm:text-[13px] font-semibold transition-all cursor-pointer ${
+                          isSelected
+                            ? 'bg-[#2A1917] text-white shadow-xs'
+                            : 'bg-[#FFFBF8] text-[#6C554F] hover:bg-[#FAF0EA] hover:text-[#2A1917]'
+                        }`}
+                      >
+                        <span
+                          className='w-2.5 h-2.5 rounded-full border border-white/70 shrink-0'
+                          style={{ backgroundColor: preset.swatch }}
+                        />
+                        <span className='truncate'>
+                          {tStudio(preset.labelKey)}
+                        </span>
+                      </button>
+                    );
+                  })}
                 </div>
-                <div>
-                  <p className='text-xs text-gray-500'>
-                    {t('aiAccuracyLabel')}
-                  </p>
-                  <p className='text-lg font-bold text-gray-800'>
-                    {t('aiAccuracyValue')}
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            <div className='absolute -top-6 -right-6 bg-white/90 backdrop-blur-md p-4 rounded-2xl border border-pink-200 shadow-xl animate-float animation-delay-2000'>
-              <div className='flex items-center gap-3'>
-                <div className='w-10 h-10 rounded-full bg-[#ffd6e0] flex items-center justify-center text-[#d63384]'>
-                  <FontAwesomeIcon name='fas fa-heart' />
-                </div>
-                <div>
-                  <p className='text-xs text-gray-500'>{t('lovedByLabel')}</p>
-                  <p className='text-lg font-bold text-gray-800'>
-                    {t('lovedByValue')}
-                  </p>
-                </div>
+                <p className='text-[11px] text-center text-[#8C746E] mt-2 pb-0.5'>
+                  {tStudio('dragHint')}
+                </p>
               </div>
             </div>
           </div>
         </div>
       </div>
-    </div>
+    </section>
   );
 }
