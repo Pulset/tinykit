@@ -934,7 +934,9 @@
         "lullaby_basic": "Berceuse simple",
         "soft_piano_loop": "Boucle de piano douce"
       },
-      "tapToListen": "Touchez pour écouter"
+      "tapToListen": "Écouter les gratuits",
+      "lockedNotice": "« {sound} » est réservé à SleepFlow Premium. Débloquez les 5 pistes supplémentaires dans l’app iOS.",
+      "viewPricing": "Voir Premium"
     },
     "pricing": {
       "eyebrow": "Simple et transparent",

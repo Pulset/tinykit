@@ -934,7 +934,9 @@
         "lullaby_basic": "Einfaches Schlaflied",
         "soft_piano_loop": "Sanfte Klavierschleife"
       },
-      "tapToListen": "Tippen zum Anhören"
+      "tapToListen": "Gratis-Klänge anhören",
+      "lockedNotice": "„{sound}“ ist exklusiv für SleepFlow Premium. Schalte alle 5 Premium-Klänge in der iOS-App frei.",
+      "viewPricing": "Premium ansehen"
     },
     "pricing": {
       "eyebrow": "Einfach & transparent",

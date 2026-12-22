@@ -934,7 +934,9 @@
         "lullaby_basic": "Canción de cuna sencilla",
         "soft_piano_loop": "Bucle de piano suave"
       },
-      "tapToListen": "Toca para escuchar"
+      "tapToListen": "Escucha los gratis",
+      "lockedNotice": "«{sound}» es exclusivo de SleepFlow Premium. Desbloquea las 5 pistas adicionales en la app de iOS.",
+      "viewPricing": "Ver Premium"
     },
     "pricing": {
       "eyebrow": "Claro y transparente",

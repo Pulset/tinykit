@@ -934,7 +934,9 @@
         "lullaby_basic": "Simple Lullaby",
         "soft_piano_loop": "Soft Piano Loop"
       },
-      "tapToListen": "Tap to listen"
+      "tapToListen": "Preview free sounds",
+      "lockedNotice": "\"{sound}\" is exclusive to SleepFlow Premium. Unlock all 5 signature tracks in the iOS app.",
+      "viewPricing": "View Premium"
     },
     "pricing": {
       "eyebrow": "Simple & Transparent",

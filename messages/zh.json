@@ -934,7 +934,9 @@
         "lullaby_basic": "简单摇篮曲",
         "soft_piano_loop": "柔和钢琴循环"
       },
-      "tapToListen": "点击即可试听"
+      "tapToListen": "免费声源可试听",
+      "lockedNotice": "「{sound}」为 SleepFlow 高级版专属声源，请在 iOS App 内解锁全部 5 种精选高级声源。",
+      "viewPricing": "查看高级版"
     },
     "pricing": {
       "eyebrow": "清晰透明，无隐藏套路",

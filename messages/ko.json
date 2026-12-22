@@ -934,7 +934,9 @@
         "lullaby_basic": "간단한 자장가",
         "soft_piano_loop": "부드러운 피아노 루프"
       },
-      "tapToListen": "눌러서 미리듣기"
+      "tapToListen": "무료 사운드 미리듣기",
+      "lockedNotice": "「{sound}」 사운드는 SleepFlow 프리미엄 전용입니다. iOS 앱에서 추가 5종을 모두 잠금 해제하세요.",
+      "viewPricing": "프리미엄 보기"
     },
     "pricing": {
       "eyebrow": "투명한 구성",

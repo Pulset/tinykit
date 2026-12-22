@@ -934,7 +934,9 @@
         "lullaby_basic": "シンプルな子守唄",
         "soft_piano_loop": "やわらかなピアノループ"
       },
-      "tapToListen": "タップして試聴"
+      "tapToListen": "無料サウンド試聴可",
+      "lockedNotice": "「{sound}」は SleepFlow プレミアム限定サウンドです。iOS アプリで追加5種類をすべて解放できます。",
+      "viewPricing": "プレミアムを見る"
     },
     "pricing": {
       "eyebrow": "シンプルで明確なプラン",

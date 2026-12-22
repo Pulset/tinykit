@@ -946,7 +946,9 @@
         "lullaby_basic": "Canção de ninar simples",
         "soft_piano_loop": "Loop de piano suave"
       },
-      "tapToListen": "Toque para ouvir"
+      "tapToListen": "Ouça os gratuitos",
+      "lockedNotice": "\"{sound}\" é exclusivo do SleepFlow Premium. Desbloqueie as 5 faixas extras no app para iOS.",
+      "viewPricing": "Ver Premium"
     },
     "pricing": {
       "eyebrow": "Simples e transparente",

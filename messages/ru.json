@@ -934,7 +934,9 @@
         "lullaby_basic": "Простая колыбельная",
         "soft_piano_loop": "Мягкая фортепианная петля"
       },
-      "tapToListen": "Нажмите для прослушивания"
+      "tapToListen": "Слушать бесплатные",
+      "lockedNotice": "«{sound}» доступен только в SleepFlow Premium. Откройте все 5 фирменных треков в приложении для iOS.",
+      "viewPricing": "О Premium"
     },
     "pricing": {
       "eyebrow": "Просто и прозрачно",
