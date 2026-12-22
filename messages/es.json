@@ -290,28 +290,6 @@
     "name": "TinyKit",
     "tagline": "Creando aplicaciones minimalistas y prácticas"
   },
-  "Common": {
-    "allRightsReserved": "Todos los derechos reservados.",
-    "contactViaEmail": "Contáctanos por correo",
-    "download": "Descargar",
-    "downloadForMac": "Descargar para Mac",
-    "downloadNow": "Descargar ahora",
-    "downloadOnAppStore": "Descargar en Mac App Store",
-    "downloadOnMacAppStore": "Descargar en Mac App Store",
-    "email": "Correo",
-    "features": "Características",
-    "home": "Inicio",
-    "howItWorks": "Cómo funciona",
-    "pricing": "Precios",
-    "privacy": "Política de privacidad",
-    "seeHowItWorks": "Ver cómo funciona",
-    "starRating": "Calificación de 5 estrellas",
-    "step": "Paso {number}",
-    "support": "Soporte",
-    "terms": "Términos de servicio",
-    "viewPrivacy": "Ver política de privacidad",
-    "viewTerms": "Ver términos de servicio"
-  },
   "FileSortify": {
     "meta": {
       "applicationName": "File Sortify",
@@ -705,9 +683,7 @@
     "tidyTallyDesc": "Organizador 100 % sin conexión de facturas PDF, recibos y facturas electrónicas para Mac. Renombra en lote, detecta duplicados y exporta resúmenes a Excel o PDF A4."
   },
   "Legal": {
-    "languageNotice": "Este documento está disponible solo en inglés.",
-    "privacyTitle": "Política de privacidad",
-    "termsTitle": "Términos de servicio"
+    "languageNotice": "Este documento está disponible solo en inglés."
   },
   "Metadata": {
     "classification": "Utilidades Mac",

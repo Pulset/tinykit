@@ -290,28 +290,6 @@
     "name": "TinyKit",
     "tagline": "Entwicklung minimalistischer und praktischer Apps"
   },
-  "Common": {
-    "allRightsReserved": "Alle Rechte vorbehalten.",
-    "contactViaEmail": "Per E-Mail kontaktieren",
-    "download": "Herunterladen",
-    "downloadForMac": "Für Mac herunterladen",
-    "downloadNow": "Jetzt herunterladen",
-    "downloadOnAppStore": "Im Mac App Store herunterladen",
-    "downloadOnMacAppStore": "Im Mac App Store herunterladen",
-    "email": "E-Mail",
-    "features": "Funktionen",
-    "home": "Startseite",
-    "howItWorks": "So funktioniert's",
-    "pricing": "Preise",
-    "privacy": "Datenschutzrichtlinie",
-    "seeHowItWorks": "So funktioniert's",
-    "starRating": "5-Sterne-Bewertung",
-    "step": "Schritt {number}",
-    "support": "Support",
-    "terms": "Nutzungsbedingungen",
-    "viewPrivacy": "Datenschutzrichtlinie anzeigen",
-    "viewTerms": "Nutzungsbedingungen anzeigen"
-  },
   "FileSortify": {
     "meta": {
       "applicationName": "File Sortify",
@@ -705,9 +683,7 @@
     "tidyTallyDesc": "100 % Offline-Tool für Mac zum Umbenennen und Auswerten von PDF-Belegen & E-Rechnungen (ZUGFeRD, XRechnung, Factur-X) mit Duplikaterkennung, Excel-Export und A4-Sammeldruck."
   },
   "Legal": {
-    "languageNotice": "Dieses Dokument ist nur auf Englisch verfügbar.",
-    "privacyTitle": "Datenschutzrichtlinie",
-    "termsTitle": "Nutzungsbedingungen"
+    "languageNotice": "Dieses Dokument ist nur auf Englisch verfügbar."
   },
   "Metadata": {
     "classification": "Mac-Dienstprogramme",

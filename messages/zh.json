@@ -290,28 +290,6 @@
     "name": "TinyKit",
     "tagline": "打造极简实用的应用程序"
   },
-  "Common": {
-    "allRightsReserved": "版权所有。",
-    "contactViaEmail": "通过电子邮件联系我们",
-    "download": "下载",
-    "downloadForMac": "Mac 版下载",
-    "downloadNow": "立即下载",
-    "downloadOnAppStore": "在 Mac App Store 下载",
-    "downloadOnMacAppStore": "在 Mac App Store 下载",
-    "email": "电子邮件",
-    "features": "功能",
-    "home": "首页",
-    "howItWorks": "工作原理",
-    "pricing": "定价",
-    "privacy": "隐私政策",
-    "seeHowItWorks": "查看工作原理",
-    "starRating": "五星评分",
-    "step": "第 {number} 步",
-    "support": "支持",
-    "terms": "服务条款",
-    "viewPrivacy": "查看隐私政策",
-    "viewTerms": "查看服务条款"
-  },
   "FileSortify": {
     "meta": {
       "applicationName": "File Sortify",
@@ -705,9 +683,7 @@
     "tidyTallyDesc": "100% 离线运行的 Mac 账单与电子发票整理工具。支持数电票 OFD/XML、欧洲 ZUGFeRD/XRechnung 与 PDF 批量规范重命名、智能查重、一键导出报销 Excel 与 A4 拼版打印。"
   },
   "Legal": {
-    "languageNotice": "本文件仅提供英文版本。",
-    "privacyTitle": "隐私政策",
-    "termsTitle": "服务条款"
+    "languageNotice": "本文件仅提供英文版本。"
   },
   "Metadata": {
     "classification": "Mac 实用工具",

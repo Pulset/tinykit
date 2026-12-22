@@ -290,28 +290,6 @@
     "name": "TinyKit",
     "tagline": "미니멀하고 실용적인 앱을 만듭니다"
   },
-  "Common": {
-    "allRightsReserved": "모든 권리 보유.",
-    "contactViaEmail": "이메일 문의",
-    "download": "다운로드",
-    "downloadForMac": "Mac용 다운로드",
-    "downloadNow": "지금 다운로드",
-    "downloadOnAppStore": "Mac App Store에서 다운로드",
-    "downloadOnMacAppStore": "Mac App Store에서 다운로드",
-    "email": "이메일",
-    "features": "기능",
-    "home": "홈",
-    "howItWorks": "사용법",
-    "pricing": "가격",
-    "privacy": "개인정보 처리방침",
-    "seeHowItWorks": "사용법 보기",
-    "starRating": "5점 평점",
-    "step": "{number}단계",
-    "support": "지원",
-    "terms": "서비스 약관",
-    "viewPrivacy": "개인정보 처리방침 보기",
-    "viewTerms": "서비스 약관 보기"
-  },
   "FileSortify": {
     "meta": {
       "applicationName": "File Sortify",
@@ -705,9 +683,7 @@
     "tidyTallyDesc": "100% 오프라인으로 동작하는 Mac용 PDF 영수증·전자세금계산서 정리 도구. 일괄 이름 변경, 중복 감지, Excel/CSV 내보내기, A4 모아찍기를 로컬에서 한 번에 처리하세요."
   },
   "Legal": {
-    "languageNotice": "이 문서는 영어로만 제공됩니다.",
-    "privacyTitle": "개인정보 처리방침",
-    "termsTitle": "서비스 약관"
+    "languageNotice": "이 문서는 영어로만 제공됩니다."
   },
   "Metadata": {
     "classification": "Mac 유틸리티",

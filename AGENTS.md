@@ -1,144 +1,90 @@
 # AGENTS.md
 
-This file provides guidance to Codex (Codex.ai/code) when working with code in this repository.
+This file provides guidance for AI coding agents working in this repository.
 
 ## Development Commands
 
-- `npm run dev` - Start development server (Next.js dev mode with Turbopack)
-- `npm run build` - Build production version
+- `npm run dev` - Start development server (Next.js 16 with Turbopack)
+- `npm run build` - Build production bundle and statically prerender all locale pages
 - `npm start` - Start production server
-- `npm run lint` - Run ESLint for code linting
+- `npm run lint` - Run ESLint (`eslint-config-next` v16)
+- `npx tsc --noEmit` - Run TypeScript strict type checking
+- `npm run indexnow:dry` - Preview all indexable URLs for IndexNow submission
+- `npm run indexnow` - Submit all indexable URLs to IndexNow
 
 ## Architecture Overview
 
-This is a multi-product Next.js 16 marketing site for TinyKit, currently hosting two products:
-- **File Sortify** - Mac file organization app
-- **AI Hairstyle Studio** - iOS AI-powered hairstyle try-on app
+TinyKit is a multi-product Next.js 16 (App Router) marketing site hosting four products (plus an external link to FateCharts):
+- **TidyTally** (`/tidytally`) - Offline macOS bill, receipt, and e-invoice organizer
+- **File Sortify** (`/file-sortify`) - macOS automatic Downloads/folder organizer
+- **AI Hairstyle Studio** (`/ai-hairstyle-studio`, with 308 redirects from `/hairstyle`) - iOS AI hairstyle & color try-on app
+- **SleepFlow** (`/sleepflow`) - iOS white noise & AI ambient soundscape app (with ISR revalidation for live App Store ratings and Web Audio preview)
 
-The site uses Next.js App Router with internationalization (i18n) support for 9 languages.
+The site supports 9 locales (`en`, `zh`, `ja`, `es`, `pt`, `de`, `ru`, `ko`, `fr`) via `next-intl` with `localePrefix: 'as-needed'` and full static generation (`SSG`) across all page routes.
 
 ### Project Structure
 ```
 app/
-├── [locale]/                    # Internationalized routes
-│   ├── layout.tsx               # Root layout with metadata and analytics
-│   ├── page.tsx                 # Homepage (brand/product showcase)
-│   ├── file-sortify/            # File Sortify product pages
-│   │   ├── layout.tsx           # Product-specific layout
-│   │   ├── page.tsx             # Main landing page
-│   │   ├── privacy/             # Privacy policy
-│   │   └── terms/               # Terms of service
-│   └── ai-hairstyle-studio/     # AI Hairstyle Studio product pages
-│       ├── layout.tsx           # Product-specific layout with schema
-│       ├── page.tsx             # Main landing page
-│       ├── components/           # Product-specific components
-│       ├── data/                # Product-specific data
-│       ├── privacy/             # Privacy policy
-│       └── terms/               # Terms of service
-├── components/                  # Shared React components
-├── data/                        # Shared configuration (not currently used)
-├── globals.css                  # Global styles and Tailwind imports
-└── lib/                         # Utility functions (if any)
+├── [locale]/                        # Internationalized routes (all SSG)
+│   ├── layout.tsx                   # Root layout, Organization JSON-LD, analytics, empty root NextIntlClientProvider
+│   ├── page.tsx                     # Homepage (brand & product showcase)
+│   ├── tidytally/                   # TidyTally landing + privacy/terms
+│   ├── file-sortify/                # File Sortify landing + privacy/terms (interactive demo in components/demo/)
+│   ├── ai-hairstyle-studio/         # AI Hairstyle Studio landing + privacy/terms
+│   ├── hairstyle/                   # 308 permanent redirects to /ai-hairstyle-studio preserving locale
+│   └── sleepflow/                   # SleepFlow landing + privacy/terms (EN + ZH legal) + Web Audio engine
+├── api/
+│   ├── app-store/[product]/route.ts # Geo-aware App Store redirect with ?src= click attribution logging
+│   └── indexnow/route.ts            # IndexNow verification (GET) & authenticated submission (POST via INDEXNOW_ADMIN_SECRET)
+├── components/                      # Shared components
+│   ├── AppleIcon.tsx                # Inline Apple logo SVG (Server & Client compatible)
+│   ├── LanguageMenu.tsx             # Accessible keyboard/pointer language dropdown menu
+│   └── PerformanceTracker.tsx       # Web Vitals reporting to Umami
+├── fonts/                           # Shared next/font/google modules (plus-jakarta.ts, jetbrains-mono.ts)
+├── globals.css                      # Tailwind CSS v4 base styles & smooth scroll
+├── icon.png / favicon.ico / apple-icon.png
+├── manifest.ts                      # Web App Manifest
+├── robots.ts                        # robots.txt
+└── sitemap.ts                       # Dynamic sitemap driven by lib/routes.ts
+docs/                                # Legal policy drafts and reference docs
 i18n/
-├── routing.ts                   # i18n routing configuration
-└── request.ts                  # i18n request handling
-messages/                        # Translation files (en.json, zh.json, etc.)
-middleware.ts                    # next-intl middleware
+├── routing.ts                       # Locale list, LOCALE_OPTIONS, next-intl navigation wrappers
+└── request.ts                       # next-intl request config
+lib/
+├── i18n-messages.ts                 # Helper to pick per-product client translation namespaces
+├── performance-tracking.ts          # Web Vitals -> Umami tracker
+├── routes.ts                        # Single source of truth for indexable routes, lastModified, and localized locales
+├── seo.ts                           # Shared SITE_URL, OG_LOCALE_MAP (pt -> pt_BR), buildLocaleAlternates
+└── use-early-preload.ts             # Tiered below-the-fold high-res image preloader (800px rootMargin + idle prefetch)
+messages/                            # 9 locale JSON files (must keep key parity across all 9 locales)
+proxy.ts                             # Next.js 16 proxy (next-intl locale routing)
+scripts/submit-indexnow.ts           # CLI script sharing lib/routes.ts
 ```
 
-### Internationalization (i18n)
-- **Supported locales**: en, zh, ja, es, pt, de, ru, ko, fr (9 languages)
-- **Default locale**: en
-- **Locale prefix strategy**: 'as-needed' (no prefix for default locale)
-- **Translation files**: Located in `messages/` directory, keyed by namespace
-- **Usage**: All text uses `next-intl` with translation keys from JSON files
-- **Routing**: Middleware handles locale detection and routing
+## Key Conventions
 
-### Product-Specific Architecture
-Each product directory contains:
-- **layout.tsx**: Product-specific metadata (title, description, OpenGraph, Twitter Cards, structured data/JSON-LD)
-- **page.tsx**: Main landing page with hero, features, how-it-works, screenshots, testimonials, pricing
-- **data/**: Product configuration
-  - `site-config.ts`: Product metadata (title, description, keywords, logo, stats)
-  - `page-data.ts`: Page content (features, how-it-works, screenshots, testimonials, nav items)
-- **components/**: Product-specific UI components
-- **privacy/**, **terms/**: Legal pages with shared layouts
+### Rendering, RSC & i18n
+- Every `page.tsx` under `app/[locale]/` must call `setRequestLocale(locale)` so all pages remain statically generated (`● SSG`).
+- Keep non-interactive sections and legal pages as **Server Components** (do not add `'use client'` unless using React state, effects, or browser APIs).
+- Root `app/[locale]/layout.tsx` passes `messages={{}}` to `NextIntlClientProvider`. Each product's `page.tsx` wraps its tree with a scoped `NextIntlClientProvider` using `pickProductMessages()` containing only namespaces needed by that page's Client Components.
+- Always update all 9 files in `messages/*.json` when adding or changing translation keys.
 
-### Key Components
-- **Navigation** (`app/components/Navigation.tsx`): Sticky header with mobile responsive menu using Lucide icons. Uses translation keys for i18n.
-- **FeatureCard** (`app/components/FeatureCard.tsx`): Reusable card component for showcasing app features
-- **UserAvatar** (`app/components/UserAvatar.tsx`): Avatar component with different size options
-- **FontAwesomeIcon** (`app/components/FontAwesomeIcon.tsx`): Wrapper component for FontAwesome icons
-- **Icon** (`app/components/Icon.tsx`): Component for Lucide React icons
-- **SmoothScroll** (`app/components/SmoothScroll.tsx`): Client-side smooth scrolling
-- **StructuredData** (`app/components/StructuredData.tsx`): JSON-LD schema for SEO
-- **PerformanceTracker** (`app/components/PerformanceTracker.tsx`): Web Vitals tracking
+### Styling & Media
+- **Tailwind CSS v4** with `@import 'tailwindcss'` in `app/globals.css`. Each product scopes its visual system in its own CSS file (`tidytally.css`, `file-sortify.css`, `hairstyle.css`, `sleepflow.css`).
+- Use `lucide-react` for UI icons and `@/app/components/AppleIcon` for Apple badges. Do not introduce FontAwesome.
+- High-resolution product screenshots and portraits are served from `https://cdn.tinykit.app` via native `<img>` with tiered `fetchPriority` (`high` only for above-the-fold primary LCP images, `low` + `useEarlyPreload` for below-the-fold sections) to preserve Retina clarity without blocking LCP.
 
-### Data Management Pattern
-The site uses a decentralized configuration approach where each product has its own data directory:
-- Product-specific configs in `app/[locale]/{product}/data/`
-- Each product has its own `site-config.ts` and `page-data.ts`
-- Product page data uses translation keys for i18n support
-
-### Styling
-- **Tailwind CSS v4** with inline `@theme` configuration
-- Custom utility classes in `globals.css`: `btn-purple-600`, `gradient-bg`, `hero-gradient`
-- Custom animations: `float-animation`, `feature-card` hover effects
-- **FontAwesome icons** for brand consistency (React integration)
-- **Lucide React icons** for UI elements
-- Responsive design with mobile-first approach
-- Dark mode support via `prefers-color-scheme`
-
-### SEO & Analytics
-- **Sitemap**: Generated dynamically (see `SEO_GUIDE.md`)
-- **Robots.txt**: Configured for search engines
-- **Structured Data**: JSON-LD schemas for Organization, SoftwareApplication, WebSite, BreadcrumbList
-- **Metadata**: Comprehensive metadata including OpenGraph, Twitter Cards, robots configuration
-- **Analytics**: Vercel Analytics, Speed Insights, Umami analytics
-- **Performance tracking**: Core Web Vitals monitoring
-
-### Technologies
-- **Next.js 16** with App Router and Turbopack
-- **React 19** with Server Components
-- **TypeScript 5**
-- **next-intl** for internationalization
-- **Tailwind CSS v4** (PostCSS-based)
-- **@tailwindcss/postcss** v4
-- **FontAwesome** (React integration)
-- **Lucide React** icons
-- **Vercel** Analytics & Speed Insights
-- **react-compare-slider** (for before/after comparisons)
-- **next-sitemap** for sitemap generation
-
-### Content Sections (Standard Product Page Template)
-Each product landing page includes:
-- Hero section with app download CTA
-- Features grid with icons
-- How it works (step-by-step)
-- App screenshots/gallery
-- Pricing (varies by product)
-- Customer testimonials
-- Footer with links
-
-### Path Aliases
-Uses `@/*` path alias for imports from the root directory.
+### SEO, Routing & APIs
+- Update `lib/routes.ts` whenever adding routes or translating legal pages—`app/sitemap.ts`, `app/api/indexnow/route.ts`, and `scripts/submit-indexnow.ts` all read from it.
+- Untranslated legal page locales canonicalize to the default English page via `buildLocaleAlternates(path, locale, availableLocales)` in `lib/seo.ts`.
+- `POST /api/indexnow` requires the `INDEXNOW_ADMIN_SECRET` environment variable as a Bearer token and validates that submitted URLs belong to `https://www.tinykit.app`.
+- App Store links route through `/api/app-store/{product}?src={placement}` with `target='_blank' rel='noopener noreferrer'`.
 
 ### Adding a New Product
-When adding a new product:
-1. Create directory: `app/[locale]/{new-product}/`
-2. Add `layout.tsx` with product metadata and JSON-LD schemas
-3. Add `page.tsx` following the template from existing products
-4. Create `data/` subdirectory with `site-config.ts` and `page-data.ts`
-5. Add product-specific components if needed
-6. Add `privacy/` and `terms/` subdirectories
-7. Update `sitemap.xml` with new product routes
-8. Add translation keys to all `messages/*.json` files
-9. Update root layout navigation if needed
-
-### Important Files
-- `next.config.ts`: Next.js configuration with image domains and turbopack
-- `middleware.ts`: next-intl middleware for i18n routing
-- `i18n/routing.ts`: Locale configuration and navigation helpers
-- `messages/`: All translation files (must update all 9 languages when adding content)
-- `SEO_GUIDE.md`: Comprehensive SEO optimization guide
-- `globals.css`: Global styles, Tailwind config, custom utilities
+1. Create `app/[locale]/{product}/` with `layout.tsx`, `page.tsx`, `{product}.css`, `data/site-config.ts`, `data/page-data.ts`, `components/`, `privacy/`, and `terms/`.
+2. Use shared helpers from `lib/seo.ts`, `app/fonts/`, `app/components/LanguageMenu.tsx`, and `app/components/AppleIcon.tsx`.
+3. Call `setRequestLocale(locale)` and scope client translations with `pickProductMessages()` in `page.tsx`.
+4. Register the product's App Store ID in `app/api/app-store/[product]/route.ts`.
+5. Add routes and `lastModified` dates to `lib/routes.ts`.
+6. Add translations across all 9 files in `messages/*.json`.
+7. Add the product card to `app/[locale]/page.tsx`.

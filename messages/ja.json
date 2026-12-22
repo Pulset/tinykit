@@ -290,28 +290,6 @@
     "name": "TinyKit",
     "tagline": "ミニマリストで実用的なアプリを制作"
   },
-  "Common": {
-    "allRightsReserved": "All rights reserved.",
-    "contactViaEmail": "メールでお問い合わせ",
-    "download": "ダウンロード",
-    "downloadForMac": "Mac版ダウンロード",
-    "downloadNow": "今すぐダウンロード",
-    "downloadOnAppStore": "Mac App Storeでダウンロード",
-    "downloadOnMacAppStore": "Mac App Storeでダウンロード",
-    "email": "メール",
-    "features": "機能",
-    "home": "ホーム",
-    "howItWorks": "使い方",
-    "pricing": "料金",
-    "privacy": "プライバシーポリシー",
-    "seeHowItWorks": "使い方を見る",
-    "starRating": "5つ星評価",
-    "step": "ステップ{number}",
-    "support": "サポート",
-    "terms": "利用規約",
-    "viewPrivacy": "プライバシーポリシーを見る",
-    "viewTerms": "利用規約を見る"
-  },
   "FileSortify": {
     "meta": {
       "applicationName": "File Sortify",
@@ -705,9 +683,7 @@
     "tidyTallyDesc": "100% オフライン動作の Mac 向け請求書・領収書 PDF 一括リネーム＆集計ツール。重複検出、Excel/CSV 出力、A4 まとめ印刷までローカルで完結。"
   },
   "Legal": {
-    "languageNotice": "このドキュメントは英語のみでの提供となります。",
-    "privacyTitle": "プライバシーポリシー",
-    "termsTitle": "利用規約"
+    "languageNotice": "このドキュメントは英語のみでの提供となります。"
   },
   "Metadata": {
     "classification": "Macユーティリティ",

@@ -1,60 +1,19 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useState } from 'react';
 import Image from 'next/image';
 import { useLocale, useTranslations } from 'next-intl';
-import { Link } from '@/i18n/routing';
-import { Globe, Menu, X } from 'lucide-react';
+import { Link, LOCALE_OPTIONS } from '@/i18n/routing';
+import { Menu, X } from 'lucide-react';
 import AppleIcon from '@/app/components/AppleIcon';
+import LanguageMenu from '@/app/components/LanguageMenu';
 import { navItems } from '../data/page-data';
 import { productConfig, siteConfig } from '../data/site-config';
-
-const LOCALE_OPTIONS = [
-  { code: 'en', label: 'EN' },
-  { code: 'zh', label: '中文' },
-  { code: 'ja', label: '日本語' },
-  { code: 'ko', label: '한국어' },
-  { code: 'es', label: 'ES' },
-  { code: 'pt', label: 'PT' },
-  { code: 'de', label: 'DE' },
-  { code: 'ru', label: 'RU' },
-  { code: 'fr', label: 'FR' },
-] as const;
 
 export default function HairstyleNavigation() {
   const t = useTranslations('AIHairstyle.nav');
   const locale = useLocale();
   const [isOpen, setIsOpen] = useState(false);
-  const [langOpen, setLangOpen] = useState(false);
-  const langMenuRef = useRef<HTMLDivElement | null>(null);
-  const langButtonRef = useRef<HTMLButtonElement | null>(null);
-
-  useEffect(() => {
-    if (!langOpen) return;
-    const handlePointerDown = (e: PointerEvent) => {
-      if (
-        langMenuRef.current &&
-        !langMenuRef.current.contains(e.target as Node)
-      ) {
-        setLangOpen(false);
-      }
-    };
-    const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') {
-        setLangOpen(false);
-        langButtonRef.current?.focus();
-      }
-    };
-    document.addEventListener('pointerdown', handlePointerDown);
-    document.addEventListener('keydown', handleKeyDown);
-    return () => {
-      document.removeEventListener('pointerdown', handlePointerDown);
-      document.removeEventListener('keydown', handleKeyDown);
-    };
-  }, [langOpen]);
-
-  const currentLangLabel =
-    LOCALE_OPTIONS.find((item) => item.code === locale)?.label ?? 'EN';
 
   return (
     <header className='sticky top-0 z-50 bg-[#FFFBF8]/88 backdrop-blur-xl border-b border-[#EFE2DA]'>
@@ -102,53 +61,17 @@ export default function HairstyleNavigation() {
         <div className='flex items-center gap-2 sm:gap-3'>
           {/* Desktop & Tablet Right Actions */}
           <div className='hidden md:flex items-center gap-3'>
-            {/* Compact Language Switcher */}
-            <div
-              ref={langMenuRef}
-              className='relative'
-              onBlur={(e) => {
-                if (!e.currentTarget.contains(e.relatedTarget as Node | null)) {
-                  setLangOpen(false);
-                }
+            <LanguageMenu
+              href='/ai-hairstyle-studio'
+              styles={{
+                button:
+                  'text-[#6C554F] hover:text-[#2A1917] hover:bg-[#FAF0EA] hover:border-[#EFE2DA]',
+                menu: 'bg-white border-[#EFE2DA] shadow-lg',
+                itemActive: 'text-[#B8564B] bg-[#FAF0EA] font-semibold',
+                itemIdle:
+                  'text-[#6C554F] hover:bg-[#FFFBF8] hover:text-[#2A1917]',
               }}
-            >
-              <button
-                ref={langButtonRef}
-                type='button'
-                onClick={() => setLangOpen((prev) => !prev)}
-                className='inline-flex items-center gap-1.5 px-3 h-10 rounded-lg text-xs font-medium text-[#6C554F] hover:text-[#2A1917] hover:bg-[#FAF0EA] border border-transparent hover:border-[#EFE2DA] transition-colors cursor-pointer'
-                aria-label='Select language'
-                aria-haspopup='menu'
-                aria-expanded={langOpen}
-              >
-                <Globe className='w-3.5 h-3.5' />
-                <span>{currentLangLabel}</span>
-              </button>
-
-              {langOpen && (
-                <div
-                  role='menu'
-                  className='absolute right-0 mt-2 w-32 bg-white rounded-xl border border-[#EFE2DA] shadow-lg py-1.5 z-50'
-                >
-                  {LOCALE_OPTIONS.map((opt) => (
-                    <Link
-                      key={opt.code}
-                      href='/ai-hairstyle-studio'
-                      locale={opt.code}
-                      role='menuitem'
-                      className={`block px-3.5 py-2 text-xs font-medium transition-colors ${
-                        opt.code === locale
-                          ? 'text-[#B8564B] bg-[#FAF0EA] font-semibold'
-                          : 'text-[#6C554F] hover:bg-[#FFFBF8] hover:text-[#2A1917]'
-                      }`}
-                      onClick={() => setLangOpen(false)}
-                    >
-                      {opt.label}
-                    </Link>
-                  ))}
-                </div>
-              )}
-            </div>
+            />
 
             <a
               href={`${productConfig.appStoreUrl}?src=nav`}

@@ -1,6 +1,6 @@
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { Inter } from 'next/font/google';
-import { Link } from '@/i18n/routing';
+import { Link, LOCALE_OPTIONS } from '@/i18n/routing';
 import Image from 'next/image';
 
 const inter = Inter({
@@ -22,7 +22,7 @@ export default async function HomePage({
       className={`${inter.className} min-h-screen bg-gradient-to-br from-purple-50 via-white to-blue-50`}
     >
       {/* Header */}
-      <header className='container mx-auto px-6 py-8'>
+      <header className='max-w-7xl mx-auto px-6 py-8'>
         <div className='flex items-center justify-between'>
           <div className='flex items-center space-x-3'>
             <div className='w-12 h-12 rounded-xl flex items-center justify-center'>
@@ -37,76 +37,34 @@ export default async function HomePage({
             <p className='text-2xl font-bold text-gray-800'>TinyKit</p>
           </div>
           {/* Language Switcher */}
-          <div className='flex flex-wrap gap-1.5 sm:gap-2 text-xs sm:text-sm text-gray-700'>
-            <Link
-              href='/'
-              locale='en'
-              className='hover:text-purple-600 px-1.5 py-0.5 rounded hover:bg-purple-50 transition-colors'
-            >
-              EN
-            </Link>
-            <Link
-              href='/'
-              locale='zh'
-              className='hover:text-purple-600 px-1.5 py-0.5 rounded hover:bg-purple-50 transition-colors'
-            >
-              中文
-            </Link>
-            <Link
-              href='/'
-              locale='ja'
-              className='hover:text-purple-600 px-1.5 py-0.5 rounded hover:bg-purple-50 transition-colors'
-            >
-              日本語
-            </Link>
-            <Link
-              href='/'
-              locale='ko'
-              className='hover:text-purple-600 px-1.5 py-0.5 rounded hover:bg-purple-50 transition-colors'
-            >
-              한국어
-            </Link>
-            <Link
-              href='/'
-              locale='es'
-              className='hover:text-purple-600 px-1.5 py-0.5 rounded hover:bg-purple-50 transition-colors'
-            >
-              ES
-            </Link>
-            <Link
-              href='/'
-              locale='pt'
-              className='hover:text-purple-600 px-1.5 py-0.5 rounded hover:bg-purple-50 transition-colors'
-            >
-              PT
-            </Link>
-            <Link
-              href='/'
-              locale='de'
-              className='hover:text-purple-600 px-1.5 py-0.5 rounded hover:bg-purple-50 transition-colors'
-            >
-              DE
-            </Link>
-            <Link
-              href='/'
-              locale='ru'
-              className='hover:text-purple-600 px-1.5 py-0.5 rounded hover:bg-purple-50 transition-colors'
-            >
-              RU
-            </Link>
-            <Link
-              href='/'
-              locale='fr'
-              className='hover:text-purple-600 px-1.5 py-0.5 rounded hover:bg-purple-50 transition-colors'
-            >
-              FR
-            </Link>
-          </div>
+          <nav
+            aria-label='Language switcher'
+            className='flex flex-wrap gap-1.5 sm:gap-2 text-xs sm:text-sm text-gray-700'
+          >
+            {LOCALE_OPTIONS.map((opt) => {
+              const isCurrent = opt.code === locale;
+              return (
+                <Link
+                  key={opt.code}
+                  href='/'
+                  locale={opt.code}
+                  aria-current={isCurrent ? 'page' : undefined}
+                  className={`px-1.5 py-0.5 rounded transition-colors ${
+                    isCurrent
+                      ? 'text-purple-600 bg-purple-50 font-semibold'
+                      : 'hover:text-purple-600 hover:bg-purple-50'
+                  }`}
+                >
+                  {opt.label}
+                </Link>
+              );
+            })}
+          </nav>
         </div>
       </header>
 
       {/* Hero Section */}
-      <main className='container mx-auto px-6 py-12 md:py-20'>
+      <main className='max-w-7xl mx-auto px-6 py-12 md:py-20'>
         <div className='text-center mb-12 md:mb-16'>
           <h1 className='text-3xl md:text-5xl font-bold text-gray-800 mb-4 md:mb-6'>
             {t('heroTitle')}
@@ -401,7 +359,7 @@ export default async function HomePage({
       </main>
 
       {/* Footer */}
-      <footer className='container mx-auto px-6 py-8 md:py-12 mt-12 md:mt-20 border-t border-gray-200'>
+      <footer className='max-w-7xl mx-auto px-6 py-8 md:py-12 mt-12 md:mt-20 border-t border-gray-200'>
         <div className='text-center text-gray-600'>
           <p className='mb-4 text-sm md:text-base'>
             © {new Date().getFullYear()} TinyKit. {t('rights')}

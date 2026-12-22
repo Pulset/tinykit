@@ -290,28 +290,6 @@
     "name": "TinyKit",
     "tagline": "Crafting Minimalist & Practical Apps"
   },
-  "Common": {
-    "allRightsReserved": "All rights reserved.",
-    "contactViaEmail": "Contact us via email",
-    "download": "Download",
-    "downloadForMac": "Download for Mac",
-    "downloadNow": "Download Now",
-    "downloadOnAppStore": "Download on Mac App Store",
-    "downloadOnMacAppStore": "Download on the Mac App Store",
-    "email": "Email",
-    "features": "Features",
-    "home": "Home",
-    "howItWorks": "How It Works",
-    "pricing": "Pricing",
-    "privacy": "Privacy Policy",
-    "seeHowItWorks": "See How It Works",
-    "starRating": "5 star rating",
-    "step": "Step {number}",
-    "support": "Support",
-    "terms": "Terms of Service",
-    "viewPrivacy": "View privacy policy",
-    "viewTerms": "View terms of service"
-  },
   "FileSortify": {
     "meta": {
       "applicationName": "File Sortify",
@@ -705,9 +683,7 @@
     "tidyTallyDesc": "100% offline PDF bill, receipt & e-invoice organizer for Mac. Batch rename ZUGFeRD, XRechnung, OFD/XML, catch duplicates, and export tax-ready Excel or merged A4 sheets."
   },
   "Legal": {
-    "languageNotice": "This document is available in English only.",
-    "privacyTitle": "Privacy Policy",
-    "termsTitle": "Terms of Service"
+    "languageNotice": "This document is available in English only."
   },
   "Metadata": {
     "classification": "Mac Utilities",

@@ -144,10 +144,7 @@
 @media (prefers-reduced-motion: reduce) {
   .sf-twinkle,
   .sf-wave-bar,
-  .sf-reveal,
-  .animate-blob,
-  .animate-float,
-  .animate-fade-in-up {
+  .sf-reveal {
     animation: none !important;
   }
   .sf-card,

@@ -290,28 +290,6 @@
     "name": "TinyKit",
     "tagline": "Создание минималистичных и практичных приложений"
   },
-  "Common": {
-    "allRightsReserved": "Все права защищены.",
-    "contactViaEmail": "Связаться через эл. почту",
-    "download": "Скачать",
-    "downloadForMac": "Скачать для Mac",
-    "downloadNow": "Скачать сейчас",
-    "downloadOnAppStore": "Скачать в Mac App Store",
-    "downloadOnMacAppStore": "Скачать в Mac App Store",
-    "email": "Эл. почта",
-    "features": "Функции",
-    "home": "Главная",
-    "howItWorks": "Как это работает",
-    "pricing": "Цены",
-    "privacy": "Политика конфиденциальности",
-    "seeHowItWorks": "Смотреть как это работает",
-    "starRating": "Рейтинг 5 звёзд",
-    "step": "Шаг {number}",
-    "support": "Поддержка",
-    "terms": "Условия использования",
-    "viewPrivacy": "Посмотреть политику конфиденциальности",
-    "viewTerms": "Посмотреть условия использования"
-  },
   "FileSortify": {
     "meta": {
       "applicationName": "File Sortify",
@@ -705,9 +683,7 @@
     "tidyTallyDesc": "100% офлайн-утилита для Mac для пакетного переименования счетов PDF, чеков и электронных счетов, поиска дубликатов, экспорта в Excel и печати на A4."
   },
   "Legal": {
-    "languageNotice": "Этот документ доступен только на английском языке.",
-    "privacyTitle": "Политика конфиденциальности",
-    "termsTitle": "Условия использования"
+    "languageNotice": "Этот документ доступен только на английском языке."
   },
   "Metadata": {
     "classification": "Утилиты Mac",

@@ -290,28 +290,6 @@
     "name": "TinyKit",
     "tagline": "Création d'applications minimalistes et pratiques"
   },
-  "Common": {
-    "allRightsReserved": "Tous droits réservés.",
-    "contactViaEmail": "Contactez-nous par e-mail",
-    "download": "Télécharger",
-    "downloadForMac": "Télécharger pour Mac",
-    "downloadNow": "Télécharger maintenant",
-    "downloadOnAppStore": "Télécharger sur l'App Store",
-    "downloadOnMacAppStore": "Télécharger sur le Mac App Store",
-    "email": "E-mail",
-    "features": "Fonctionnalités",
-    "home": "Accueil",
-    "howItWorks": "Comment ça marche",
-    "pricing": "Tarifs",
-    "privacy": "Politique de confidentialité",
-    "seeHowItWorks": "Voir comment ça marche",
-    "starRating": "Note de 5 étoiles",
-    "step": "Étape {number}",
-    "support": "Support",
-    "terms": "Conditions d'utilisation",
-    "viewPrivacy": "Voir la politique de confidentialité",
-    "viewTerms": "Voir les conditions d'utilisation"
-  },
   "FileSortify": {
     "meta": {
       "applicationName": "File Sortify",
@@ -705,9 +683,7 @@
     "tidyTallyDesc": "Utilitaire Mac 100 % hors ligne pour renommer vos factures PDF et e-factures (Factur-X, ZUGFeRD, XRechnung), détecter les doublons et exporter vos tableaux Excel ou planches A4."
   },
   "Legal": {
-    "languageNotice": "Ce document est disponible uniquement en anglais.",
-    "privacyTitle": "Politique de confidentialité",
-    "termsTitle": "Conditions d'utilisation"
+    "languageNotice": "Ce document est disponible uniquement en anglais."
   },
   "Metadata": {
     "classification": "Utilitaires Mac",
