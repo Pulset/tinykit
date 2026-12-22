@@ -1,5 +1,15 @@
 import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
+import { Plus_Jakarta_Sans } from 'next/font/google';
+import { OG_IMAGE_URL } from './data/page-data';
+import { siteConfig } from './data/site-config';
+
+const plusJakartaSans = Plus_Jakarta_Sans({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700', '800'],
+  variable: '--font-sf-sans',
+  display: 'swap',
+});
 
 export async function generateMetadata({
   params,
@@ -14,7 +24,7 @@ export async function generateMetadata({
     zh: 'zh_CN',
     ja: 'ja_JP',
     es: 'es_ES',
-    pt: 'pt_PT',
+    pt: 'pt_BR',
     de: 'de_DE',
     ru: 'ru_RU',
     ko: 'ko_KR',
@@ -25,27 +35,26 @@ export async function generateMetadata({
 
   return {
     title: t('title'),
+    icons: {
+      icon: siteConfig.logo,
+      apple: siteConfig.logo,
+    },
     description: t('description'),
     keywords: [
-      'white noise',
-      'sleep sounds',
-      'ambient sound',
+      'SleepFlow',
+      'AI sleep sounds',
+      'white noise app',
+      'ambient soundscape generator',
       'sound mixer',
       'rain sounds for sleep',
-      'nature sounds',
-      'AI sound generator',
-      'sleep timer',
-      'baby sleep sounds',
-      'relaxing sounds',
-      'ASMR sleep',
       'brown noise',
       'pink noise',
       'fan sound sleep',
-      'sleep app',
-      'white noise app',
-      'SleepFlow',
-      'fall asleep',
-      'insomnia relief',
+      'sleep timer fade out',
+      'baby sleep sounds',
+      'no ads white noise',
+      'offline sleep sounds',
+      'focus sounds',
     ],
     authors: [{ name: 'TinyKit Team', url: 'https://www.tinykit.app' }],
     creator: 'TinyKit',
@@ -72,11 +81,20 @@ export async function generateMetadata({
       title: t('ogTitle'),
       description: t('ogDescription'),
       siteName: 'TinyKit',
+      images: [
+        {
+          url: OG_IMAGE_URL,
+          width: 1200,
+          height: 630,
+          alt: t('ogImageAlt'),
+        },
+      ],
     },
     twitter: {
       card: 'summary_large_image',
       title: t('twitterTitle'),
       description: t('twitterDescription'),
+      images: [OG_IMAGE_URL],
       creator: '@GeekfanBo',
       site: '@tinykitapp',
     },
@@ -93,104 +111,36 @@ export async function generateMetadata({
     },
     other: {
       'apple-itunes-app': 'app-id=6777714786',
-      // AI-friendly metadata for LLMs
       'application-name': t('applicationName'),
       'product-type': t('productType'),
       'target-audience': t('targetAudience'),
       'key-features': t('keyFeatures'),
       'use-cases': t('useCases'),
       'mobile-app': 'ios',
-      'app-category': 'lifestyle',
+      'app-category': 'health-and-fitness',
     },
   };
 }
 
-export default async function SleepFlowLayout({
+export default function SleepFlowLayout({
   children,
-  params,
 }: {
   children: React.ReactNode;
-  params: Promise<{ locale: string }>;
 }) {
-  const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: 'SleepFlow.meta' });
-
-  const localizedPath = locale === 'en' ? '/sleepflow' : `/${locale}/sleepflow`;
-
-  // Software Application Schema
-  const softwareAppJsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'SoftwareApplication',
-    name: t('applicationName'),
-    operatingSystem: 'iOS',
-    applicationCategory: 'HealthAndFitnessApplication',
-    offers: {
-      '@type': 'Offer',
-      price: '0',
-      priceCurrency: 'USD',
-    },
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '5.0',
-      ratingCount: '10000',
-      bestRating: '5',
-      worstRating: '1',
-    },
-    description: t('jsonLdDescription'),
-    url: `https://www.tinykit.app${localizedPath}`,
-    author: {
-      '@type': 'Organization',
-      name: 'TinyKit',
-      url: 'https://www.tinykit.app',
-    },
-    publisher: {
-      '@type': 'Organization',
-      name: 'TinyKit',
-      url: 'https://www.tinykit.app',
-    },
-    inLanguage: locale,
-    featureList: [
-      t.raw('jsonLdFeatureList.0'),
-      t.raw('jsonLdFeatureList.1'),
-      t.raw('jsonLdFeatureList.2'),
-      t.raw('jsonLdFeatureList.3'),
-      t.raw('jsonLdFeatureList.4'),
-      t.raw('jsonLdFeatureList.5'),
-    ],
-  };
-
-  // Organization Schema
-  const organizationJsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'Organization',
-    name: 'TinyKit',
-    url: 'https://www.tinykit.app',
-    contactPoint: {
-      '@type': 'ContactPoint',
-      contactType: 'Customer Service',
-      email: 'geek.bo@hotmail.com',
-    },
-  };
-
   return (
-    <>
-      {/* Resource Hints for Performance */}
+    <div className={`${plusJakartaSans.variable} sf-page`}>
+      <link
+        rel='preconnect'
+        href='https://cdn.tinykit.app'
+        crossOrigin='anonymous'
+      />
+      <link rel='dns-prefetch' href='https://cdn.tinykit.app' />
       <link
         rel='preconnect'
         href='https://apps.apple.com'
         crossOrigin='anonymous'
       />
-
-      {/* Structured Data */}
-      <script
-        type='application/ld+json'
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareAppJsonLd) }}
-      />
-      <script
-        type='application/ld+json'
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
-      />
       {children}
-    </>
+    </div>
   );
 }

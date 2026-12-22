@@ -721,163 +721,295 @@
     "twitterTitle": "TinyKit - Crafting Minimalist & Practical Apps"
   },
   "SleepFlow": {
+    "meta": {
+      "title": "SleepFlow — AI Sleep Sounds, White Noise & 3-Layer Mixer for iOS",
+      "description": "Describe any sleep scene in one sentence for a seamless AI loop, or layer 20+ curated rain, fan, brown & white noise sounds. No ads, no login required, gentle fade-out timer for iPhone & iPad.",
+      "ogTitle": "SleepFlow — AI Sleep Sounds & White Noise Mixer",
+      "ogDescription": "One prompt for custom AI sleep soundscapes, plus a 3-layer seamless mixer with 20+ offline ambient sounds. Zero ads, no login required.",
+      "ogImageAlt": "SleepFlow night camping tent overlooking a moonlit forest with glowing sound waves and a warm lantern",
+      "twitterTitle": "SleepFlow — AI Sleep Sounds & 3-Layer White Noise Mixer",
+      "twitterDescription": "Describe any sleep scene in one sentence—AI builds a seamless loop you can layer with rain, fan, and white noise. No ads, no login required.",
+      "applicationName": "SleepFlow",
+      "productType": "Sleep & Ambient Sound App",
+      "targetAudience": "Light sleepers, students, focus seekers, travelers, and parents soothing babies with calm ambient audio",
+      "keyFeatures": "AI Soundscape Generation, 3-Layer Seamless Mixer, 20+ Offline Sounds, Gentle Fade-Out Sleep Timer, Saved Mixes, Lock Screen Playback, Zero Ads, No Login",
+      "useCases": "Wind down at bedtime, block background noise, deep focus and study, travel sleep, baby soothing",
+      "jsonLdDescription": "SleepFlow is a lightweight AI soundscape and white noise mixer for iOS. Generate seamless custom sleep loops from a sentence, layer up to 3 sounds with independent sliders, and set a gentle fade-out timer—with no ads and no login required."
+    },
     "breadcrumb": {
       "home": "Home",
       "product": "SleepFlow"
     },
-    "download": {
-      "badge": "Free Download",
-      "cta": "Download on the App Store",
-      "ctaAria": "Download SleepFlow on the App Store",
-      "heading": "Ready for a Better Night's Sleep?",
-      "subtitle": "Join thousands sleeping deeper with SleepFlow. Download free on iOS and drift off tonight."
-    },
-    "faq": {
-      "items": {
-        "0": {
-          "answer": "SleepFlow is a white noise and ambient sound app for sleep. Mix multiple sounds together — rain, wind, waves, and more — set a sleep timer, and let AI generate custom sounds from a text description. Everything is designed to help you fall asleep faster and sleep more deeply.",
-          "question": "What is SleepFlow?"
-        },
-        "1": {
-          "answer": "Simply browse the sound library, tap to add any sounds to your mix, adjust each layer's volume, and press play. You can layer up to multiple sounds at once to create your perfect sleep environment.",
-          "question": "How does SleepFlow work?"
-        },
-        "2": {
-          "answer": "Yes! The AI sound generation feature lets you describe any sound in words — like 'gentle rain on a tin roof' or 'a crackling campfire' — and it creates a custom ambient track for you. Subscribers get 5 AI generations per month.",
-          "question": "Can I generate my own sounds with AI?"
-        },
-        "3": {
-          "answer": "SleepFlow is free to download and includes a generous library of sounds, the mixer, sleep timer, and background playback. SleepFlow Premium (weekly, monthly, or annual) unlocks the full premium sound library and AI sound generation.",
-          "question": "Is SleepFlow free?"
-        },
-        "4": {
-          "answer": "Yes. SleepFlow runs in the background and keeps playing even when your screen is locked, so your sounds continue all night. You can also set a fade-out timer so the audio gently dims as you drift off.",
-          "question": "Does SleepFlow keep playing when my phone is locked?"
-        }
-      }
-    },
-    "features": {
-      "heading": "Designed for Deeper Sleep",
-      "items": {
-        "0": {
-          "description": "Layer multiple sounds at once and fine-tune each one's volume. Blend rain with white noise, waves with wind, or create any combination that helps you drift off.",
-          "title": "Sound Mixer"
-        },
-        "1": {
-          "description": "Describe any sound in words and let AI generate a custom ambient track just for you. Endless, personalized sleep soundscapes.",
-          "title": "AI Sound Generation"
-        },
-        "2": {
-          "description": "Set a sleep timer so sounds fade out gently as you fall asleep. Choose from preset durations or set your own.",
-          "title": "Sleep Timer & Fade"
-        },
-        "3": {
-          "description": "A curated set of baby-safe sounds — from shushing to lullabies — to help the little ones settle and sleep peacefully.",
-          "title": "Baby-Safe Sounds"
-        },
-        "4": {
-          "description": "Sounds keep playing in the background and with your screen locked, so your sleep is never interrupted.",
-          "title": "Background Playback"
-        },
-        "5": {
-          "description": "Unlock the full premium sound library — heavy rain, ocean waves, crackling fire, and more — with a SleepFlow Premium subscription.",
-          "title": "Premium Sound Library"
-        }
-      },
-      "subtitle": "Everything you need to relax, unwind, and fall asleep"
-    },
-    "footer": {
-      "backHome": "Back to SleepFlow",
-      "brand": "SleepFlow",
-      "copyright": "© {year} SleepFlow. Built with ❤️ by <link>TinyKit</link>.",
-      "downloadLink": "Download",
-      "featuresLink": "Features",
-      "privacyLink": "Privacy Policy",
-      "supportLink": "Support",
-      "termsLink": "Terms of Service"
-    },
-    "hero": {
-      "badge": "White Noise & Ambient Sounds",
-      "ctaDownload": "Download Now",
-      "ctaDownloadAria": "Download SleepFlow on the App Store",
-      "mixLayersLabel": "Sound Layers",
-      "mixLayersValue": "Unlimited",
-      "mixName": "Rain + Wind",
-      "playing": "Now Playing",
-      "sleptBetterLabel": "Slept Better",
-      "sleptBetterValue": "92%",
-      "subtitle": "Drift into deep sleep with a soothing library of white noise, rain, and ambient sounds — plus AI-generated soundscapes made just for you.",
-      "titleLine1": "Fall Asleep",
-      "titleLine2": "Faster Tonight."
-    },
-    "meta": {
-      "applicationName": "SleepFlow",
-      "description": "SleepFlow is a white noise & ambient sound app for better sleep. Mix rain, nature sounds, and white noise, generate custom AI soundscapes, and drift off with a sleep timer. Free download for iOS.",
-      "jsonLdDescription": "SleepFlow is a white noise & ambient sound app for better sleep. Mix rain, nature sounds, and white noise, generate custom AI soundscapes, and drift off with a sleep timer. Free download for iOS.",
-      "jsonLdFeatureList": {
-        "0": "Multi-layer sound mixer",
-        "1": "AI-generated custom sounds",
-        "2": "Sleep timer with fade-out",
-        "3": "Baby-safe sound library",
-        "4": "Background & lock-screen playback",
-        "5": "Premium ambient sound collection"
-      },
-      "keyFeatures": "Sound mixer, AI sound generation, Sleep timer & fade, Baby-safe sounds, Background playback, Premium library",
-      "ogDescription": "Drift into deep sleep with white noise, rain, and ambient sounds — plus AI-generated soundscapes made just for you.",
-      "ogTitle": "SleepFlow — White Noise & Ambient Sounds for Better Sleep",
-      "productType": "Sleep & Wellness App",
-      "targetAudience": "Anyone who struggles to fall asleep or wants to relax with soothing ambient sounds",
-      "title": "SleepFlow — White Noise & Ambient Sounds for Sleep",
-      "twitterDescription": "Mix white noise, rain & ambient sounds, or generate your own with AI. Fall asleep faster tonight.",
-      "twitterTitle": "SleepFlow — White Noise & Ambient Sounds for Better Sleep",
-      "useCases": "Fall asleep faster, Block out noise, Relax & unwind, Soothe babies, Focus & study"
-    },
-    "nav": {
-      "brand": "SleepFlow",
-      "closeMenu": "Close menu",
-      "download": "Download",
-      "downloadAria": "Download SleepFlow on the App Store",
-      "downloadNow": "Download Now",
-      "items": {
-        "0": {
-          "label": "AI Magic"
-        },
-        "1": {
-          "label": "Features"
-        }
-      },
-      "logoAlt": "SleepFlow Logo",
-      "openMenu": "Open menu"
-    },
     "page": {
       "skipToContent": "Skip to main content"
     },
-    "testimonials": {
-      "heading": "Sweet Dreams",
+    "nav": {
+      "brand": "SleepFlow",
+      "badge": "iOS",
+      "logoAlt": "SleepFlow app icon",
       "items": {
         "0": {
-          "content": "The baby-safe sounds are a lifesaver. The shushing and lullaby mix calms my newborn in minutes — finally some sleep for both of us!"
+          "label": "Screenshots"
         },
         "1": {
-          "content": "I work night shifts and sleep during the day. SleepFlow's mixer drowns out all the daytime noise. The AI rain generator is pure magic."
+          "label": "AI & Mixer"
         },
         "2": {
-          "content": "I travel constantly for work. The airplane cabin sound and ambient mixes help me sleep on every flight. This app goes everywhere with me."
+          "label": "Features"
+        },
+        "3": {
+          "label": "Pricing"
+        },
+        "4": {
+          "label": "FAQ"
         }
       },
-      "ratingAria": "5 out of 5 stars",
-      "subtitle": "Real sleep, from real people who finally found their sound."
+      "download": "Download",
+      "downloadNow": "Download on App Store",
+      "downloadAria": "Download SleepFlow on the App Store",
+      "openMenu": "Open navigation menu",
+      "closeMenu": "Close navigation menu"
+    },
+    "hero": {
+      "badge": "No Ads · No Login · iPhone & iPad",
+      "titleLine1": "One Prompt.",
+      "titleLine2": "Deeper Calm Tonight.",
+      "subtitle": "Describe any sleep scene in a sentence and let AI craft a seamless loop—or mix 20+ curated rain, fan, and white noise tracks with zero ads and instant playback.",
+      "ctaDownload": "Download on the App Store",
+      "ctaDownloadAria": "Download SleepFlow free on the App Store",
+      "ctaScreenshots": "Preview Screenshots",
+      "ctaScreenshotsAria": "Jump to SleepFlow App Store screenshots",
+      "trust1": "Zero Ads · No Account Needed",
+      "trust2": "20+ Offline Built-In Sounds",
+      "trust3": "3-Layer Seamless Loops",
+      "previewTabs": {
+        "mixer": "Mixer",
+        "ai": "AI Audio",
+        "sounds": "Sounds"
+      },
+      "previewAria": "Switch live SleepFlow app screen preview"
+    },
+    "screenshots": {
+      "eyebrow": "Inside SleepFlow v1.0.1",
+      "heading": "Quiet by design, from first tap to lock screen",
+      "subtitle": "No pop-ups, no forced sign-ups—just a calm dark interface built for late nights.",
+      "prevAria": "Previous screenshot",
+      "nextAria": "Next screenshot",
+      "zoomAria": "View full-resolution screenshot",
+      "zoomLabel": "Expand",
+      "closeLightboxAria": "Close screenshot viewer",
+      "items": {
+        "0": {
+          "tab": "AI Soundscapes",
+          "title": "One Prompt. Custom AI Sleep Sounds.",
+          "desc": "Describe tent rain, a snowy cabin fireplace, or a night sleeper train—or tap one of the v1.0.1 vivid presets for instant bedtime inspiration."
+        },
+        "1": {
+          "tab": "Sound Library",
+          "title": "Pure Sleep Sounds. Press Play & Unwind.",
+          "desc": "21 curated sounds across Noise, Nature, Indoor, Travel, Baby, and Music—ready offline with zero ads and no login wall."
+        },
+        "2": {
+          "tab": "3-Layer Mixer",
+          "title": "Layer Up to 3 Sounds. Seamless Loops.",
+          "desc": "Blend your custom AI soundscapes with rain, fireplace, or brown noise using independent sliders and gap-free looping."
+        },
+        "3": {
+          "tab": "Fade-Out Timer",
+          "title": "Gentle Fade-Out. Drift Off Naturally.",
+          "desc": "Set any hour and minute countdown plus a smooth fade-out duration so audio dims softly instead of stopping abruptly."
+        },
+        "4": {
+          "tab": "Saved Mixes",
+          "title": "Save Your Mixes. Plays All Night.",
+          "desc": "Keep one-tap presets for sleep, deep focus, cozy nights, and baby soothing—continuing smoothly on your lock screen."
+        }
+      }
     },
     "aiDemo": {
-      "badge": "AI Sound Generation",
-      "heading": "Describe It. Hear It.",
-      "subtitle": "Type any sound you can imagine — 'gentle rain on a tin roof', 'a crackling campfire', 'purring cat' — and SleepFlow's AI brings it to life as a custom ambient track, just for you.",
-      "promptLabel": "Describe your sound",
-      "promptPlaceholder": "e.g. gentle rain on a tin roof",
-      "promptValue": "Gentle rain on a tin roof, soft and steady",
-      "generatingLabel": "Generating your soundscape",
-      "resultLabel": "Your custom sound",
-      "note": "5 AI generations included with SleepFlow Premium every month."
+      "eyebrow": "Interactive Studio Preview",
+      "heading": "Describe a scene. Mix it with your favorites.",
+      "subtitle": "Standard sound libraries never have that exact memory in your head. Generate a custom seamless loop, then layer up to 3 tracks with precision sliders.",
+      "promptLabel": "Sound description",
+      "presetsTitle": "Try v1.0.1 built-in presets",
+      "presets": {
+        "0": {
+          "shortTitle": "Camping Tent Rain",
+          "prompt": "Rain tapping on a camping tent roof with a distant creek",
+          "aiTrackName": "AI · Tent Rain",
+          "layer2": "Gentle Rain",
+          "layer3": "Fireplace"
+        },
+        "1": {
+          "shortTitle": "Snowstorm Cabin",
+          "prompt": "Warm cabin fireplace in a soft snowstorm, no harsh crackles",
+          "aiTrackName": "AI · Snowy Cabin",
+          "layer2": "Wind in Trees",
+          "layer3": "Soft Piano Loop"
+        },
+        "2": {
+          "shortTitle": "Night Sleeper Train",
+          "prompt": "Late-night sleeper train hum with gentle rain on the window",
+          "aiTrackName": "AI · Night Train",
+          "layer2": "Light Rain",
+          "layer3": "Brown Noise"
+        }
+      },
+      "mixerTitle": "3-Layer Mixer",
+      "nowPlayingLabel": "Now Playing Preview",
+      "layersCount": "3/3",
+      "timerSummary": "30 min · 5 min gentle fade-out",
+      "interactiveHint": "Click a preset or drag sliders to preview",
+      "quotaNote": "SleepFlow Premium includes 5 custom AI soundscape generations every month. Every generated track saves to your library and layers seamlessly with built-in sounds."
+    },
+    "features": {
+      "eyebrow": "Everything You Need, Nothing in Your Way",
+      "heading": "Crafted for restful nights & deep focus",
+      "subtitle": "A lightweight native iOS audio engine focused on uninterrupted loops, quiet visuals, and zero distractions.",
+      "items": {
+        "0": {
+          "title": "One-Sentence AI Soundscapes",
+          "description": "Turn any vivid description—like rain tapping on a camping tent or a late-night train hum—into a custom seamless ambient track."
+        },
+        "1": {
+          "title": "3-Layer Seamless Mixer",
+          "description": "Combine up to 3 sounds simultaneously—including AI tracks and built-in nature sounds—with sample-level crossfaded looping and per-track sliders."
+        },
+        "2": {
+          "title": "Gentle Fade-Out Sleep Timer",
+          "description": "Choose any countdown duration and toggle smooth fade-out before stopping so sudden silence never startles you awake."
+        },
+        "3": {
+          "title": "Saved Mixes & Lock Screen Play",
+          "description": "Save one-tap mixes for bedtime, deep work, travel, or baby naps, and keep playback running reliably in the background and on your lock screen."
+        },
+        "4": {
+          "title": "Curated Baby-Safe Soothing",
+          "description": "Includes gentle shushing, simple lullaby, pink noise, brown noise, and soft rain designed for peaceful infant and toddler routines."
+        },
+        "5": {
+          "title": "Zero Ads, No Login, Offline Ready",
+          "description": "Open and play in a single tap with no ad banners, no mandatory sign-up wall, and offline playback across all built-in sounds."
+        }
+      },
+      "libraryHeading": "21 Built-In Curated Sounds",
+      "librarySubtitle": "16 essential sounds are free forever offline; 5 additional signature tracks unlock with Premium.",
+      "proBadge": "Pro",
+      "categories": {
+        "all": "All",
+        "noise": "Noise",
+        "nature": "Nature",
+        "indoor": "Indoor",
+        "travel": "Travel",
+        "baby": "Baby",
+        "music": "Music"
+      },
+      "sounds": {
+        "white_noise": "White Noise",
+        "pink_noise": "Pink Noise",
+        "brown_noise": "Brown Noise",
+        "gentle_rain": "Gentle Rain",
+        "light_rain": "Light Rain",
+        "heavy_rain": "Heavy Rain",
+        "thunder": "Thunder",
+        "waves": "Waves",
+        "forest": "Forest",
+        "wind": "Wind",
+        "wind_in_trees": "Wind in Trees",
+        "birds": "Birds",
+        "crickets": "Crickets",
+        "trickling_stream": "Trickling Stream",
+        "fan_low": "Low Fan",
+        "fire": "Fireplace",
+        "airplane_cabin": "Airplane Cabin",
+        "train_distant": "Distant Train",
+        "hush_shh": "Soft Shush",
+        "lullaby_basic": "Simple Lullaby",
+        "soft_piano_loop": "Soft Piano Loop"
+      }
+    },
+    "pricing": {
+      "eyebrow": "Simple & Transparent",
+      "heading": "Start free tonight. Upgrade only if you want more.",
+      "subtitle": "Enjoy 16 offline sounds, the 3-layer mixer, saved mixes, and fade-out timer completely free—with zero ads.",
+      "free": {
+        "badge": "Free Forever",
+        "name": "SleepFlow Free",
+        "priceLabel": "$0",
+        "desc": "Everything you need for a calm, ad-free nightly routine without creating an account.",
+        "features": {
+          "0": "16 curated offline sounds (rain, white/pink/brown noise, fan, baby shush & more)",
+          "1": "Full 3-layer seamless mixer with independent sliders",
+          "2": "Custom sleep timer & gentle fade-out before stopping",
+          "3": "Saved mixes + background & lock screen playback",
+          "4": "Zero ads and no login required"
+        },
+        "cta": "Download Free on App Store"
+      },
+      "premium": {
+        "badge": "Optional Upgrade",
+        "name": "SleepFlow Premium",
+        "priceLabel": "Flexible Plans",
+        "desc": "Weekly, monthly, or annual plans in the App Store—unlock custom AI soundscapes and the full library.",
+        "features": {
+          "0": "Everything included in SleepFlow Free",
+          "1": "5 custom AI soundscape generations every month",
+          "2": "Layer your AI soundscapes with any built-in sound",
+          "3": "Unlock all 21+ built-in sounds (Heavy Rain, Waves, Forest, Fireplace, Soft Piano)",
+          "4": "Optional Apple Sign-In for iCloud sync across devices"
+        },
+        "cta": "View Plans in App Store"
+      },
+      "storeNote": "Exact pricing is shown in your local currency on the App Store (weekly, monthly, and annual options available). Subscriptions bill through your Apple ID and can be managed or canceled anytime in App Store account settings.",
+      "disclaimer": "SleepFlow is a relaxation and ambient sound tool. It does not provide medical advice and is not intended to diagnose, treat, or cure any sleep disorder."
+    },
+    "faq": {
+      "eyebrow": "Questions & Answers",
+      "heading": "Frequently asked questions",
+      "items": {
+        "0": {
+          "question": "Do I need to create an account or watch ads to use SleepFlow?",
+          "answer": "No. SleepFlow has zero ads and requires no sign-up—open the app and tap any sound to play immediately. Signing in with Apple is completely optional if you want to sync Premium access across devices."
+        },
+        "1": {
+          "question": "What is included for free vs. SleepFlow Premium?",
+          "answer": "The free version includes 16 built-in offline sounds (white, pink, and brown noise, gentle/light rain, thunder, wind, birds, crickets, stream, low fan, airplane cabin, distant train, soft shush, and simple lullaby), the full 3-layer mixer, saved mixes, sleep timer with fade-out, and background playback. SleepFlow Premium unlocks the remaining 5 Pro sounds plus 5 custom AI soundscape generations per month."
+        },
+        "2": {
+          "question": "How does AI soundscape generation work?",
+          "answer": "Type any calming scene in up to 100 characters—or choose one of the built-in presets like \"Rain tapping on a camping tent roof with a distant creek.\" SleepFlow creates a custom seamless loop saved to your AI library, and you can mix it right alongside built-in sounds."
+        },
+        "3": {
+          "question": "How many sounds can I mix together, and do loops have audible gaps?",
+          "answer": "You can layer up to 3 sounds simultaneously—combining built-in tracks and your AI-generated soundscapes—with independent volume sliders. SleepFlow uses smooth crossfaded looping so tracks play continuously without jarring clicks or gaps."
+        },
+        "4": {
+          "question": "Does SleepFlow keep playing with the screen locked or offline?",
+          "answer": "Yes. All built-in sounds work offline without an internet connection, and audio continues smoothly in the background and on your lock screen. Turn on the gentle fade-out timer if you want playback to soften gradually and stop automatically."
+        },
+        "5": {
+          "question": "How can I manage or cancel a SleepFlow Premium subscription?",
+          "answer": "All subscriptions are handled securely by Apple through your Apple ID. You can switch plans or cancel anytime in iOS Settings → Apple Account → Subscriptions at least 24 hours before the renewal date."
+        }
+      }
+    },
+    "download": {
+      "badge": "Free on the App Store",
+      "heading": "Ready for a quieter night?",
+      "subtitle": "Open SleepFlow, press play in one tap, and let gentle seamless soundscapes carry you into rest.",
+      "cta": "Download on the App Store",
+      "ctaAria": "Download SleepFlow on the App Store",
+      "requirements": "Requires iOS 17.6 or later · iPhone & iPad · Free download"
+    },
+    "footer": {
+      "brand": "SleepFlow",
+      "logoAlt": "SleepFlow app icon",
+      "tagline": "Calm AI soundscapes & 3-layer white noise mixer for iOS.",
+      "downloadLink": "App Store",
+      "supportLink": "Support",
+      "privacyLink": "Privacy Policy",
+      "termsLink": "Terms of Service",
+      "copyright": "© {year} SleepFlow. Crafted by <link>TinyKit</link>."
     }
   },
   "StructuredData": {

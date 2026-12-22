@@ -721,163 +721,295 @@
     "twitterTitle": "TinyKit - Entwicklung minimalistischer und praktischer Apps"
   },
   "SleepFlow": {
+    "meta": {
+      "title": "SleepFlow — KI-Schlafklänge, Weißes Rauschen & 3-Spur-Mixer (iOS)",
+      "description": "Beschreibe deine Wunschszene in einem Satz für nahtlose KI-Schlafklänge oder mische 20+ kuratierte Regen-, Ventilator- und Rauschklänge in 3 Spuren. Werbefrei, ohne Login, mit sanftem Fade-out-Timer.",
+      "ogTitle": "SleepFlow — KI-Schlafklänge & 3-Spur-White-Noise-Mixer",
+      "ogDescription": "Ein Satz für individuelle KI-Klangwelten plus 3-Spur-Mixer mit 20+ Offline-Klängen. Ohne Werbung, ohne Konto.",
+      "ogImageAlt": "SleepFlow Nachtzelt unter dem Mond mit leuchtenden Klangwellen und warmer Laterne",
+      "twitterTitle": "SleepFlow — KI-Schlafklänge & 3-Spur-Mixer für iOS",
+      "twitterDescription": "Beschreibe jede Schlafszene in einem Satz und kombiniere sie mit Regen, Ventilator und Rauschen. Werbefrei, ohne Login.",
+      "applicationName": "SleepFlow",
+      "productType": "Schlaf- & Ambient-Sound-App",
+      "targetAudience": "Menschen, die abends ruhiger abschalten, fokussiert arbeiten, auf Reisen entspannen oder Babys sanft beruhigen möchten",
+      "keyFeatures": "KI-Klangwelten, Nahtloser 3-Spur-Mixer, 20+ Offline-Klänge, Sanfter Fade-out-Timer, Gespeicherte Mixe, Sperrbildschirm-Wiedergabe, Werbefrei, Kein Login",
+      "useCases": "Abendliches Abschalten, Geräusche ausblenden, Fokus & Lernen, Reisen, Baby-Beruhigung",
+      "jsonLdDescription": "SleepFlow ist ein schlanker KI-Klangwelten- und White-Noise-Mixer für iOS. Erstelle nahtlose KI-Loops per Text, mische bis zu 3 Spuren unabhängig und nutze den sanften Fade-out-Timer—werbefrei und ohne Login."
+    },
     "breadcrumb": {
       "home": "Startseite",
       "product": "SleepFlow"
     },
-    "download": {
-      "badge": "Kostenlos laden",
-      "cta": "Im App Store laden",
-      "ctaAria": "SleepFlow im App Store laden",
-      "heading": "Bereit für besseren Schlaf?",
-      "subtitle": "Schließe dich Tausenden an, die mit SleepFlow tiefer schlafen. Kostenlos für iOS laden und heute Nacht einschlafen."
-    },
-    "faq": {
-      "items": {
-        "0": {
-          "answer": "SleepFlow ist eine White-Noise- und Ambient-Sound-App zum Schlafen. Mische mehrere Klänge —Regen, Wind, Wellen und mehr—, stelle einen Sleep-Timer ein und lass KI aus einer Textbeschreibung individuelle Klänge erzeugen. Alles ist darauf ausgelegt, dich schneller und tiefer schlafen zu lassen.",
-          "question": "Was ist SleepFlow?"
-        },
-        "1": {
-          "answer": "Durchsuche einfach die Klangbibliothek, tippe, um Klänge zu deinem Mix hinzuzufügen, passe die Lautstärke jeder Ebene an und drücke auf Play. Du kannst mehrere Klänge gleichzeitig überlagern, um deine perfekte Schlafumgebung zu schaffen.",
-          "question": "Wie funktioniert SleepFlow?"
-        },
-        "2": {
-          "answer": "Ja! Die KI-Klanggenerierung ermöglicht es dir, jeden Klang in Worten zu beschreiben —z. B. 'sanfter Regen auf einem Blechdach' oder 'ein knisterndes Lagerfeuer'— und erzeugt einen individuellen Ambient-Track für dich. Abonnenten erhalten 5 KI-Generierungen pro Monat.",
-          "question": "Kann ich mit KI eigene Klänge erzeugen?"
-        },
-        "3": {
-          "answer": "SleepFlow ist kostenlos herunterladbar und umfasst eine großzügige Klangbibliothek, den Mixer, den Sleep-Timer und die Hintergrundwiedergabe. SleepFlow Premium (wöchentlich, monatlich oder jährlich) schaltet die vollständige Premium-Klangbibliothek und die KI-Klanggenerierung frei.",
-          "question": "Ist SleepFlow kostenlos?"
-        },
-        "4": {
-          "answer": "Ja. SleepFlow läuft im Hintergrund und spielt auch bei gesperrtem Bildschirm weiter, sodass deine Klänge die ganze Nacht laufen. Du kannst auch einen Fade-out-Timer einstellen, damit der Ton sanft leiser wird, während du einschläfst.",
-          "question": "Spielt SleepFlow weiter, wenn das Handy gesperrt ist?"
-        }
-      }
-    },
-    "features": {
-      "heading": "Für tieferen Schlaf entwickelt",
-      "items": {
-        "0": {
-          "description": "Überlagere mehrere Klänge gleichzeitig und feinjustiere die Lautstärke jedes einzelnen. Mische Regen mit White Noise, Wellen mit Wind oder jede Kombination, die dich einschlafen lässt.",
-          "title": "Klang-Mixer"
-        },
-        "1": {
-          "description": "Beschreibe jeden Klang in Worten und lass die KI einen individuellen Ambient-Track nur für dich erstellen. Endlose, personalisierte Schlaf-Soundscapes.",
-          "title": "KI-Klanggenerierung"
-        },
-        "2": {
-          "description": "Stelle einen Sleep-Timer ein, damit Klänge sanft ausblenden, während du einschläfst. Wähle voreingestellte Dauern oder lege deine eigene fest.",
-          "title": "Sleep-Timer & Fade"
-        },
-        "3": {
-          "description": "Eine kuratierte Auswahl babysicherer Klänge —von Schuckern bis Schlafliedern—, die den Kleinen hilft, sich zu beruhigen und friedlich zu schlafen.",
-          "title": "Babysichere Klänge"
-        },
-        "4": {
-          "description": "Klänge laufen im Hintergrund und bei gesperrtem Bildschirm weiter, damit dein Schlaf nie gestört wird.",
-          "title": "Hintergrundwiedergabe"
-        },
-        "5": {
-          "description": "Schalte die vollständige Premium-Klangbibliothek frei —starker Regen, Meereswellen, knisterndes Feuer und mehr— mit einem SleepFlow-Premium-Abo.",
-          "title": "Premium-Klangbibliothek"
-        }
-      },
-      "subtitle": "Alles, was du brauchst, um zu entspannen und einzuschlafen"
-    },
-    "footer": {
-      "backHome": "Zurück zu SleepFlow",
-      "brand": "SleepFlow",
-      "copyright": "© {year} SleepFlow. Mit ❤️ von <link>TinyKit</link> erstellt.",
-      "downloadLink": "Laden",
-      "featuresLink": "Funktionen",
-      "privacyLink": "Datenschutzrichtlinie",
-      "supportLink": "Support",
-      "termsLink": "Nutzungsbedingungen"
-    },
-    "hero": {
-      "badge": "White Noise & Ambient-Sounds",
-      "ctaDownload": "Jetzt laden",
-      "ctaDownloadAria": "SleepFlow im App Store laden",
-      "mixLayersLabel": "Klang-Ebenen",
-      "mixLayersValue": "Unbegrenzt",
-      "mixName": "Regen + Wind",
-      "playing": "Wiedergabe",
-      "sleptBetterLabel": "Besser geschlafen",
-      "sleptBetterValue": "92%",
-      "subtitle": "Gleite mit einer sanften Bibliothek aus White Noise, Regen und Ambient-Sounds in tiefen Schlaf —plus KI-generierte Soundscapes nur für dich.",
-      "titleLine1": "Heute Nacht",
-      "titleLine2": "schneller einschlafen."
-    },
-    "meta": {
-      "applicationName": "SleepFlow",
-      "description": "SleepFlow ist eine White-Noise- und Ambient-Sound-App für besseren Schlaf. Mische Regen, Naturklänge und White Noise, erzeuge individuelle KI-Soundscapes und schlafe mit einem Sleep-Timer ein. Kostenlos für iOS.",
-      "jsonLdDescription": "SleepFlow ist eine White-Noise- und Ambient-Sound-App für besseren Schlaf. Mische Regen, Naturklänge und White Noise, erzeuge individuelle KI-Soundscapes und schlafe mit einem Sleep-Timer ein. Kostenlos für iOS.",
-      "jsonLdFeatureList": {
-        "0": "Mehrschichtiger Klang-Mixer",
-        "1": "KI-generierte individuelle Klänge",
-        "2": "Sleep-Timer mit Fade-out",
-        "3": "Babysichere Klangbibliothek",
-        "4": "Hintergrund- und Sperrbildschirmwiedergabe",
-        "5": "Premium-Ambient-Sound-Kollektion"
-      },
-      "keyFeatures": "Klang-Mixer, KI-Klanggenerierung, Sleep-Timer & Fade, Babysichere Klänge, Hintergrundwiedergabe, Premium-Bibliothek",
-      "ogDescription": "Gleite mit White Noise, Regen und Ambient-Sounds in tiefen Schlaf —plus KI-generierte Soundscapes nur für dich.",
-      "ogTitle": "SleepFlow — White Noise & Ambient-Sounds für besseren Schlaf",
-      "productType": "Schlaf- & Wellness-App",
-      "targetAudience": "Alle, die schwer einschlafen oder sich mit sanften Ambient-Sounds entspannen möchten",
-      "title": "SleepFlow — White Noise & Ambient-Sounds zum Schlafen",
-      "twitterDescription": "Mische White Noise, Regen und Ambient-Sounds oder erzeuge eigene mit KI. Schlafe heute Nacht schneller ein.",
-      "twitterTitle": "SleepFlow — White Noise & Ambient-Sounds für besseren Schlaf",
-      "useCases": "Schneller einschlafen, Lärm ausblenden, Entspannen, Babys beruhigen, Fokus & Lernen"
-    },
-    "nav": {
-      "brand": "SleepFlow",
-      "closeMenu": "Menü schließen",
-      "download": "Laden",
-      "downloadAria": "SleepFlow im App Store laden",
-      "downloadNow": "Jetzt laden",
-      "items": {
-        "0": {
-          "label": "KI-Magie"
-        },
-        "1": {
-          "label": "Funktionen"
-        }
-      },
-      "logoAlt": "SleepFlow Logo",
-      "openMenu": "Menü öffnen"
-    },
     "page": {
       "skipToContent": "Zum Hauptinhalt springen"
     },
-    "testimonials": {
-      "heading": "Süße Träume",
+    "nav": {
+      "brand": "SleepFlow",
+      "badge": "iOS",
+      "logoAlt": "SleepFlow App-Symbol",
       "items": {
         "0": {
-          "content": "Die babysicheren Klänge sind ein Lebensretter. Die Mischung aus Schucker und Schlaflied beruhigt mein Neugeborenes in Minuten —endlich Schlaf für uns beide!"
+          "label": "Screenshots"
         },
         "1": {
-          "content": "Ich arbeite Nachtschichten und schlafe tagsüber. SleepFlows Mixer übertönt all den Lärm am Tag. Der KI-Regen-Generator ist pure Magie."
+          "label": "KI & Mixer"
         },
         "2": {
-          "content": "Ich reise beruflich viel. Der Kabinensound und die Ambient-Mixe helfen mir, in jedem Flugzeug zu schlafen. Diese App begleitet mich überall hin."
+          "label": "Funktionen"
+        },
+        "3": {
+          "label": "Preise"
+        },
+        "4": {
+          "label": "FAQ"
         }
       },
-      "ratingAria": "5 von 5 Sternen",
-      "subtitle": "Echter Schlaf, von echten Menschen, die endlich ihren Sound gefunden haben."
+      "download": "Laden",
+      "downloadNow": "Im App Store laden",
+      "downloadAria": "SleepFlow im App Store laden",
+      "openMenu": "Menü öffnen",
+      "closeMenu": "Menü schließen"
+    },
+    "hero": {
+      "badge": "Ohne Werbung · Kein Login · iPhone & iPad",
+      "titleLine1": "Ein Satz.",
+      "titleLine2": "Deine ruhige Nacht.",
+      "subtitle": "Beschreibe jede beruhigende Szene für einen nahtlosen KI-Loop oder mische 20+ kuratierte Regen-, Ventilator- und Rauschklänge—werbefrei und sofort spielbereit.",
+      "ctaDownload": "Kostenlos im App Store laden",
+      "ctaDownloadAria": "SleepFlow kostenlos im App Store laden",
+      "ctaScreenshots": "Screenshots ansehen",
+      "ctaScreenshotsAria": "Zu den SleepFlow-Screenshots springen",
+      "trust1": "Keine Werbung · Kein Konto nötig",
+      "trust2": "20+ Offline-Klänge inklusive",
+      "trust3": "Nahtlose 3-Spur-Loops",
+      "previewTabs": {
+        "mixer": "Mixer",
+        "ai": "KI-Audio",
+        "sounds": "Klänge"
+      },
+      "previewAria": "SleepFlow-Bildschirmvorschau wechseln"
+    },
+    "screenshots": {
+      "eyebrow": "Einblick in SleepFlow v1.0.1",
+      "heading": "Ruhig gestaltet – vom ersten Tippen bis zum Sperrbildschirm",
+      "subtitle": "Keine Pop-ups, kein Login-Zwang—nur eine dunkle, entspannte Oberfläche für späte Stunden.",
+      "prevAria": "Vorheriger Screenshot",
+      "nextAria": "Nächster Screenshot",
+      "zoomAria": "Screenshot in voller Größe anzeigen",
+      "zoomLabel": "Vergrößern",
+      "closeLightboxAria": "Vollbildansicht schließen",
+      "items": {
+        "0": {
+          "tab": "KI-Klangwelten",
+          "title": "Ein Satz. Individuelle KI-Schlafklänge.",
+          "desc": "Regen auf einem Zeltdach, Kamin im Schneesturm oder Nachtzug—frei beschreiben oder v1.0.1-Vorlagen wählen."
+        },
+        "1": {
+          "tab": "Klangbibliothek",
+          "title": "Reine Klänge. Tippen und abschalten.",
+          "desc": "21 kuratierte Klänge in 6 Kategorien (Rauschen, Natur, Innen, Reise, Baby, Musik)—offline, werbefrei, ohne Login."
+        },
+        "2": {
+          "tab": "3-Spur-Mixer",
+          "title": "Bis zu 3 Klänge nahtlos mischen.",
+          "desc": "Kombiniere KI-Klangwelten mit Regen, Kamin oder Braunem Rauschen über eigene Lautstärkeregler ohne Übergänge."
+        },
+        "3": {
+          "tab": "Fade-out-Timer",
+          "title": "Sanftes Ausblenden statt abruptem Stopp.",
+          "desc": "Stelle Dauer und Ausblendzeit frei ein, damit der Ton langsam leiser wird und dich nicht weckt."
+        },
+        "4": {
+          "tab": "Meine Mixe",
+          "title": "Mixe speichern und die ganze Nacht hören.",
+          "desc": "Starte Routinen für Schlaf, Fokus oder Baby mit einem Tipp—stabil im Hintergrund und am Sperrbildschirm."
+        }
+      }
     },
     "aiDemo": {
-      "badge": "KI-Soundgenerierung",
-      "heading": "Beschreib es. Hör es.",
-      "subtitle": "Tippe jeden Sound ein, den du dir vorstellen kannst — 'sanfter Regen auf einem Blechdach', 'ein knisterndes Lagerfeuer', 'schnurrende Katze' — und die KI von SleepFlow erweckt ihn als individuellen Ambient-Track zum Leben, nur für dich.",
-      "promptLabel": "Beschreibe deinen Sound",
-      "promptPlaceholder": "z. B. sanfter Regen auf einem Blechdach",
-      "promptValue": "Sanfter Regen auf einem Blechdach, weich und gleichmäßig",
-      "generatingLabel": "Deine Klanglandschaft wird erstellt",
-      "resultLabel": "Dein individueller Sound",
-      "note": "SleepFlow Premium enthält jeden Monat 5 KI-Generierungen."
+      "eyebrow": "Interaktive Vorschau",
+      "heading": "Szene beschreiben. Mit Lieblingsklängen mischen.",
+      "subtitle": "Erzeuge genau die Klangkulisse, die es in Standard-Bibliotheken nicht gibt, und balanciere bis zu 3 Spuren frei aus.",
+      "promptLabel": "Klangbeschreibung",
+      "presetsTitle": "v1.0.1-Vorlagen ausprobieren",
+      "presets": {
+        "0": {
+          "shortTitle": "Regen auf Zeltdach",
+          "prompt": "Regen auf einem Zeltdach mit leisem Bach in der Ferne",
+          "aiTrackName": "KI · Zeltregen",
+          "layer2": "Sanfter Regen",
+          "layer3": "Kamin"
+        },
+        "1": {
+          "shortTitle": "Schneesturm-Hütte",
+          "prompt": "Warmer Kamin in einer Holzhütte bei leichtem Schneesturm",
+          "aiTrackName": "KI · Winterkamin",
+          "layer2": "Wind in den Bäumen",
+          "layer3": "Sanfte Klavierschleife"
+        },
+        "2": {
+          "shortTitle": "Nachtzug im Regen",
+          "prompt": "Ruhiges Nachtzug-Brummen mit sanftem Regen am Fenster",
+          "aiTrackName": "KI · Nachtzug",
+          "layer2": "Leichter Regen",
+          "layer3": "Braunes Rauschen"
+        }
+      },
+      "mixerTitle": "3-Spur-Mixer",
+      "nowPlayingLabel": "Mix-Vorschau",
+      "layersCount": "3/3",
+      "timerSummary": "30 Min · 5 Min sanftes Ausblenden",
+      "interactiveHint": "Vorlage wählen oder Regler verschieben",
+      "quotaNote": "SleepFlow Premium enthält monatlich 5 KI-Klangwelt-Generierungen. Jeder generierte Track bleibt in deiner Bibliothek und lässt sich frei mit integrierten Klängen mischen."
+    },
+    "features": {
+      "eyebrow": "Alles Wichtige, nichts im Weg",
+      "heading": "Gebaut für erholsame Nächte & tiefen Fokus",
+      "subtitle": "Eine schlanke native iOS-Audio-Engine für nahtlose Loops, ruhige Optik und null Ablenkung.",
+      "items": {
+        "0": {
+          "title": "KI-Klangwelten in einem Satz",
+          "description": "Verwandle kurze Beschreibungen bis 100 Zeichen in einen nahtlosen Ambient-Loop genau nach deiner Vorstellung."
+        },
+        "1": {
+          "title": "Nahtloser 3-Spur-Mixer",
+          "description": "Kombiniere bis zu 3 Klänge gleichzeitig—inklusive KI-Tracks—mit weichem Crossfade-Looping und Einzelreglern."
+        },
+        "2": {
+          "title": "Sanfter Fade-out-Timer",
+          "description": "Wähle Stunden, Minuten und Ausblenddauer, damit der Klang sanft verklingt statt plötzlich abzubrechen."
+        },
+        "3": {
+          "title": "Mixe speichern & Sperrbildschirm",
+          "description": "Speichere Favoriten für Schlaf, Arbeit, Reisen oder Baby-Nickerchen und spiele sie zuverlässig im Hintergrund ab."
+        },
+        "4": {
+          "title": "Babyfreundliche Beruhigungsklänge",
+          "description": "Sanftes Schhh, einfaches Schlaflied, Rosa & Braunes Rauschen sowie sanfter Regen für ruhige Einschlafrituale."
+        },
+        "5": {
+          "title": "Werbefrei, ohne Login, Offline bereit",
+          "description": "Sofort starten ohne Bannerwerbung oder Kontozwang—alle integrierten Klänge funktionieren komplett offline."
+        }
+      },
+      "libraryHeading": "21 kuratierte integrierte Klänge",
+      "librarySubtitle": "16 Kernklänge sind dauerhaft kostenlos offline nutzbar; 5 weitere schaltet Premium frei.",
+      "proBadge": "Pro",
+      "categories": {
+        "all": "Alle",
+        "noise": "Rauschen",
+        "nature": "Natur",
+        "indoor": "Innen",
+        "travel": "Reise",
+        "baby": "Baby",
+        "music": "Musik"
+      },
+      "sounds": {
+        "white_noise": "Weißes Rauschen",
+        "pink_noise": "Rosa Rauschen",
+        "brown_noise": "Braunes Rauschen",
+        "gentle_rain": "Sanfter Regen",
+        "light_rain": "Leichter Regen",
+        "heavy_rain": "Starker Regen",
+        "thunder": "Donner",
+        "waves": "Wellen",
+        "forest": "Wald",
+        "wind": "Wind",
+        "wind_in_trees": "Wind in den Bäumen",
+        "birds": "Vögel",
+        "crickets": "Grillen",
+        "trickling_stream": "Plätschernder Bach",
+        "fan_low": "Leiser Ventilator",
+        "fire": "Kamin",
+        "airplane_cabin": "Flugzeugkabine",
+        "train_distant": "Ferner Zug",
+        "hush_shh": "Sanftes Schhh",
+        "lullaby_basic": "Einfaches Schlaflied",
+        "soft_piano_loop": "Sanfte Klavierschleife"
+      }
+    },
+    "pricing": {
+      "eyebrow": "Einfach & transparent",
+      "heading": "Heute kostenlos starten. Nur bei Bedarf upgraden.",
+      "subtitle": "Nutze 16 Offline-Klänge, 3-Spur-Mixer, gespeicherte Mixe und Fade-out-Timer dauerhaft gratis und werbefrei.",
+      "free": {
+        "badge": "Dauerhaft kostenlos",
+        "name": "SleepFlow Free",
+        "priceLabel": "0 €",
+        "desc": "Alles für eine ruhige, werbefreie Abendroutine ganz ohne Konto.",
+        "features": {
+          "0": "16 Offline-Klänge (Weißes/Rosa/Braunes Rauschen, Regen, Ventilator, Kabine, Baby u. v. m.)",
+          "1": "Vollständiger 3-Spur-Mixer mit Einzelreglern",
+          "2": "Individueller Timer mit sanftem Ausblenden",
+          "3": "Mixe speichern + Hintergrund- & Sperrbildschirm-Wiedergabe",
+          "4": "Keine Werbung und kein Login"
+        },
+        "cta": "Kostenlos im App Store laden"
+      },
+      "premium": {
+        "badge": "Optionales Upgrade",
+        "name": "SleepFlow Premium",
+        "priceLabel": "Flexible Abos",
+        "desc": "Wöchentlich, monatlich oder jährlich im App Store—für KI-Klangwelten und alle Klänge.",
+        "features": {
+          "0": "Alles aus SleepFlow Free enthalten",
+          "1": "5 individuelle KI-Klangwelten pro Monat",
+          "2": "KI-Tracks frei mit jedem integrierten Klang mischen",
+          "3": "Alle 21+ Klänge freigeschaltet (Starker Regen, Wellen, Wald, Kamin, Klavier)",
+          "4": "Optionales „Mit Apple anmelden“ für Geräte-Synchronisierung"
+        },
+        "cta": "Pläne im App Store ansehen"
+      },
+      "storeNote": "Die genauen Preise werden in deiner Landeswährung im App Store angezeigt (Woche, Monat, Jahr). Die Abrechnung erfolgt über deine Apple-ID und ist jederzeit kündbar.",
+      "disclaimer": "SleepFlow ist eine Entspannungs- und Ambient-Sound-App. Sie bietet keine medizinische Beratung und dient nicht der Diagnose, Behandlung oder Heilung von Schlafstörungen."
+    },
+    "faq": {
+      "eyebrow": "Häufige Fragen",
+      "heading": "FAQ",
+      "items": {
+        "0": {
+          "question": "Muss ich ein Konto anlegen oder Werbung ansehen?",
+          "answer": "Nein. SleepFlow ist komplett werbefrei und erfordert keinen Login—einfach öffnen und abspielen. „Mit Apple anmelden“ ist völlig optional für die geräteübergreifende Synchronisierung."
+        },
+        "1": {
+          "question": "Was ist kostenlos und was enthält Premium?",
+          "answer": "Kostenlos enthalten sind 16 Offline-Klänge, der komplette 3-Spur-Mixer, gespeicherte Mixe, der Fade-out-Timer und Hintergrundwiedergabe. Premium ergänzt 5 weitere Pro-Klänge sowie 5 KI-Generierungen pro Monat."
+        },
+        "2": {
+          "question": "Wie funktioniert die KI-Klanggenerierung?",
+          "answer": "Gib bis zu 100 Zeichen ein oder wähle eine Vorlage wie „Regen auf einem Zeltdach mit leisem Bach“. SleepFlow erzeugt einen nahtlosen Loop in deiner KI-Bibliothek, den du mit allen anderen Klängen mischen kannst."
+        },
+        "3": {
+          "question": "Wie viele Klänge lassen sich kombinieren – gibt es Loop-Sprünge?",
+          "answer": "Du kannst bis zu 3 Spuren gleichzeitig kombinieren (integrierte Klänge und KI-Tracks) und einzeln regeln. Durch weiches Crossfading laufen die Loops ohne hörbare Lücken."
+        },
+        "4": {
+          "question": "Spielt SleepFlow auch bei gesperrtem Bildschirm oder offline weiter?",
+          "answer": "Ja. Alle integrierten Klänge funktionieren offline und laufen im Hintergrund sowie auf dem Sperrbildschirm stabil weiter. Mit dem Fade-out-Timer blendet der Ton sanft aus."
+        },
+        "5": {
+          "question": "Wie verwalte oder kündige ich ein Abo?",
+          "answer": "Abos werden sicher über deine Apple-ID verwaltet. Du kannst jederzeit mindestens 24 Stunden vor Verlängerung in den iOS-Einstellungen → Apple-Account → Abonnements wechseln oder kündigen."
+        }
+      }
+    },
+    "download": {
+      "badge": "Kostenlos im App Store",
+      "heading": "Bereit für eine ruhigere Nacht?",
+      "subtitle": "Ohne Werbung, ohne Login. Öffne SleepFlow und starte deine Klangwelt mit einem Tipp.",
+      "cta": "Im App Store laden",
+      "ctaAria": "SleepFlow im App Store laden",
+      "requirements": "Erfordert iOS 17.6 oder neuer · iPhone & iPad · Kostenloser Download"
+    },
+    "footer": {
+      "brand": "SleepFlow",
+      "logoAlt": "SleepFlow App-Symbol",
+      "tagline": "Ruhige KI-Klangwelten & 3-Spur-White-Noise-Mixer für iOS.",
+      "downloadLink": "App Store",
+      "supportLink": "Support",
+      "privacyLink": "Datenschutz",
+      "termsLink": "Nutzungsbedingungen",
+      "copyright": "© {year} SleepFlow. Entwickelt von <link>TinyKit</link>."
     }
   },
   "StructuredData": {

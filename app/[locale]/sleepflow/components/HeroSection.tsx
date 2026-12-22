@@ -1,51 +1,86 @@
 'use client';
 
+import { useState } from 'react';
+import { useLocale, useTranslations } from 'next-intl';
+import {
+  Images,
+  Layers,
+  Moon,
+  ShieldCheck,
+  SlidersHorizontal,
+  Sparkles,
+  Volume2,
+  WifiOff,
+} from 'lucide-react';
 import FontAwesomeIcon from '@/app/components/FontAwesomeIcon';
-import { useTranslations } from 'next-intl';
+import {
+  getRawScreenUrl,
+  HERO_BACKDROP_URL,
+  HERO_PREVIEW_SCREENS,
+} from '../data/page-data';
 import type { ProductConfig } from '../data/site-config';
-import { Moon, Sparkles } from 'lucide-react';
 
 interface HeroSectionProps {
   productConfig: ProductConfig;
 }
 
-// Decorative twinkling stars rendered behind the hero copy.
-// Counts drop on small screens (handled inline) to protect perf.
 const STAR_POSITIONS = [
-  { top: '8%', left: '12%', size: 2, delay: '0s' },
-  { top: '18%', left: '82%', size: 3, delay: '1.2s' },
-  { top: '28%', left: '46%', size: 2, delay: '0.6s' },
-  { top: '42%', left: '8%', size: 3, delay: '2.1s' },
-  { top: '52%', left: '90%', size: 2, delay: '0.3s' },
-  { top: '62%', left: '30%', size: 2, delay: '1.8s' },
-  { top: '72%', left: '70%', size: 3, delay: '2.6s' },
-  { top: '84%', left: '20%', size: 2, delay: '0.9s' },
-  { top: '14%', left: '64%', size: 2, delay: '1.5s' },
-  { top: '88%', left: '58%', size: 3, delay: '2.3s' },
+  { top: '9%', left: '10%', size: 2, delay: '0s' },
+  { top: '16%', left: '78%', size: 3, delay: '1.2s' },
+  { top: '28%', left: '42%', size: 2, delay: '0.6s' },
+  { top: '46%', left: '6%', size: 2, delay: '2.1s' },
+  { top: '54%', left: '92%', size: 2, delay: '0.4s' },
+  { top: '76%', left: '22%', size: 2, delay: '1.7s' },
+  { top: '82%', left: '84%', size: 3, delay: '2.4s' },
 ];
+
+const TAB_ICONS = {
+  mixer: SlidersHorizontal,
+  ai: Sparkles,
+  sounds: Volume2,
+} as const;
 
 export default function HeroSection({ productConfig }: HeroSectionProps) {
   const t = useTranslations('SleepFlow.hero');
+  const locale = useLocale();
+  const [activeScreenIdx, setActiveScreenIdx] = useState(0);
 
   return (
-    <div className='relative min-h-screen flex items-center justify-center overflow-hidden bg-[#0A0B14]'>
-      {/* Night gradient backdrop — the base of the dreamscape */}
-      <div
-        className='absolute inset-0 z-0'
-        style={{
-          background:
-            'radial-gradient(ellipse at top, #1A1E35 0%, #0A0B14 55%, #06070F 100%)',
-        }}
-        aria-hidden='true'
-      />
-
-      {/* Drifting glow orbs — the "breathing" of the dreamscape */}
-      <div className='absolute inset-0 z-0 overflow-hidden' aria-hidden='true'>
-        <div className='absolute top-[-10%] left-[-10%] w-[500px] h-[500px] sm:w-[640px] sm:h-[640px] bg-[#6B78E8] rounded-full mix-blend-screen filter blur-[128px] opacity-25 animate-blob'></div>
-        <div className='absolute bottom-[-20%] right-[-5%] w-[480px] h-[480px] sm:w-[600px] sm:h-[600px] bg-[#9775FA] rounded-full mix-blend-screen filter blur-[128px] opacity-20 animate-blob animation-delay-2000'></div>
+    <section
+      className='relative overflow-hidden bg-[#0A0B14] pt-10 sm:pt-14 lg:pt-20 pb-16 sm:pb-24 border-b border-white/[0.07]'
+      aria-labelledby='hero-heading'
+    >
+      {/* Atmospheric moonlit window illustration fading into midnight slate */}
+      <div className='absolute inset-0 z-0 pointer-events-none' aria-hidden='true'>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={HERO_BACKDROP_URL}
+          alt=''
+          width={1920}
+          height={823}
+          loading='eager'
+          fetchPriority='high'
+          decoding='async'
+          className='w-full h-full object-cover object-center opacity-[0.22]'
+        />
+        <div
+          className='absolute inset-0'
+          style={{
+            background:
+              'linear-gradient(180deg, rgba(10,11,20,0.68) 0%, rgba(10,11,20,0.82) 55%, #0A0B14 100%)',
+          }}
+        />
+        <div
+          className='absolute -top-24 left-1/4 w-[540px] h-[380px] rounded-full blur-[128px] opacity-25'
+          style={{ background: '#6B78E8' }}
+        />
+        <div
+          className='absolute bottom-0 right-1/4 w-[460px] h-[360px] rounded-full blur-[128px] opacity-15'
+          style={{ background: '#9775FA' }}
+        />
       </div>
 
-      {/* Twinkling stars — decorative, hidden on the tiniest screens */}
+      {/* Subtle twinkling stars */}
       <div className='absolute inset-0 z-0 pointer-events-none' aria-hidden='true'>
         {STAR_POSITIONS.map((s, i) => (
           <span
@@ -62,54 +97,138 @@ export default function HeroSection({ productConfig }: HeroSectionProps) {
         ))}
       </div>
 
-      {/* Centered poetic copy + single CTA */}
-      <div className='container mx-auto px-6 relative z-10 pt-24 pb-16 text-center'>
-        <div className='inline-flex items-center gap-2 px-4 py-2 mb-8 rounded-full bg-white/10 backdrop-blur-md border border-white/15 text-[#BCC4FF] font-medium text-sm animate-fade-in-up'>
-          <Moon className='w-4 h-4' />
-          {t('badge')}
+      <div className='max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10'>
+        <div className='grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center'>
+          {/* Left Editorial Column */}
+          <div className='lg:col-span-7 text-center lg:text-left sf-reveal'>
+            <div className='inline-flex items-center gap-2 px-3.5 py-1.5 mb-6 rounded-full bg-white/[0.06] backdrop-blur-md border border-[#97A3FF]/25 text-[#BCC4FF] text-xs sm:text-sm font-semibold'>
+              <Moon className='w-3.5 h-3.5 text-[#97A3FF]' />
+              <span>{t('badge')}</span>
+            </div>
+
+            <h1
+              id='hero-heading'
+              className='sf-display text-4xl sm:text-5xl lg:text-[60px] font-extrabold text-[#E7E9F5] leading-[1.08] mb-6'
+            >
+              <span className='block'>{t('titleLine1')}</span>
+              <span className='block mt-1.5 text-transparent bg-clip-text bg-gradient-to-r from-[#97A3FF] via-[#BCC4FF] to-[#FFD29A]'>
+                {t('titleLine2')}
+              </span>
+            </h1>
+
+            <p
+              className='text-base sm:text-lg text-[#B3B8D4] leading-relaxed max-w-xl mx-auto lg:mx-0 mb-8'
+              role='doc-subtitle'
+            >
+              {t('subtitle')}
+            </p>
+
+            {/* Primary + Secondary CTAs */}
+            <div className='flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 mb-8'>
+              <a
+                href={productConfig.appStoreUrl}
+                target='_blank'
+                rel='noopener noreferrer'
+                aria-label={t('ctaDownloadAria')}
+                className='w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 min-h-[52px] rounded-xl bg-gradient-to-r from-[#6B78E8] to-[#7C8AFF] hover:from-[#7A87F2] hover:to-[#8B98FF] text-white text-base font-semibold shadow-xl shadow-[#6B78E8]/30 transition-all hover:scale-[1.02] active:scale-[0.98]'
+              >
+                <FontAwesomeIcon
+                  name='fab fa-apple'
+                  className='text-xl'
+                  aria-hidden='true'
+                />
+                <span>{t('ctaDownload')}</span>
+              </a>
+
+              <a
+                href='#screenshots'
+                aria-label={t('ctaScreenshotsAria')}
+                className='w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 min-h-[52px] rounded-xl bg-white/[0.05] hover:bg-white/[0.1] text-[#E7E9F5] text-base font-semibold border border-white/15 transition-colors'
+              >
+                <Images className='w-4 h-4 text-[#97A3FF]' />
+                <span>{t('ctaScreenshots')}</span>
+              </a>
+            </div>
+
+            {/* 3-Item Zero-Friction Trust Strip */}
+            <div className='flex flex-wrap items-center justify-center lg:justify-start gap-x-6 gap-y-2.5 text-xs sm:text-sm text-[#B3B8D4]'>
+              <span className='inline-flex items-center gap-1.5'>
+                <ShieldCheck className='w-4 h-4 text-[#6FD39A]' />
+                <span>{t('trust1')}</span>
+              </span>
+              <span className='inline-flex items-center gap-1.5'>
+                <WifiOff className='w-4 h-4 text-[#97A3FF]' />
+                <span>{t('trust2')}</span>
+              </span>
+              <span className='inline-flex items-center gap-1.5'>
+                <Layers className='w-4 h-4 text-[#FFD29A]' />
+                <span>{t('trust3')}</span>
+              </span>
+            </div>
+          </div>
+
+          {/* Right Real iOS UI Preview inside Midnight Titanium Phone Frame */}
+          <div className='lg:col-span-5'>
+            <div className='max-w-[310px] sm:max-w-[336px] mx-auto'>
+              <div className='relative rounded-[42px] p-2.5 bg-gradient-to-b from-[#2A2F4F] via-[#171A2F] to-[#111324] ring-1 ring-white/15 sf-phone-shadow'>
+                <div className='relative aspect-[1320/2868] w-full rounded-[33px] overflow-hidden bg-[#0A0B14]'>
+                  {HERO_PREVIEW_SCREENS.map((screen, idx) => {
+                    const isActive = idx === activeScreenIdx;
+                    return (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img
+                        key={screen.id}
+                        src={getRawScreenUrl(locale, screen.slug)}
+                        alt={t(screen.labelKey)}
+                        width={880}
+                        height={1912}
+                        loading='eager'
+                        decoding='async'
+                        fetchPriority={idx === 0 ? 'high' : 'low'}
+                        aria-hidden={!isActive}
+                        className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-300 ease-out ${
+                          isActive
+                            ? 'opacity-100 z-10'
+                            : 'opacity-0 z-0 pointer-events-none'
+                        }`}
+                      />
+                    );
+                  })}
+                </div>
+              </div>
+
+              {/* Compact 3-Screen Switcher */}
+              <div
+                className='mt-4 p-1.5 rounded-2xl bg-[#14172A]/90 border border-white/10 backdrop-blur-md grid grid-cols-3 gap-1'
+                role='tablist'
+                aria-label={t('previewAria')}
+              >
+                {HERO_PREVIEW_SCREENS.map((screen, idx) => {
+                  const Icon = TAB_ICONS[screen.id];
+                  const isSelected = idx === activeScreenIdx;
+                  return (
+                    <button
+                      key={screen.id}
+                      type='button'
+                      role='tab'
+                      aria-selected={isSelected}
+                      onClick={() => setActiveScreenIdx(idx)}
+                      className={`inline-flex items-center justify-center gap-1.5 px-2 py-2.5 min-h-[40px] rounded-xl text-xs font-semibold transition-all cursor-pointer ${
+                        isSelected
+                          ? 'bg-[#6B78E8] text-white shadow-sm'
+                          : 'text-[#B3B8D4] hover:text-white hover:bg-white/[0.05]'
+                      }`}
+                    >
+                      <Icon className='w-3.5 h-3.5 shrink-0' />
+                      <span className='truncate'>{t(screen.labelKey)}</span>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          </div>
         </div>
-
-        <h1 className='text-5xl md:text-7xl lg:text-8xl font-bold mb-6 leading-[1.05] tracking-tight text-white animate-fade-in-up max-w-4xl mx-auto'>
-          {t('titleLine1')}{' '}
-          <span className='text-transparent bg-clip-text bg-gradient-to-r from-[#97A3FF] via-[#BCC4FF] to-[#9775FA]'>
-            {t('titleLine2')}
-          </span>
-        </h1>
-
-        <p className='text-lg md:text-xl text-gray-300 mb-12 leading-relaxed max-w-2xl mx-auto animate-fade-in-up'>
-          {t('subtitle')}
-        </p>
-
-        <div className='flex justify-center animate-fade-in-up'>
-          <a
-            href={productConfig.appStoreUrl}
-            className='group relative px-8 py-4 bg-gradient-to-r from-[#6B78E8] to-[#7C8AFF] rounded-full font-bold text-white shadow-lg shadow-[#6B78E8]/30 hover:shadow-[#6B78E8]/50 transition-all hover:scale-105 active:scale-95'
-            target='_blank'
-            rel='noopener noreferrer'
-            aria-label={t('ctaDownloadAria')}
-          >
-            <span className='flex items-center justify-center gap-2'>
-              <FontAwesomeIcon name='fab fa-apple' className='text-xl' />
-              {t('ctaDownload')}
-            </span>
-          </a>
-        </div>
-
-        {/* Quiet hint that there's more below — AI magic */}
-        <a
-          href='#ai'
-          className='mt-20 inline-flex flex-col items-center gap-2 text-gray-500 hover:text-[#BCC4FF] transition-colors group'
-          aria-label='Explore AI sound generation'
-        >
-          <span className='text-xs uppercase tracking-widest flex items-center gap-1.5'>
-            <Sparkles className='w-3 h-3' />
-            AI Magic
-          </span>
-          <span className='w-5 h-8 rounded-full border border-white/20 flex items-start justify-center pt-1.5 group-hover:border-[#BCC4FF]/40 transition-colors'>
-            <span className='w-0.5 h-1.5 rounded-full bg-white/40 group-hover:bg-[#BCC4FF] transition-colors animate-bounce' />
-          </span>
-        </a>
       </div>
-    </div>
+    </section>
   );
 }

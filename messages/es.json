@@ -721,163 +721,295 @@
     "twitterTitle": "TinyKit - Creando aplicaciones minimalistas y prácticas"
   },
   "SleepFlow": {
+    "meta": {
+      "title": "SleepFlow — Sonidos de Sueño con IA y Mezclador de Ruido Blanco (iOS)",
+      "description": "Describe cualquier escena en una frase para crear un bucle continuo con IA, o mezcla más de 20 sonidos de lluvia, ventilador y ruido blanco/marrón en 3 capas. Sin anuncios ni registro.",
+      "ogTitle": "SleepFlow — Sonidos de Sueño con IA y Mezclador de 3 Capas",
+      "ogDescription": "Crea paisajes sonoros continuos con IA en una frase y combínalos con más de 20 sonidos sin conexión. Sin anuncios ni cuenta obligatoria.",
+      "ogImageAlt": "Ilustración nocturna de SleepFlow desde una tienda de campaña con luna y ondas suaves",
+      "twitterTitle": "SleepFlow — Paisajes Sonoros con IA y Ruido Blanco para iOS",
+      "twitterDescription": "Describe cualquier ambiente relajante en una frase y mézclalo con lluvia, ventilador y ruido blanco. Sin anuncios ni registro.",
+      "applicationName": "SleepFlow",
+      "productType": "App de Sonidos Ambientales y Descanso",
+      "targetAudience": "Quienes buscan relajarse por la noche, concentrarse, descansar en viajes o calmar a su bebé con audio ambiental limpio",
+      "keyFeatures": "Generación IA de paisajes sonoros, Mezclador continuo de 3 capas, 20+ sonidos sin conexión, Temporizador con atenuación suave, Mezclas guardadas, Reproducción en pantalla bloqueada, Sin anuncios, Sin registro",
+      "useCases": "Relajación nocturna, bloquear ruidos, enfoque y estudio, viajes, calmar al bebé",
+      "jsonLdDescription": "SleepFlow es un mezclador ligero de ruido blanco y paisajes sonoros con IA para iOS. Genera bucles continuos desde una frase, combina hasta 3 capas y usa temporizador con atenuación suave sin anuncios ni registro."
+    },
     "breadcrumb": {
       "home": "Inicio",
       "product": "SleepFlow"
     },
-    "download": {
-      "badge": " Descarga gratis",
-      "cta": "Descargar en la App Store",
-      "ctaAria": "Descargar SleepFlow en la App Store",
-      "heading": "¿Listo para dormir mejor?",
-      "subtitle": "Únete a miles que duermen más profundo con SleepFlow. Descarga gratis en iOS y duérmete esta noche."
-    },
-    "faq": {
-      "items": {
-        "0": {
-          "answer": "SleepFlow es una app de ruido blanco y sonidos ambientales para dormir. Mezcla varios sonidos —lluvia, viento, olas y más—, configura un temporizador y deja que la IA genere sonidos personalizados a partir de una descripción de texto. Todo está diseñado para que te duermas más rápido y descanses mejor.",
-          "question": "¿Qué es SleepFlow?"
-        },
-        "1": {
-          "answer": "Solo explora la biblioteca de sonidos, toca para añadir sonidos a tu mezcla, ajusta el volumen de cada capa y pulsa reproducir. Puedes superponer varios sonidos a la vez para crear tu entorno de sueño perfecto.",
-          "question": "¿Cómo funciona SleepFlow?"
-        },
-        "2": {
-          "answer": "¡Sí! La función de generación de sonido por IA te permite describir cualquier sonido con palabras —como 'lluvia suave sobre un techo de lata' o 'una fogata crepitante'— y crea una pista ambiental personalizada para ti. Los suscriptores reciben 5 generaciones de IA al mes.",
-          "question": "¿Puedo generar mis propios sonidos con IA?"
-        },
-        "3": {
-          "answer": "SleepFlow es gratis para descargar e incluye una amplia biblioteca de sonidos, el mezclador, el temporizador y la reproducción en segundo plano. SleepFlow Premium (semanal, mensual o anual) desbloquea la biblioteca premium completa y la generación de sonido por IA.",
-          "question": "¿SleepFlow es gratis?"
-        },
-        "4": {
-          "answer": "Sí. SleepFlow se ejecuta en segundo plano y sigue reproduciéndose incluso con la pantalla bloqueada, así que tus sonidos continúan toda la noche. También puedes configurar un temporizador de atenuación para que el audio baje suavemente mientras te duermes.",
-          "question": "¿SleepFlow sigue sonando con el teléfono bloqueado?"
-        }
-      }
-    },
-    "features": {
-      "heading": "Diseñado para dormir mejor",
-      "items": {
-        "0": {
-          "description": "Superpone varios sonidos a la vez y ajusta el volumen de cada uno. Mezcla lluvia con ruido blanco, olas con viento, o crea cualquier combinación que te ayude a dormir.",
-          "title": "Mezclador de sonidos"
-        },
-        "1": {
-          "description": "Describe cualquier sonido con palabras y deja que la IA cree una pista ambiental personalizada solo para ti. Paisajes sonoros infinitos y personalizados.",
-          "title": "Generación de sonido por IA"
-        },
-        "2": {
-          "description": "Configura un temporizador para que los sonidos se atenúen suavemente al quedarte dormido. Elige duraciones predefinidas o define la tuya.",
-          "title": "Temporizador y atenuación"
-        },
-        "3": {
-          "description": "Un conjunto curado de sonidos seguros para bebés —del chasquido a las nanas— para ayudar a los más pequeños a calmarse y dormir tranquilos.",
-          "title": "Sonidos seguros para bebés"
-        },
-        "4": {
-          "description": "Los sonidos siguen reproduciéndose en segundo plano y con la pantalla bloqueada, para que tu sueño nunca se interrumpa.",
-          "title": "Reproducción en segundo plano"
-        },
-        "5": {
-          "description": "Desbloquea la biblioteca premium completa —lluvia intensa, olas del océano, fogata crepitante y más— con una suscripción a SleepFlow Premium.",
-          "title": "Biblioteca de sonidos premium"
-        }
-      },
-      "subtitle": "Todo lo que necesitas para relajarte y dormir"
-    },
-    "footer": {
-      "backHome": "Volver a SleepFlow",
-      "brand": "SleepFlow",
-      "copyright": "© {year} SleepFlow. Hecho con ❤️ por <link>TinyKit</link>.",
-      "downloadLink": "Descargar",
-      "featuresLink": "Funciones",
-      "privacyLink": "Política de privacidad",
-      "supportLink": "Soporte",
-      "termsLink": "Términos del servicio"
-    },
-    "hero": {
-      "badge": "Ruido blanco y sonidos ambientales",
-      "ctaDownload": "Descargar ahora",
-      "ctaDownloadAria": "Descargar SleepFlow en la App Store",
-      "mixLayersLabel": "Capas de sonido",
-      "mixLayersValue": "Ilimitadas",
-      "mixName": "Lluvia + Viento",
-      "playing": "Reproduciendo",
-      "sleptBetterLabel": "Durmió mejor",
-      "sleptBetterValue": "92%",
-      "subtitle": "Déjate llevar a un sueño profundo con una biblioteca de ruido blanco, lluvia y sonidos ambientales —además de paisajes sonoros generados por IA solo para ti.",
-      "titleLine1": "Duerme",
-      "titleLine2": "más rápido esta noche."
-    },
-    "meta": {
-      "applicationName": "SleepFlow",
-      "description": "SleepFlow es una app de ruido blanco y sonidos ambientales para dormir mejor. Mezcla lluvia, sonidos de la naturaleza y ruido blanco, genera paisajes sonoros personalizados con IA y duerme con un temporizador. Descarga gratis para iOS.",
-      "jsonLdDescription": "SleepFlow es una app de ruido blanco y sonidos ambientales para dormir mejor. Mezcla lluvia, sonidos de la naturaleza y ruido blanco, genera paisajes sonoros personalizados con IA y duerme con un temporizador. Descarga gratis para iOS.",
-      "jsonLdFeatureList": {
-        "0": "Mezclador de sonidos multicapa",
-        "1": "Sonidos personalizados generados por IA",
-        "2": "Temporizador con atenuación",
-        "3": "Biblioteca de sonidos seguros para bebés",
-        "4": "Reproducción en segundo plano y con pantalla bloqueada",
-        "5": "Colección de sonidos ambientales premium"
-      },
-      "keyFeatures": "Mezclador de sonidos, Generación de sonido por IA, Temporizador y atenuación, Sonidos seguros para bebés, Reproducción en segundo plano, Biblioteca premium",
-      "ogDescription": "Déjate llevar a un sueño profundo con ruido blanco, lluvia y sonidos ambientales —además de paisajes sonoros generados por IA solo para ti.",
-      "ogTitle": "SleepFlow — Ruido blanco y sonidos ambientales para dormir mejor",
-      "productType": "App de sueño y bienestar",
-      "targetAudience": "Cualquiera que tenga dificultades para dormirse o quiera relajarse con sonidos ambientales suaves",
-      "title": "SleepFlow — Ruido blanco y sonidos ambientales para dormir",
-      "twitterDescription": "Mezcla ruido blanco, lluvia y sonidos ambientales, o genera los tuyos con IA. Duerme más rápido esta noche.",
-      "twitterTitle": "SleepFlow — Ruido blanco y sonidos ambientales para dormir mejor",
-      "useCases": "Dormirse más rápido, Bloquear ruido, Relajarse, Calmar bebés, Concentrarse y estudiar"
-    },
-    "nav": {
-      "brand": "SleepFlow",
-      "closeMenu": "Cerrar menú",
-      "download": "Descargar",
-      "downloadAria": "Descargar SleepFlow en la App Store",
-      "downloadNow": "Descargar ahora",
-      "items": {
-        "0": {
-          "label": "Magia de IA"
-        },
-        "1": {
-          "label": "Funciones"
-        }
-      },
-      "logoAlt": "Logo de SleepFlow",
-      "openMenu": "Abrir menú"
-    },
     "page": {
       "skipToContent": "Saltar al contenido principal"
     },
-    "testimonials": {
-      "heading": "Dulces sueños",
+    "nav": {
+      "brand": "SleepFlow",
+      "badge": "iOS",
+      "logoAlt": "Icono de SleepFlow",
       "items": {
         "0": {
-          "content": "Los sonidos seguros para bebés son salvavidas. La mezcla de chasquido y nana calma a mi recién nacido en minutos —¡por fin dormimos los dos!"
+          "label": "Capturas"
         },
         "1": {
-          "content": "Hago turnos de noche y duermo de día. El mezclador de SleepFlow tapa todo el ruido del día. El generador de lluvia con IA es pura magia."
+          "label": "IA y Mezclador"
         },
         "2": {
-          "content": "Viajo mucho por trabajo. El sonido de cabina y las mezclas ambientales me ayudan a dormir en cada vuelo. Esta app va conmigo a todas partes."
+          "label": "Funciones"
+        },
+        "3": {
+          "label": "Planes"
+        },
+        "4": {
+          "label": "FAQ"
         }
       },
-      "ratingAria": "5 de 5 estrellas",
-      "subtitle": "Sueño real, de personas reales que por fin encontraron su sonido."
+      "download": "Descargar",
+      "downloadNow": "Descargar en App Store",
+      "downloadAria": "Descargar SleepFlow en App Store",
+      "openMenu": "Abrir menú",
+      "closeMenu": "Cerrar menú"
+    },
+    "hero": {
+      "badge": "Sin anuncios · Sin registro · iPhone y iPad",
+      "titleLine1": "Una frase.",
+      "titleLine2": "Tu noche en calma.",
+      "subtitle": "Describe el ambiente que imaginas para que la IA genere un bucle sin cortes, o combina más de 20 sonidos de lluvia, ventilador y ruido blanco al instante—sin anuncios ni cuenta.",
+      "ctaDownload": "Descargar gratis en App Store",
+      "ctaDownloadAria": "Descargar SleepFlow gratis en App Store",
+      "ctaScreenshots": "Ver capturas",
+      "ctaScreenshotsAria": "Ir a las capturas de SleepFlow",
+      "trust1": "Cero anuncios · Sin registro",
+      "trust2": "20+ sonidos sin conexión",
+      "trust3": "Bucles continuos de 3 capas",
+      "previewTabs": {
+        "mixer": "Mezclador",
+        "ai": "Audio IA",
+        "sounds": "Sonidos"
+      },
+      "previewAria": "Cambiar vista previa de pantalla de SleepFlow"
+    },
+    "screenshots": {
+      "eyebrow": "Dentro de SleepFlow v1.0.1",
+      "heading": "Tranquilo desde el primer toque hasta la pantalla bloqueada",
+      "subtitle": "Sin ventanas emergentes ni registros forzados: solo una interfaz oscura diseñada para la noche.",
+      "prevAria": "Captura anterior",
+      "nextAria": "Siguiente captura",
+      "zoomAria": "Ver captura en tamaño completo",
+      "zoomLabel": "Ampliar",
+      "closeLightboxAria": "Cerrar visor de capturas",
+      "items": {
+        "0": {
+          "tab": "Paisajes IA",
+          "title": "Una frase. Sonidos nocturnos creados por IA.",
+          "desc": "Describe lluvia sobre una tienda, chimenea bajo nieve o tren nocturno—o prueba los nuevos preajustes de v1.0.1."
+        },
+        "1": {
+          "tab": "Biblioteca",
+          "title": "Sonidos puros. Pulsa reproducir y descansa.",
+          "desc": "21 sonidos en 6 categorías (Ruido, Naturaleza, Interior, Viaje, Bebé y Música), listos sin conexión ni anuncios."
+        },
+        "2": {
+          "tab": "Mezclador 3x",
+          "title": "Combina hasta 3 capas en bucle continuo.",
+          "desc": "Mezcla tus pistas de IA con lluvia suave, chimenea o ruido marrón usando controles independientes sin cortes."
+        },
+        "3": {
+          "tab": "Temporizador",
+          "title": "Atenuación suave para apagar sin sobresaltos.",
+          "desc": "Elige la duración exacta y activa el desvanecimiento progresivo antes de detener la reproducción."
+        },
+        "4": {
+          "tab": "Mis mezclas",
+          "title": "Guarda tus mezclas y reproduce toda la noche.",
+          "desc": "Accede en un toque a tus rutinas de descanso, enfoque o bebé con reproducción estable en pantalla bloqueada."
+        }
+      }
     },
     "aiDemo": {
-      "badge": "Generación de sonido con IA",
-      "heading": "Descríbelo. Escúchalo.",
-      "subtitle": "Escribe cualquier sonido que imagines — 'lluvia suave sobre un techo de metal', 'una fogata crepitando', 'un gato ronroneando' — y la IA de SleepFlow lo hace realidad como una pista ambiental personalizada, solo para ti.",
-      "promptLabel": "Describe tu sonido",
-      "promptPlaceholder": "p. ej. lluvia suave sobre un techo de metal",
-      "promptValue": "Lluvia suave sobre un techo de metal, suave y constante",
-      "generatingLabel": "Generando tu paisaje sonoro",
-      "resultLabel": "Tu sonido personalizado",
-      "note": "SleepFlow Premium incluye 5 generaciones con IA cada mes."
+      "eyebrow": "Vista previa interactiva",
+      "heading": "Describe una escena. Mézclala con tus favoritos.",
+      "subtitle": "Genera ese ambiente específico que nunca encuentras en bibliotecas genéricas y combínalo en el mezclador de 3 capas.",
+      "promptLabel": "Descripción del sonido",
+      "presetsTitle": "Prueba los preajustes de v1.0.1",
+      "presets": {
+        "0": {
+          "shortTitle": "Lluvia en tienda",
+          "prompt": "Lluvia golpeando el techo de una tienda con un arroyo lejano",
+          "aiTrackName": "IA · Lluvia en tienda",
+          "layer2": "Lluvia suave",
+          "layer3": "Chimenea"
+        },
+        "1": {
+          "shortTitle": "Cabaña en la nieve",
+          "prompt": "Chimenea cálida en una cabaña bajo tormenta de nieve suave",
+          "aiTrackName": "IA · Cabaña nevada",
+          "layer2": "Viento en los árboles",
+          "layer3": "Bucle de piano suave"
+        },
+        "2": {
+          "shortTitle": "Tren nocturno",
+          "prompt": "Suave rumor de tren nocturno con lluvia ligera en la ventana",
+          "aiTrackName": "IA · Tren nocturno",
+          "layer2": "Lluvia ligera",
+          "layer3": "Ruido marrón"
+        }
+      },
+      "mixerTitle": "Mezclador de 3 capas",
+      "nowPlayingLabel": "Vista previa actual",
+      "layersCount": "3/3",
+      "timerSummary": "30 min · atenuación suave de 5 min",
+      "interactiveHint": "Pulsa un preajuste o mueve los deslizadores",
+      "quotaNote": "SleepFlow Premium incluye 5 generaciones de paisajes sonoros con IA al mes. Cada pista se guarda en tu biblioteca y puede mezclarse con cualquier sonido integrado."
+    },
+    "features": {
+      "eyebrow": "Todo lo esencial, sin distracciones",
+      "heading": "Diseñado para noches tranquilas y enfoque profundo",
+      "subtitle": "Un motor de audio nativo para iOS centrado en bucles fluidos, calma visual y cero interrupciones.",
+      "items": {
+        "0": {
+          "title": "Paisajes sonoros IA en una frase",
+          "description": "Convierte cualquier descripción breve en un bucle ambiental personalizado listo para tu rutina nocturna."
+        },
+        "1": {
+          "title": "Mezclador continuo de 3 capas",
+          "description": "Combina hasta 3 sonidos a la vez—incluidas pistas de IA—con fundido continuo sin saltos y volumen independiente."
+        },
+        "2": {
+          "title": "Temporizador con atenuación suave",
+          "description": "Define horas y minutos y deja que el volumen baje gradualmente para no interrumpir tu descanso."
+        },
+        "3": {
+          "title": "Mezclas guardadas y pantalla bloqueada",
+          "description": "Guarda combinaciones para dormir, estudiar o viajar y mantén el audio activo en segundo plano toda la noche."
+        },
+        "4": {
+          "title": "Sonidos suaves para bebés",
+          "description": "Incluye shhh suave, canción de cuna sencilla, ruido rosa, ruido marrón y lluvia ligera para calmar a los pequeños."
+        },
+        "5": {
+          "title": "Sin anuncios, sin cuenta y sin conexión",
+          "description": "Abre y escucha con un toque, sin banners ni registros obligatorios y con reproducción offline en todos los sonidos integrados."
+        }
+      },
+      "libraryHeading": "21 sonidos integrados seleccionados",
+      "librarySubtitle": "16 sonidos esenciales son gratis para siempre sin conexión; 5 pistas adicionales se desbloquean con Premium.",
+      "proBadge": "Pro",
+      "categories": {
+        "all": "Todo",
+        "noise": "Ruido",
+        "nature": "Naturaleza",
+        "indoor": "Interior",
+        "travel": "Viaje",
+        "baby": "Bebé",
+        "music": "Música"
+      },
+      "sounds": {
+        "white_noise": "Ruido blanco",
+        "pink_noise": "Ruido rosa",
+        "brown_noise": "Ruido marrón",
+        "gentle_rain": "Lluvia suave",
+        "light_rain": "Lluvia ligera",
+        "heavy_rain": "Lluvia intensa",
+        "thunder": "Trueno",
+        "waves": "Olas",
+        "forest": "Bosque",
+        "wind": "Viento",
+        "wind_in_trees": "Viento en los árboles",
+        "birds": "Aves",
+        "crickets": "Grillos",
+        "trickling_stream": "Arroyo suave",
+        "fan_low": "Ventilador bajo",
+        "fire": "Chimenea",
+        "airplane_cabin": "Cabina de avión",
+        "train_distant": "Tren lejano",
+        "hush_shh": "Shhh suave",
+        "lullaby_basic": "Canción de cuna sencilla",
+        "soft_piano_loop": "Bucle de piano suave"
+      }
+    },
+    "pricing": {
+      "eyebrow": "Claro y transparente",
+      "heading": "Empieza gratis esta noche. Mejora solo si quieres más.",
+      "subtitle": "Disfruta de 16 sonidos sin conexión, mezclador de 3 capas, mezclas guardadas y temporizador con atenuación totalmente gratis y sin anuncios.",
+      "free": {
+        "badge": "Gratis siempre",
+        "name": "SleepFlow Gratis",
+        "priceLabel": "$0",
+        "desc": "Todo lo necesario para descansar sin anuncios ni cuenta.",
+        "features": {
+          "0": "16 sonidos offline (ruido blanco/rosa/marrón, lluvia, ventilador, cabina, bebé y más)",
+          "1": "Mezclador continuo completo de 3 capas con controles independientes",
+          "2": "Temporizador personalizado con atenuación suave",
+          "3": "Mezclas guardadas + reproducción en segundo plano y pantalla bloqueada",
+          "4": "Cero anuncios y sin inicio de sesión"
+        },
+        "cta": "Descargar gratis en App Store"
+      },
+      "premium": {
+        "badge": "Mejora opcional",
+        "name": "SleepFlow Premium",
+        "priceLabel": "Planes flexibles",
+        "desc": "Planes semanal, mensual o anual en App Store para desbloquear IA y la biblioteca completa.",
+        "features": {
+          "0": "Todo lo incluido en SleepFlow Gratis",
+          "1": "5 generaciones mensuales de paisajes sonoros con IA",
+          "2": "Combina tus pistas de IA con cualquier sonido integrado",
+          "3": "Desbloquea los 21+ sonidos (Lluvia intensa, Olas, Bosque, Chimenea, Piano suave)",
+          "4": "Inicio de sesión con Apple opcional para sincronizar entre dispositivos"
+        },
+        "cta": "Ver planes en App Store"
+      },
+      "storeNote": "Los precios exactos se muestran en tu moneda local en App Store (semanal, mensual y anual). La facturación se gestiona con tu Apple ID y puedes cancelar en cualquier momento.",
+      "disclaimer": "SleepFlow es una herramienta de relajación y audio ambiental; no ofrece consejo médico ni está destinada a diagnosticar, tratar o curar trastornos del sueño."
+    },
+    "faq": {
+      "eyebrow": "Preguntas frecuentes",
+      "heading": "FAQ",
+      "items": {
+        "0": {
+          "question": "¿Necesito crear una cuenta o ver anuncios?",
+          "answer": "No. SleepFlow no tiene anuncios ni exige registro: ábrela y reproduce al instante. Iniciar sesión con Apple es totalmente opcional para sincronizar Premium entre dispositivos."
+        },
+        "1": {
+          "question": "¿Qué incluye la versión gratis frente a Premium?",
+          "answer": "La versión gratuita incluye 16 sonidos sin conexión, el mezclador completo de 3 capas, mezclas guardadas, temporizador con atenuación y reproducción en segundo plano. Premium añade los 5 sonidos Pro restantes y 5 generaciones de audio IA al mes."
+        },
+        "2": {
+          "question": "¿Cómo funciona la generación de paisajes sonoros con IA?",
+          "answer": "Describe el ambiente en hasta 100 caracteres o elige un preajuste integrado. SleepFlow crea un bucle continuo guardado en tu biblioteca de IA que puedes mezclar junto con los sonidos integrados."
+        },
+        "3": {
+          "question": "¿Cuántos sonidos puedo mezclar a la vez? ¿Se notan cortes en el bucle?",
+          "answer": "Puedes combinar hasta 3 capas a la vez—mezclando pistas de IA y sonidos integrados—con volumen individual y fundido continuo para evitar cortes bruscos."
+        },
+        "4": {
+          "question": "¿Sigue sonando con la pantalla bloqueada o sin internet?",
+          "answer": "Sí. Todos los sonidos integrados funcionan sin conexión y continúan reproduciéndose con la pantalla bloqueada. Si activas el temporizador con atenuación, el volumen bajará suavemente antes de detenerse."
+        },
+        "5": {
+          "question": "¿Cómo gestiono o cancelo mi suscripción?",
+          "answer": "Todas las suscripciones se gestionan desde tu Apple ID en Ajustes de iOS → Cuenta de Apple → Suscripciones, donde puedes cambiar de plan o cancelar al menos 24 horas antes de la renovación."
+        }
+      }
+    },
+    "download": {
+      "badge": "Gratis en App Store",
+      "heading": "¿Listo para una noche más tranquila?",
+      "subtitle": "Sin anuncios ni registro. Abre SleepFlow y crea tu ambiente ideal en un toque.",
+      "cta": "Descargar en App Store",
+      "ctaAria": "Descargar SleepFlow en App Store",
+      "requirements": "Requiere iOS 17.6 o posterior · iPhone y iPad · Descarga gratuita"
+    },
+    "footer": {
+      "brand": "SleepFlow",
+      "logoAlt": "Icono de SleepFlow",
+      "tagline": "Paisajes sonoros con IA y mezclador de ruido blanco de 3 capas para iOS.",
+      "downloadLink": "App Store",
+      "supportLink": "Soporte",
+      "privacyLink": "Política de Privacidad",
+      "termsLink": "Términos de Servicio",
+      "copyright": "© {year} SleepFlow. Creado por <link>TinyKit</link>."
     }
   },
   "StructuredData": {

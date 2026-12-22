@@ -721,163 +721,295 @@
     "twitterTitle": "TinyKit - 미니멀하고 실용적인 앱 제작"
   },
   "SleepFlow": {
+    "meta": {
+      "title": "SleepFlow — AI 수면 사운드·백색소음 & 3레이어 믹서 (iOS)",
+      "description": "한 문장으로 나만의 AI 수면 사운드스케이프를 만들고, 20개 이상의 빗소리·선풍기·브라운 노이즈를 최대 3레이어로 끊김 없이 믹스하세요. 광고 없음·로그인 불필요·부드러운 페이드아웃 타이머.",
+      "ogTitle": "SleepFlow — AI 수면 사운드 & 백색소음 믹서",
+      "ogDescription": "한 문장으로 AI 맞춤 수면 사운드 생성, 20+ 오프라인 자연음과 3레이어 심리스 믹싱. 광고 없음, 로그인 불필요.",
+      "ogImageAlt": "SleepFlow 달빛 텐트와 부드러운 음파 일러스트",
+      "twitterTitle": "SleepFlow — AI 수면 사운드 & 3레이어 백색소음 믹서",
+      "twitterDescription": "한 문장으로 AI 수면 사운드스케이프 생성. 광고 없음, 로그인 불필요, 3레이어 심리스 믹서.",
+      "applicationName": "SleepFlow",
+      "productType": "수면 & 앰비언트 사운드 앱",
+      "targetAudience": "편안한 취침, 집중·공부, 여행 중 휴식, 아기 수면 진정을 위해 깔끔한 백색소음을 찾는 사용자",
+      "keyFeatures": "AI 사운드스케이프 생성, 3레이어 심리스 믹서, 20+ 오프라인 사운드, 페이드아웃 수면 타이머, 믹스 저장, 잠금 화면 재생, 광고 없음, 로그인 불필요",
+      "useCases": "취침 전 휴식, 주변 소음 차단, 집중 및 공부, 여행 수면, 아기 진정",
+      "jsonLdDescription": "SleepFlow는 광고와 강제 로그인 없이 바로 재생하는 iOS용 AI 수면 사운드 및 백색소음 믹서입니다. 한 문장으로 끊김 없는 AI 루프를 생성하고 최대 3개 사운드를 자유롭게 레이어링하세요."
+    },
     "breadcrumb": {
       "home": "홈",
       "product": "SleepFlow"
     },
-    "download": {
-      "badge": "무료 다운로드",
-      "cta": "App Store에서 다운로드",
-      "ctaAria": "App Store에서 SleepFlow 다운로드",
-      "heading": "더 나은 수면, 준비되셨나요?",
-      "subtitle": "SleepFlow로 더 깊이 자는 수천 명과 함께하세요. iOS에서 무료로 다운로드하고 오늘 밤 푹 주무세요."
-    },
-    "faq": {
-      "items": {
-        "0": {
-          "answer": "SleepFlow는 수면을 위한 백색소음과 환경 사운드 앱입니다. 비, 바람, 파도 등 여러 소리를 믹스하고, 수면 타이머를 설정하고, 텍스트 설명으로 AI가 맞춤 소리를 생성합니다. 더 빨리 잠들고 더 깊이 자도록 설계되었습니다.",
-          "question": "SleepFlow란 무엇인가요?"
-        },
-        "1": {
-          "answer": "사운드 라이브러리를 탐색하고, 탭하여 믹스에 소리를 추가하고, 각 레이어의 볼륨을 조절한 뒤 재생을 누르기만 하면 됩니다. 여러 소리를 겹쳐 완벽한 수면 환경을 만들 수 있어요.",
-          "question": "SleepFlow는 어떻게 사용하나요?"
-        },
-        "2": {
-          "answer": "네! AI 사운드 생성 기능으로 '양철 지붕 위의 부드러운 비'나 '딱딱 거리는 모닥불'처럼 어떤 소리든 글로 설명하면 나만의 환경 사운드 트랙을 만들어 줍니다. 구독자는 매월 5회 AI 생성을 받습니다.",
-          "question": "AI로 나만의 소리를 만들 수 있나요?"
-        },
-        "3": {
-          "answer": "SleepFlow는 무료로 다운로드할 수 있으며 풍부한 사운드 라이브러리, 믹서, 수면 타이머, 백그라운드 재생을 포함합니다. SleepFlow 프리미엄(주간, 월간 또는 연간)은 전체 프리미엄 사운드 라이브러리와 AI 사운드 생성을 잠금 해제합니다.",
-          "question": "SleepFlow는 무료인가요?"
-        },
-        "4": {
-          "answer": "네. SleepFlow는 백그라운드에서 실행되며 화면이 잠겨 있어도 계속 재생되어 소리가 밤새 이어집니다. 잠들 때 소리가 서서히 줄어드는 페이드 타이머도 설정할 수 있어요.",
-          "question": "화면이 잠겨도 SleepFlow가 계속 재생되나요?"
-        }
-      }
-    },
-    "features": {
-      "heading": "더 깊은 수면을 위해 설계",
-      "items": {
-        "0": {
-          "description": "여러 소리를 동시에 겹치고 각각의 볼륨을 세밀하게 조절하세요. 비와 백색소음, 파도와 바람, 또는 잠드는 데 도움되는 어떤 조합이든.",
-          "title": "사운드 믹서"
-        },
-        "1": {
-          "description": "글로 어떤 소리든 묘사하면 AI가 나만의 환경 사운드 트랙을 생성합니다. 무한하고 개인화된 수면 사운드스케이프.",
-          "title": "AI 사운드 생성"
-        },
-        "2": {
-          "description": "수면 타이머를 설정해 잠들 때 소리가 부드럽게 페이드아웃되게 하세요. 미리 정해진 시간을 선택하거나 직접 설정할 수 있습니다.",
-          "title": "수면 타이머 & 페이드"
-        },
-        "3": {
-          "description": "엄선된 아기 안전 소리 —쉬는 소리부터 자장가까지— 가 작은 아이가 진정하고 평안히 자도록 도와줍니다.",
-          "title": "아기 안전 소리"
-        },
-        "4": {
-          "description": "소리는 백그라운드와 잠긴 화면에서도 계속 재생되어 수면이 결코 방해받지 않습니다.",
-          "title": "백그라운드 재생"
-        },
-        "5": {
-          "description": "SleepFlow 프리미엄 구독으로 전체 프리미엄 사운드 라이브러리 —폭우, 바다 파도, 타오르는 모닥불 등— 을 잠금 해제하세요.",
-          "title": "프리미엄 사운드 라이브러리"
-        }
-      },
-      "subtitle": "휴식하고 긴장을 풀며 잠드는 데 필요한 모든 것"
-    },
-    "footer": {
-      "backHome": "SleepFlow로 돌아가기",
-      "brand": "SleepFlow",
-      "copyright": "© {year} SleepFlow. <link>TinyKit</link>에서 ❤️로 제작.",
-      "downloadLink": "다운로드",
-      "featuresLink": "기능",
-      "privacyLink": "개인정보 처리방침",
-      "supportLink": "지원",
-      "termsLink": "서비스 약관"
-    },
-    "hero": {
-      "badge": "백색소음 & 환경 사운드",
-      "ctaDownload": "지금 다운로드",
-      "ctaDownloadAria": "App Store에서 SleepFlow 다운로드",
-      "mixLayersLabel": "사운드 레이어",
-      "mixLayersValue": "무제한",
-      "mixName": "비 + 바람",
-      "playing": "재생 중",
-      "sleptBetterLabel": "더 잘 잤어요",
-      "sleptBetterValue": "92%",
-      "subtitle": "백색소음, 비, 환경 사운드의 부드러운 라이브러리로 깊은 수면에 빠져보세요 —더불어 AI가 나만을 위해 만든 사운드스케이프까지.",
-      "titleLine1": "오늘 밤",
-      "titleLine2": "더 빨리 잠들세요."
-    },
-    "meta": {
-      "applicationName": "SleepFlow",
-      "description": "SleepFlow는 더 나은 수면을 위한 백색소음 & 환경 사운드 앱입니다. 비, 자연 소리, 백색소음을 믹스하고 AI로 맞춤 사운드스케이프를 생성하며 수면 타이머로 잠드세요. iOS 무료 다운로드.",
-      "jsonLdDescription": "SleepFlow는 더 나은 수면을 위한 백색소음 & 환경 사운드 앱입니다. 비, 자연 소리, 백색소음을 믹스하고 AI로 맞춤 사운드스케이프를 생성하며 수면 타이머로 잠드세요. iOS 무료 다운로드.",
-      "jsonLdFeatureList": {
-        "0": "다중 레이어 사운드 믹서",
-        "1": "AI가 생성한 맞춤 소리",
-        "2": "페이드아웃 수면 타이머",
-        "3": "아기 안전 사운드 라이브러리",
-        "4": "백그라운드 & 잠금 화면 재생",
-        "5": "프리미엄 환경 사운드 컬렉션"
-      },
-      "keyFeatures": "사운드 믹서, AI 사운드 생성, 수면 타이머 & 페이드, 아기 안전 소리, 백그라운드 재생, 프리미엄 라이브러리",
-      "ogDescription": "백색소음, 비, 환경 사운드로 깊은 수면에 빠져보세요 —더불어 AI가 나만을 위해 만든 사운드스케이프까지.",
-      "ogTitle": "SleepFlow — 더 나은 수면을 위한 백색소음 & 환경 사운드",
-      "productType": "수면 & 웰니스 앱",
-      "targetAudience": "잠들기 어렵거나 부드러운 환경 사운드로 휴식하고 싶은 모든 분",
-      "title": "SleepFlow — 수면을 위한 백색소음 & 환경 사운드",
-      "twitterDescription": "백색소음, 비, 환경 사운드를 믹스하거나 AI로 직접 만드세요. 오늘 밤 더 빨리 잠드세요.",
-      "twitterTitle": "SleepFlow — 더 나은 수면을 위한 백색소음 & 환경 사운드",
-      "useCases": "더 빨리 잠들기, 소음 차단, 휴식 & 릴랙스, 아기 달래기, 집중 & 학습"
+    "page": {
+      "skipToContent": "본문으로 건너뛰기"
     },
     "nav": {
       "brand": "SleepFlow",
-      "closeMenu": "메뉴 닫기",
-      "download": "다운로드",
-      "downloadAria": "App Store에서 SleepFlow 다운로드",
-      "downloadNow": "지금 다운로드",
+      "badge": "iOS",
+      "logoAlt": "SleepFlow 앱 아이콘",
       "items": {
         "0": {
-          "label": "AI 매직"
+          "label": "스크린샷"
         },
         "1": {
-          "label": "기능"
-        }
-      },
-      "logoAlt": "SleepFlow 로고",
-      "openMenu": "메뉴 열기"
-    },
-    "page": {
-      "skipToContent": "주요 콘텐츠로 건너뛰기"
-    },
-    "testimonials": {
-      "heading": "달콤한 꿈",
-      "items": {
-        "0": {
-          "content": "아기 안전 소리가 구세주예요. 쉬는 소리와 자장가 믹스가 몇 분 만에 신생아를 진정시켜요 —드디어 둘 다 잠들었어요!"
-        },
-        "1": {
-          "content": "야간 교대근무를 해서 낮에 자요. SleepFlow 믹서가 낮의 모든 소음을 덮어줘요. AI 비 생성기는 마법 그 자체예요."
+          "label": "AI & 믹서"
         },
         "2": {
-          "content": "출장을 많이 가요. 기내 소리와 환경 믹스가 매 비행에서 잠들게 해줘요. 이 앱은 어딜 가든 함께해요."
+          "label": "기능"
+        },
+        "3": {
+          "label": "요금"
+        },
+        "4": {
+          "label": "FAQ"
         }
       },
-      "ratingAria": "5점 만점에 5점",
-      "subtitle": "비로소 자신만의 소리를 찾은 사람들의 진짜 수면 이야기."
+      "download": "다운로드",
+      "downloadNow": "App Store에서 다운로드",
+      "downloadAria": "App Store에서 SleepFlow 다운로드",
+      "openMenu": "메뉴 열기",
+      "closeMenu": "메뉴 닫기"
+    },
+    "hero": {
+      "badge": "광고 없음 · 로그인 불필요 · iPhone & iPad",
+      "titleLine1": "한 문장으로 만드는",
+      "titleLine2": "나만의 AI 수면 사운드.",
+      "subtitle": "머릿속 장면을 문장으로 적으면 AI가 끊김 없는 루프를 만들어 드립니다. 20개 이상의 빗소리·선풍기·백색소음과 3레이어 믹싱까지, 광고와 로그인 없이 바로 시작하세요.",
+      "ctaDownload": "App Store에서 무료 다운로드",
+      "ctaDownloadAria": "App Store에서 SleepFlow 무료 다운로드",
+      "ctaScreenshots": "스크린샷 보기",
+      "ctaScreenshotsAria": "SleepFlow 앱 스크린샷으로 이동",
+      "trust1": "광고 제로 · 회원가입 불필요",
+      "trust2": "20+ 오프라인 내장 사운드",
+      "trust3": "3레이어 끊김 없는 루프",
+      "previewTabs": {
+        "mixer": "3층 믹서",
+        "ai": "AI 소리",
+        "sounds": "사운드"
+      },
+      "previewAria": "SleepFlow 앱 화면 미리보기 전환"
+    },
+    "screenshots": {
+      "eyebrow": "SleepFlow v1.0.1 미리보기",
+      "heading": "첫 탭부터 잠금 화면까지 방해 없는 고요함",
+      "subtitle": "팝업 광고나 강제 가입 없이 밤에 눈이 편안한 다크 인터페이스로 설계했습니다.",
+      "prevAria": "이전 스크린샷",
+      "nextAria": "다음 스크린샷",
+      "zoomAria": "스크린샷 크게 보기",
+      "zoomLabel": "확대",
+      "closeLightboxAria": "스크린샷 확대 닫기",
+      "items": {
+        "0": {
+          "tab": "AI 사운드",
+          "title": "한 문장으로 완성하는 AI 맞춤 수면 사운드",
+          "desc": "캠핑 텐트 빗소리, 눈보라 속 벽난로, 심야 침대열차 등 v1.0.1 프리셋이나 직접 입력한 문장으로 즉시 생성하세요."
+        },
+        "1": {
+          "tab": "사운드 라이브러리",
+          "title": "순수한 백색소음 라이브러리, 열자마자 재생",
+          "desc": "노이즈·자연·실내·여행·아기·음악 6개 카테고리 21종 사운드를 오프라인으로 광고 없이 바로 듣습니다."
+        },
+        "2": {
+          "tab": "3레이어 믹서",
+          "title": "AI 사운드까지 최대 3레이어 심리스 믹싱",
+          "desc": "AI 사운드스케이프와 빗소리·벽난로 등을 최대 3개까지 겹쳐 독립 슬라이더로 정밀하게 조절합니다."
+        },
+        "3": {
+          "tab": "페이드 타이머",
+          "title": "부드러운 페이드아웃으로 자연스럽게 종료",
+          "desc": "원하는 시간과 페이드 길이를 설정하면 소리가 서서히 줄어들어 얕은 잠을 깨우지 않습니다."
+        },
+        "4": {
+          "tab": "내 믹스 저장",
+          "title": "나만의 조합을 저장하고 밤새 안정 재생",
+          "desc": "수면·집중·아기 진정 조합을 원탭으로 불러오고 잠금 화면과 백그라운드에서도 끊김 없이 유지합니다."
+        }
+      }
     },
     "aiDemo": {
-      "badge": "AI 사운드 생성",
-      "heading": "설명하세요. 들어보세요.",
-      "subtitle": "상상할 수 있는 어떤 소리든 입력하세요 — '함석 지붕 위의 잔잔한 빗소리', '딱딱거리는 캠프파이어', '그르렁거리는 고양이' — SleepFlow의 AI가 당신만을 위한 맞춤 환경 사운드 트랙으로 만들어 줍니다.",
-      "promptLabel": "원하는 소리를 설명하세요",
-      "promptPlaceholder": "예: 함석 지붕 위의 잔잔한 빗소리",
-      "promptValue": "함석 지붕 위의 잔잔한 빗소리, 부드럽고 고르게",
-      "generatingLabel": "사운드스케이프 생성 중",
-      "resultLabel": "당신만의 맞춤 사운드",
-      "note": "SleepFlow 프리미엄에는 매월 5회의 AI 생성이 포함됩니다."
+      "eyebrow": "인터랙티브 스튜디오 미리보기",
+      "heading": "장면을 말하고, 좋아하는 소리와 겹치세요.",
+      "subtitle": "일반 라이브러리에 없는 기억 속 풍경을 AI로 생성해 최대 3개 트랙으로 균형 있게 조합할 수 있습니다.",
+      "promptLabel": "사운드 설명",
+      "presetsTitle": "v1.0.1 기본 프리셋 체험하기",
+      "presets": {
+        "0": {
+          "shortTitle": "캠핑 텐트 빗소리",
+          "prompt": "캠핑 텐트 지붕을 두드리는 빗소리와 멀리서 들리는 시냇물",
+          "aiTrackName": "AI · 텐트 빗소리",
+          "layer2": "부드러운 비",
+          "layer3": "벽난로"
+        },
+        "1": {
+          "shortTitle": "눈보라 통나무집",
+          "prompt": "눈보라 치는 밤 따뜻한 통나무집, 잔잔한 벽난로 소리",
+          "aiTrackName": "AI · 눈밤 벽난로",
+          "layer2": "나무 사이 바람",
+          "layer3": "부드러운 피아노 루프"
+        },
+        "2": {
+          "shortTitle": "심야 침대열차",
+          "prompt": "심야 침대열차의 잔잔한 진동음과 창밖의 가벼운 비",
+          "aiTrackName": "AI · 심야 열차",
+          "layer2": "가벼운 비",
+          "layer3": "브라운 노이즈"
+        }
+      },
+      "mixerTitle": "3레이어 믹서",
+      "nowPlayingLabel": "현재 재생 미리보기",
+      "layersCount": "3/3",
+      "timerSummary": "30분 타이머 · 5분 부드러운 페이드아웃",
+      "interactiveHint": "프리셋을 누르거나 슬라이더를 움직여 보세요",
+      "quotaNote": "SleepFlow 프리미엄은 매월 5회의 AI 맞춤 사운드 생성을 포함하며, 생성된 트랙은 라이브러리에 저장되어 내장 사운드와 함께 믹스할 수 있습니다."
+    },
+    "features": {
+      "eyebrow": "필요한 것만 담고 방해 요소는 비웠습니다",
+      "heading": "깊은 휴식과 집중을 위한 설계",
+      "subtitle": "끊김 없는 루프와 고요한 인터페이스에 집중한 가벼운 네이티브 iOS 오디오 엔진.",
+      "items": {
+        "0": {
+          "title": "한 문장 AI 사운드스케이프",
+          "description": "최대 100자의 문장으로 캠핑 텐트 빗소리나 심야 열차 같은 나만의 심리스 환경음을 생성합니다."
+        },
+        "1": {
+          "title": "3레이어 심리스 믹서",
+          "description": "AI 트랙과 내장 사운드를 포함해 최대 3개 사운드를 동시에 조합하고 개별 볼륨을 세밀하게 맞춥니다."
+        },
+        "2": {
+          "title": "부드러운 페이드아웃 타이머",
+          "description": "타이머 종료 전 소리가 점진적으로 작아지도록 설정해 갑작스러운 정적으로 잠에서 깨는 일을 줄입니다."
+        },
+        "3": {
+          "title": "내 믹스 저장 & 잠금 화면 재생",
+          "description": "취침·집중·육아용 조합을 저장해 한 번에 재생하며 화면이 꺼져도 백그라운드에서 안정적으로 재생됩니다."
+        },
+        "4": {
+          "title": "아기 친화적 진정 사운드",
+          "description": "부드러운 쉬 소리, 간단한 자장가, 핑크·브라운 노이즈 등 아기 수면 루틴에 어울리는 소리를 담았습니다."
+        },
+        "5": {
+          "title": "광고 제로 · 무로그인 · 오프라인 재생",
+          "description": "광고 배너나 필수 로그인 없이 바로 재생하며, 모든 내장 사운드는 오프라인에서도 작동합니다."
+        }
+      },
+      "libraryHeading": "21종 내장 엄선 사운드",
+      "librarySubtitle": "핵심 16종은 오프라인에서 평생 무료, 추가 5종은 프리미엄에서 잠금 해제됩니다.",
+      "proBadge": "Pro",
+      "categories": {
+        "all": "전체",
+        "noise": "노이즈",
+        "nature": "자연",
+        "indoor": "실내",
+        "travel": "여행",
+        "baby": "아기",
+        "music": "음악"
+      },
+      "sounds": {
+        "white_noise": "화이트 노이즈",
+        "pink_noise": "핑크 노이즈",
+        "brown_noise": "브라운 노이즈",
+        "gentle_rain": "부드러운 비",
+        "light_rain": "가벼운 비",
+        "heavy_rain": "강한 비",
+        "thunder": "천둥",
+        "waves": "파도",
+        "forest": "숲",
+        "wind": "바람",
+        "wind_in_trees": "나무 사이 바람",
+        "birds": "새소리",
+        "crickets": "귀뚜라미",
+        "trickling_stream": "졸졸 흐르는 시냇물",
+        "fan_low": "낮은 팬",
+        "fire": "벽난로",
+        "airplane_cabin": "비행기 객실",
+        "train_distant": "먼 기차",
+        "hush_shh": "부드러운 쉬 소리",
+        "lullaby_basic": "간단한 자장가",
+        "soft_piano_loop": "부드러운 피아노 루프"
+      }
+    },
+    "pricing": {
+      "eyebrow": "투명한 구성",
+      "heading": "무료로 시작하고, 필요할 때만 업그레이드하세요.",
+      "subtitle": "16종 오프라인 사운드, 3레이어 믹서, 믹스 저장, 페이드아웃 타이머를 광고 없이 무료로 이용할 수 있습니다.",
+      "free": {
+        "badge": "평생 무료",
+        "name": "SleepFlow 무료",
+        "priceLabel": "₩0",
+        "desc": "계정 생성과 광고 없이 매일 밤 바로 쓰는 핵심 사운드 믹서.",
+        "features": {
+          "0": "16종 오프라인 사운드 (화이트/핑크/브라운 노이즈, 빗소리, 선풍기, 아기 쉬 소리 등)",
+          "1": "독립 슬라이더를 지원하는 3레이어 심리스 믹서",
+          "2": "맞춤 수면 타이머 & 부드러운 페이드아웃",
+          "3": "내 믹스 저장 + 백그라운드 및 잠금 화면 재생",
+          "4": "광고 없음 · 로그인 불필요"
+        },
+        "cta": "App Store에서 무료 다운로드"
+      },
+      "premium": {
+        "badge": "선택 업그레이드",
+        "name": "SleepFlow 프리미엄",
+        "priceLabel": "주간 · 월간 · 연간 플랜",
+        "desc": "매월 AI 맞춤 사운드 생성과 전체 사운드 라이브러리를 잠금 해제합니다.",
+        "features": {
+          "0": "SleepFlow 무료 버전의 모든 기능 포함",
+          "1": "매월 5회 AI 맞춤 사운드스케이프 생성",
+          "2": "AI 사운드를 모든 내장 사운드와 3레이어 믹싱",
+          "3": "21종+ 전체 내장 사운드 해제 (강한 비, 파도, 숲, 벽난로, 부드러운 피아노)",
+          "4": "원할 때만 Apple 로그인으로 기기 간 동기화"
+        },
+        "cta": "App Store에서 플랜 보기"
+      },
+      "storeNote": "정확한 요금은 App Store에서 현지 통화로 표시됩니다(주간·월간·연간 옵션). 결제는 Apple ID로 안전하게 처리되며 App Store 계정 설정에서 언제든 변경하거나 취소할 수 있습니다.",
+      "disclaimer": "SleepFlow는 휴식과 환경음 보조 앱이며 의학적 조언을 제공하지 않고 수면 장애의 진단·치료·개선을 목적으로 하지 않습니다."
+    },
+    "faq": {
+      "eyebrow": "자주 묻는 질문",
+      "heading": "FAQ",
+      "items": {
+        "0": {
+          "question": "회원가입을 하거나 광고를 봐야 하나요?",
+          "answer": "아니요. SleepFlow는 광고가 전혀 없으며 로그인도 필요 없습니다. 앱을 열고 바로 재생할 수 있고, Apple 로그인은 여러 기기에서 프리미엄을 동기화하고 싶을 때만 선택할 수 있습니다."
+        },
+        "1": {
+          "question": "무료 버전과 프리미엄의 차이는 무엇인가요?",
+          "answer": "무료 버전에서 16종의 오프라인 내장 사운드, 3레이어 믹서, 믹스 저장, 페이드아웃 타이머, 백그라운드 재생을 모두 사용할 수 있습니다. 프리미엄은 추가 5종의 Pro 사운드와 매월 5회의 AI 사운드 생성을 제공합니다."
+        },
+        "2": {
+          "question": "AI 사운드스케이프는 어떻게 작동하나요?",
+          "answer": "100자 이내로 원하는 장면을 적거나 기본 프리셋을 선택하면 AI가 끊김 없이 반복되는 전용 트랙을 만들어 AI 라이브러리에 저장합니다. 생성된 소리는 내장 사운드와 함께 믹싱할 수 있습니다."
+        },
+        "3": {
+          "question": "최대 몇 개의 소리를 섞을 수 있나요? 루프 끊김은 없나요?",
+          "answer": "내장 사운드와 AI 트랙을 합쳐 최대 3개 레이어를 동시에 믹스하고 각 볼륨을 조절할 수 있습니다. 부드러운 크로스페이드 루핑을 적용해 밤새 자연스럽게 이어집니다."
+        },
+        "4": {
+          "question": "화면이 꺼져 있거나 오프라인 상태에서도 재생되나요?",
+          "answer": "네. 모든 내장 사운드는 인터넷 없이 오프라인으로 재생되며 잠금 화면과 백그라운드에서도 안정적으로 유지됩니다. 페이드아웃 타이머를 켜면 잠든 뒤 조용히 꺼집니다."
+        },
+        "5": {
+          "question": "구독 관리나 취소는 어떻게 하나요?",
+          "answer": "모든 구독은 Apple ID를 통해 관리됩니다. iOS 설정 → Apple 계정 → 구독에서 갱신 최소 24시간 전 언제든 플랜을 변경하거나 취소할 수 있습니다."
+        }
+      }
+    },
+    "download": {
+      "badge": "App Store 무료 다운로드",
+      "heading": "오늘 밤, 더 고요한 휴식을 시작하세요.",
+      "subtitle": "광고 없이, 로그인 없이 한 번의 탭으로 나만의 밤 소리를 켜보세요.",
+      "cta": "App Store에서 다운로드",
+      "ctaAria": "App Store에서 SleepFlow 다운로드",
+      "requirements": "iOS 17.6 이상 필요 · iPhone & iPad 지원 · 무료 다운로드"
+    },
+    "footer": {
+      "brand": "SleepFlow",
+      "logoAlt": "SleepFlow 앱 아이콘",
+      "tagline": "고요하고 깔끔한 iOS용 AI 수면 사운드 & 3레이어 백색소음 믹서.",
+      "downloadLink": "App Store",
+      "supportLink": "지원",
+      "privacyLink": "개인정보 처리방침",
+      "termsLink": "이용약관",
+      "copyright": "© {year} SleepFlow. <link>TinyKit</link> 제작."
     }
   },
   "StructuredData": {

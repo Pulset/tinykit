@@ -1,10 +1,103 @@
 /*
- * SleepFlow night-theme animations.
+ * Scoped visual system & night-theme motion for the SleepFlow v1.0.1 landing page.
+ * Aesthetic: Quiet Night Observatory (derived directly from iOS Theme.swift tokens).
  *
- * Loaded only on /sleepflow routes (imported by the SleepFlow layout), so the
- * keyframes below don't ship with the rest of the site. All classes are
- * `sf-` prefixed to avoid clashing with global utilities.
+ * All classes are `sf-` prefixed to avoid colliding with global utilities.
  */
+
+.sf-page {
+  --sf-bg: #0a0b14;
+  --sf-bg-surface: #14172a;
+  --sf-bg-elevated: #1a1e35;
+  --sf-border: rgba(255, 255, 255, 0.09);
+  --sf-border-strong: rgba(151, 163, 255, 0.28);
+  --sf-ink: #e7e9f5;
+  --sf-ink-muted: #b3b8d4;
+  --sf-ink-subtle: #6f7498;
+  --sf-accent: #97a3ff;
+  --sf-accent-deep: #6b78e8;
+  --sf-accent-bright: #bcc4ff;
+  --sf-lantern: #ffd29a;
+
+  background-color: var(--sf-bg);
+  color: var(--sf-ink);
+  font-family:
+    var(--font-sf-sans),
+    -apple-system,
+    BlinkMacSystemFont,
+    'PingFang SC',
+    'Hiragino Sans',
+    'Apple SD Gothic Neo',
+    sans-serif;
+}
+
+.sf-display {
+  font-family:
+    var(--font-sf-sans),
+    -apple-system,
+    BlinkMacSystemFont,
+    'PingFang SC',
+    'Hiragino Sans',
+    'Apple SD Gothic Neo',
+    sans-serif;
+  letter-spacing: -0.025em;
+}
+
+/* Deep midnight elevation for phone mockups and cards */
+.sf-phone-shadow {
+  box-shadow:
+    0 2px 10px rgba(0, 0, 0, 0.45),
+    0 24px 60px -16px rgba(0, 0, 0, 0.72),
+    0 0 80px -24px rgba(107, 120, 232, 0.32);
+}
+
+.sf-card {
+  transition:
+    border-color 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.sf-card:hover {
+  border-color: var(--sf-border-strong);
+  transform: translateY(-2px);
+}
+
+/* Custom midnight range slider matching the iOS mixer UI */
+.sf-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 999px;
+  outline: none;
+  cursor: pointer;
+}
+
+.sf-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: #ffffff;
+  box-shadow:
+    0 1px 4px rgba(0, 0, 0, 0.45),
+    0 0 0 2px rgba(151, 163, 255, 0.35);
+  transition: transform 0.15s ease;
+}
+
+.sf-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+}
+
+.sf-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border: 2px solid rgba(151, 163, 255, 0.35);
+  border-radius: 999px;
+  background: #ffffff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+}
 
 @keyframes sf-twinkle {
   0%,
@@ -12,96 +105,55 @@
     opacity: 0.15;
   }
   50% {
-    opacity: 1;
+    opacity: 0.9;
   }
 }
 .sf-twinkle {
-  animation: sf-twinkle 4s ease-in-out infinite;
+  animation: sf-twinkle 4.5s ease-in-out infinite;
 }
 
 @keyframes sf-wave {
   0%,
   100% {
-    transform: scaleY(0.35);
+    transform: scaleY(0.42);
   }
   50% {
     transform: scaleY(1);
   }
 }
 .sf-wave-bar {
-  animation: sf-wave 1.4s ease-in-out infinite;
+  animation: sf-wave 1.6s ease-in-out infinite;
   transform-origin: bottom;
 }
 
-@keyframes sf-drift {
-  0% {
-    transform: translateY(0px);
-  }
-  50% {
-    transform: translateY(-12px);
-  }
-  100% {
-    transform: translateY(0px);
-  }
-}
-.sf-drift {
-  animation: sf-drift 7s ease-in-out infinite;
-}
-
-/* Prompt caret blink in the AI demo prompt card. */
-@keyframes sf-caret {
-  0%,
-  49% {
-    opacity: 1;
-  }
-  50%,
-  100% {
+@keyframes sf-reveal {
+  from {
     opacity: 0;
+    transform: translateY(10px);
   }
-}
-.sf-caret {
-  animation: sf-caret 1.05s step-end infinite;
-}
-
-/* Typing-indicator dots in the AI demo "generating" affordance. */
-@keyframes sf-dot {
-  0%,
-  60%,
-  100% {
-    opacity: 0.25;
+  to {
+    opacity: 1;
     transform: translateY(0);
   }
-  30% {
-    opacity: 1;
-    transform: translateY(-2px);
-  }
 }
-.sf-dot:nth-child(1) {
-  animation: sf-dot 1.2s ease-in-out infinite;
-}
-.sf-dot:nth-child(2) {
-  animation: sf-dot 1.2s ease-in-out 0.15s infinite;
-}
-.sf-dot:nth-child(3) {
-  animation: sf-dot 1.2s ease-in-out 0.3s infinite;
+.sf-reveal {
+  animation: sf-reveal 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
-/*
- * Reduced motion: the dreamscape must remain calm and complete without motion.
- * Disables every sf-* keyframe plus the global blob/float utilities used here.
- */
+/* Reduced motion: keep the night sky calm and complete without motion. */
 @media (prefers-reduced-motion: reduce) {
   .sf-twinkle,
   .sf-wave-bar,
-  .sf-drift,
-  .sf-caret,
-  .sf-dot {
-    animation: none !important;
-  }
+  .sf-reveal,
   .animate-blob,
   .animate-float,
   .animate-fade-in-up {
     animation: none !important;
+  }
+  .sf-card,
+  .sf-card:hover {
+    transition: none;
+    transform: none;
   }
   *,
   *::before,

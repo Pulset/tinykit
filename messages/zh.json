@@ -721,163 +721,295 @@
     "twitterTitle": "TinyKit - 打造极简实用的应用程序"
   },
   "SleepFlow": {
+    "meta": {
+      "title": "SleepFlow — 一句话 AI 定制助眠声景与纯净白噪音混音器 (iOS)",
+      "description": "一句话让 AI 定制专属无缝循环助眠声景，内置 20+ 精选雨声、风扇、棕噪音与白噪音，支持三轨混音、收藏组合与柔和定时淡出。免登录、零广告，支持 iPhone 与 iPad。",
+      "ogTitle": "SleepFlow — AI 专属助眠声景与纯净白噪音",
+      "ogDescription": "雨打帐篷、深夜卧铺、雪夜壁炉——一句话由 AI 生成无缝循环环境音，与 20+ 精选自然声三轨叠放。免登录、零广告、打开即听。",
+      "ogImageAlt": "SleepFlow 露营帐篷夜景与月光声波氛围图",
+      "twitterTitle": "SleepFlow — AI 白噪音助眠与三轨无缝混音器",
+      "twitterDescription": "一句话定制脑海里的专属助眠声景，免登录无广告、无缝循环三轨混音与柔和定时淡出。",
+      "applicationName": "SleepFlow",
+      "productType": "助眠白噪音与 AI 声景应用",
+      "targetAudience": "希望睡前静心放松、隔绝环境干扰、专注学习办公、旅途休息或轻柔哄睡宝宝的人群",
+      "keyFeatures": "一句话 AI 定制声景, 三轨无缝混音器, 20+ 离线内置声源, 定时柔和淡出, 收藏专属混音, 锁屏后台播放, 免登录, 零广告",
+      "useCases": "睡前放松助眠, 隔绝环境噪音, 深度专注学习, 差旅伴睡, 轻柔哄睡宝宝",
+      "jsonLdDescription": "SleepFlow 是一款轻巧纯净的 iOS AI 助眠声景与白噪音混音器。免登录、无广告，支持一句话由 AI 生成无缝循环专属声景，并与 20+ 精选自然声三轨自由混音、定时柔和淡出。"
+    },
     "breadcrumb": {
       "home": "首页",
       "product": "SleepFlow"
     },
-    "download": {
-      "badge": "免费下载",
-      "cta": "在 App Store 下载",
-      "ctaAria": "在 App Store 下载 SleepFlow",
-      "heading": "准备好拥有更好的睡眠了吗？",
-      "subtitle": "加入数千名用户的行列，用 SleepFlow 睡得更香。iOS 免费下载，今晚就安然入睡。"
-    },
-    "faq": {
-      "items": {
-        "0": {
-          "answer": "SleepFlow 是一款助眠的白噪音与环境音应用。你可以把雨声、风声、海浪声等多种声音混合在一起，设置睡眠定时器，还能用文字描述让 AI 生成专属声音。一切设计都是为了帮你更快入睡、睡得更沉。",
-          "question": "SleepFlow 是什么？"
-        },
-        "1": {
-          "answer": "只需浏览声音库，点击即可将任意声音加入混音，调节每一层的音量，然后按下播放。你可以同时叠加多种声音，打造属于自己的完美睡眠环境。",
-          "question": "SleepFlow 怎么用？"
-        },
-        "2": {
-          "answer": "可以！AI 声音生成功能让你用文字描述任何声音——比如「铁皮屋顶上的细雨」或「噼啪作响的篝火」——它就会为你生成一段专属的环境音。订阅用户每月可生成 5 次。",
-          "question": "我可以用 AI 生成自己的声音吗？"
-        },
-        "3": {
-          "answer": "SleepFlow 免费下载，包含丰富的声音库、混音器、睡眠定时器和后台播放。SleepFlow 高级版（按周、按月或按年订阅）可解锁完整的高级声音库和 AI 声音生成功能。",
-          "question": "SleepFlow 是免费的吗？"
-        },
-        "4": {
-          "answer": "可以。SleepFlow 支持后台运行，即使屏幕锁定也会持续播放，让你的声音整夜相伴。你还可以设置淡出定时器，让声音在你入睡时缓缓减弱。",
-          "question": "锁屏后 SleepFlow 还会继续播放吗？"
-        }
-      }
-    },
-    "features": {
-      "heading": "为深度睡眠而生",
-      "items": {
-        "0": {
-          "description": "同时叠加多种声音，精细调节每一层的音量。让雨声搭配白噪音，海浪搭配风声，或打造任何让你安然入梦的组合。",
-          "title": "声音混音器"
-        },
-        "1": {
-          "description": "用文字描述任何声音，让 AI 为你生成专属的环境音轨。无限的、个性化的助眠声景。",
-          "title": "AI 声音生成"
-        },
-        "2": {
-          "description": "设置睡眠定时器，让声音在你入睡时缓缓淡出。可选择预设时长，也可自定义。",
-          "title": "睡眠定时与淡出"
-        },
-        "3": {
-          "description": "精选的婴儿安全声音——从嘘声到摇篮曲——帮助小宝贝安静下来，安然入睡。",
-          "title": "婴儿安全声音"
-        },
-        "4": {
-          "description": "声音支持后台播放与锁屏持续播放，让你的睡眠永不被打断。",
-          "title": "后台播放"
-        },
-        "5": {
-          "description": "订阅 SleepFlow 高级版，解锁完整的高级声音库——暴雨、海浪、噼啪篝火等等。",
-          "title": "高级声音库"
-        }
-      },
-      "subtitle": "放松、舒缓、安然入睡，你所需要的一切"
-    },
-    "footer": {
-      "backHome": "返回 SleepFlow",
-      "brand": "SleepFlow",
-      "copyright": "© {year} SleepFlow。由 <link>TinyKit</link> 用 ❤️ 打造。",
-      "downloadLink": "下载",
-      "featuresLink": "功能",
-      "privacyLink": "隐私政策",
-      "supportLink": "支持",
-      "termsLink": "服务条款"
-    },
-    "hero": {
-      "badge": "白噪音与环境音",
-      "ctaDownload": "立即下载",
-      "ctaDownloadAria": "在 App Store 下载 SleepFlow",
-      "mixLayersLabel": "声音层数",
-      "mixLayersValue": "无限",
-      "mixName": "雨声 + 风声",
-      "playing": "正在播放",
-      "sleptBetterLabel": "睡得更好",
-      "sleptBetterValue": "92%",
-      "subtitle": "用丰富的白噪音、雨声与环境音沉入深眠——还有 AI 专为你生成的助眠声景。",
-      "titleLine1": "今夜",
-      "titleLine2": "更快入眠。"
-    },
-    "meta": {
-      "applicationName": "SleepFlow",
-      "description": "SleepFlow 是一款助眠的白噪音与环境音应用。混合雨声、自然声与白噪音，用 AI 生成专属声景，配合睡眠定时器安然入睡。iOS 免费下载。",
-      "jsonLdDescription": "SleepFlow 是一款助眠的白噪音与环境音应用。混合雨声、自然声与白噪音，用 AI 生成专属声景，配合睡眠定时器安然入睡。iOS 免费下载。",
-      "jsonLdFeatureList": {
-        "0": "多层声音混音器",
-        "1": "AI 生成专属声音",
-        "2": "带淡出的睡眠定时器",
-        "3": "婴儿安全声音库",
-        "4": "后台与锁屏播放",
-        "5": "高级环境声音合集"
-      },
-      "keyFeatures": "声音混音器, AI 声音生成, 睡眠定时与淡出, 婴儿安全声音, 后台播放, 高级声音库",
-      "ogDescription": "用白噪音、雨声与环境音沉入深眠——还有 AI 专为你生成的助眠声景。",
-      "ogTitle": "SleepFlow — 助眠白噪音与环境音",
-      "productType": "睡眠与健康应用",
-      "targetAudience": "难以入睡，或想用舒缓环境音放松身心的人群",
-      "title": "SleepFlow — 助眠白噪音与环境音",
-      "twitterDescription": "混合白噪音、雨声与环境音，或用 AI 生成专属声音。今夜更快入眠。",
-      "twitterTitle": "SleepFlow — 助眠白噪音与环境音",
-      "useCases": "更快入睡, 隔绝噪音, 放松舒缓, 哄睡宝宝, 专注学习"
-    },
-    "nav": {
-      "brand": "SleepFlow",
-      "closeMenu": "关闭菜单",
-      "download": "下载",
-      "downloadAria": "在 App Store 下载 SleepFlow",
-      "downloadNow": "立即下载",
-      "items": {
-        "0": {
-          "label": "AI 魔法"
-        },
-        "1": {
-          "label": "功能"
-        }
-      },
-      "logoAlt": "SleepFlow 标志",
-      "openMenu": "打开菜单"
-    },
     "page": {
       "skipToContent": "跳转到主要内容"
     },
-    "testimonials": {
-      "heading": "甜美梦境",
+    "nav": {
+      "brand": "SleepFlow",
+      "badge": "iOS",
+      "logoAlt": "SleepFlow 应用图标",
       "items": {
         "0": {
-          "content": "婴儿安全的声音简直是救星。嘘声加摇篮曲的混音几分钟就能让我家新生儿安静下来——我们俩终于都能睡会儿了！"
+          "label": "应用截图"
         },
         "1": {
-          "content": "我上夜班，白天睡觉。SleepFlow 的混音器能盖住所有白天的噪音。AI 雨声生成器简直太神奇了。"
+          "label": "AI 与混音"
         },
         "2": {
-          "content": "我经常出差。机舱环境声和各种混音帮我在每次航班上入睡。这个应用我走到哪带到哪。"
+          "label": "核心功能"
+        },
+        "3": {
+          "label": "免费与高级版"
+        },
+        "4": {
+          "label": "常见问题"
         }
       },
-      "ratingAria": "5 星满分",
-      "subtitle": "真实的睡眠，来自终于找到属于自己声音的真实用户。"
+      "download": "下载",
+      "downloadNow": "前往 App Store 下载",
+      "downloadAria": "在 App Store 下载 SleepFlow",
+      "openMenu": "打开导航菜单",
+      "closeMenu": "关闭导航菜单"
+    },
+    "hero": {
+      "badge": "免登录 · 零广告 · iPhone & iPad",
+      "titleLine1": "一句话，AI 定制",
+      "titleLine2": "专属助眠声景。",
+      "subtitle": "输入脑海里的画面，由 AI 生成可无缝循环的专属环境音；亦可随时叠放 20+ 精选雨声、风扇与白噪音——零广告、免注册，打开一秒安静下来。",
+      "ctaDownload": "前往 App Store 免费下载",
+      "ctaDownloadAria": "在 App Store 免费下载 SleepFlow",
+      "ctaScreenshots": "查看最新截图",
+      "ctaScreenshotsAria": "跳转到 SleepFlow 应用截图展示",
+      "trust1": "零广告 · 无需注册登录",
+      "trust2": "20+ 离线精选自然声",
+      "trust3": "三轨采样级无缝循环",
+      "previewTabs": {
+        "mixer": "三轨混音",
+        "ai": "AI 声景",
+        "sounds": "纯净音库"
+      },
+      "previewAria": "切换 SleepFlow 实机界面预览"
+    },
+    "screenshots": {
+      "eyebrow": "SleepFlow v1.0.1 实机界面",
+      "heading": "纯粹克制，从点开到锁屏整夜陪伴",
+      "subtitle": "没有弹窗广告，没有强制登录，专为深夜打造的静谧暗色界面。",
+      "prevAria": "上一张截图",
+      "nextAria": "下一张截图",
+      "zoomAria": "查看大图截图",
+      "zoomLabel": "放大查看",
+      "closeLightboxAria": "关闭截图大图",
+      "items": {
+        "0": {
+          "tab": "AI 定制声景",
+          "title": "一句话，AI 定制专属助眠声景",
+          "desc": "雨打帐篷、深夜卧铺、雪夜壁炉——用自然语言描述想听的画面，或直接点选 v1.0.1 内置场景预设即刻生成。"
+        },
+        "1": {
+          "tab": "纯净音库",
+          "title": "纯净白噪音库，打开一秒安静入睡",
+          "desc": "内置 21 种精选声源，覆盖噪音、自然、室内、旅行、宝宝与音乐 6 大分类，免登录、零广告、离线可播。"
+        },
+        "2": {
+          "tab": "三轨混音",
+          "title": "AI 声景也能叠轨，三层音量精细微调",
+          "desc": "最多同时混合 3 轨声音（含你生成的 AI 声景），独立音量滑块微调，采样级无缝循环彻夜不卡顿。"
+        },
+        "3": {
+          "tab": "柔和定时",
+          "title": "定时柔和淡出，熟睡后悄然停止",
+          "desc": "自由设定倒计时与结束前淡出时长，音量平滑渐弱，不惊醒浅眠也更省电。"
+        },
+        "4": {
+          "tab": "收藏伴睡",
+          "title": "收藏专属组合，锁屏后台整夜陪伴",
+          "desc": "将助眠、专注、壁炉与哄睡组合一键收藏，熄屏与后台稳定运行，锁屏随时控制。"
+        }
+      }
     },
     "aiDemo": {
-      "badge": "AI 声音生成",
-      "heading": "描述出来，即刻聆听。",
-      "subtitle": "输入任何你能想象到的声音——「锡屋顶上的轻柔雨声」、「噼啪作响的篝火」、「呼噜的小猫」——SleepFlow 的 AI 会把它变成一条专属于你的环境音轨。",
-      "promptLabel": "描述你想要的声音",
-      "promptPlaceholder": "例如：锡屋顶上的轻柔雨声",
-      "promptValue": "锡屋顶上的轻柔雨声，柔和而绵密",
-      "generatingLabel": "正在生成你的声音景观",
-      "resultLabel": "你的专属声音",
-      "note": "SleepFlow 高级版每月包含 5 次 AI 生成。"
+      "eyebrow": "交互式体验预览",
+      "heading": "描述脑海里的声音，再叠加你爱的自然声",
+      "subtitle": "传统白噪音库里找不到的记忆场景，交给 AI 定制无缝循环音轨，再与雨声、壁炉或棕噪音自由三轨叠放。",
+      "promptLabel": "声音描述",
+      "presetsTitle": "点选 v1.0.1 场景预设体验",
+      "presets": {
+        "0": {
+          "shortTitle": "露营帐篷雨",
+          "prompt": "雨滴轻敲露营帐篷顶棚，远处传来隐约溪流声",
+          "aiTrackName": "AI · 露营帐篷雨",
+          "layer2": "柔和雨声",
+          "layer3": "壁炉"
+        },
+        "1": {
+          "shortTitle": "雪夜木屋壁炉",
+          "prompt": "暴风雪夜里的温暖木屋，轻柔壁炉声配窗外低沉风声",
+          "aiTrackName": "AI · 雪夜木屋",
+          "layer2": "林间风声",
+          "layer3": "柔和钢琴循环"
+        },
+        "2": {
+          "shortTitle": "深夜卧铺细雨",
+          "prompt": "深夜卧铺火车低沉平稳的铁轨声，窗外飘着细雨",
+          "aiTrackName": "AI · 深夜卧铺",
+          "layer2": "小雨",
+          "layer3": "棕噪音"
+        }
+      },
+      "mixerTitle": "三轨混音器",
+      "nowPlayingLabel": "当前混音预览",
+      "layersCount": "3/3",
+      "timerSummary": "30 分钟定时 · 结束前淡出 5 分钟",
+      "interactiveHint": "可切换预设或拖动滑块体验混音配比",
+      "quotaNote": "SleepFlow 高级版每月包含 5 次 AI 专属声景生成额度，生成的音轨将保存至你的 AI 音库并可与任意内置声音无缝叠轨。"
+    },
+    "features": {
+      "eyebrow": "少即是多，专注每一晚的安稳",
+      "heading": "为深眠、专注与轻柔安抚而生",
+      "subtitle": "轻巧原生 iOS 音频内核，去掉冗余社交与打扰，把一切留给纯粹好听的声音。",
+      "items": {
+        "0": {
+          "title": "一句话 AI 定制声景",
+          "description": "输入不超过 100 字的场景画面（如雨打露营帐篷、深夜卧铺细雨），由 AI 生成自然流畅的可循环专属环境音。"
+        },
+        "1": {
+          "title": "三轨采样级无缝混音",
+          "description": "支持把 AI 生成声景与内置自然声同时叠放最多 3 轨，独立调节每轨音量，平滑衔接无接缝爆音。"
+        },
+        "2": {
+          "title": "定时柔和淡出关闭",
+          "description": "按小时与分钟自由定时，开启「结束前淡出」让音量在数分钟内缓慢减弱，避免戛然而止惊醒浅眠。"
+        },
+        "3": {
+          "title": "收藏混音与锁屏伴睡",
+          "description": "把最舒服的睡前、专注、午休或哄睡组合一键收藏；支持后台与锁屏持续稳定播放。"
+        },
+        "4": {
+          "title": "轻柔哄睡与宝宝友好声源",
+          "description": "内置轻柔嘘声、简单摇篮曲、粉噪音、棕噪音与柔和雨声，帮小宝贝更平稳地安静入睡。"
+        },
+        "5": {
+          "title": "零广告、免登录、离线可播",
+          "description": "拒绝开屏广告与强制注册，内置精选音库无需联网即可离线播放，睡前点一下就能安心放下手机。"
+        }
+      },
+      "libraryHeading": "21 种内置精选声源",
+      "librarySubtitle": "16 种高频核心声音永久免费离线可听，其余 5 种精选高级声源随高级版解锁。",
+      "proBadge": "高级",
+      "categories": {
+        "all": "全部",
+        "noise": "噪音",
+        "nature": "自然",
+        "indoor": "室内",
+        "travel": "旅行",
+        "baby": "宝宝",
+        "music": "音乐"
+      },
+      "sounds": {
+        "white_noise": "白噪音",
+        "pink_noise": "粉噪音",
+        "brown_noise": "棕噪音",
+        "gentle_rain": "柔和雨声",
+        "light_rain": "小雨",
+        "heavy_rain": "大雨",
+        "thunder": "雷声",
+        "waves": "海浪",
+        "forest": "森林",
+        "wind": "风声",
+        "wind_in_trees": "林间风声",
+        "birds": "鸟鸣",
+        "crickets": "蟋蟀",
+        "trickling_stream": "潺潺溪流",
+        "fan_low": "低速风扇",
+        "fire": "壁炉",
+        "airplane_cabin": "飞机客舱",
+        "train_distant": "远处火车",
+        "hush_shh": "轻柔嘘声",
+        "lullaby_basic": "简单摇篮曲",
+        "soft_piano_loop": "柔和钢琴循环"
+      }
+    },
+    "pricing": {
+      "eyebrow": "清晰透明，无隐藏套路",
+      "heading": "核心体验免费畅听，按需升级高级版",
+      "subtitle": "无需绑定账号、零广告，下载即可免费使用 16 种离线声源、三轨混音、收藏组合与柔和淡出定时。",
+      "free": {
+        "badge": "永久免费",
+        "name": "SleepFlow 免费版",
+        "priceLabel": "¥0",
+        "desc": "开箱即用的纯净白噪音与三轨混音体验，没有任何广告打扰。",
+        "features": {
+          "0": "16 种内置离线声源（白/粉/棕噪音、雨声、雷声、风扇、机舱、火车、宝宝嘘声与摇篮曲等）",
+          "1": "完整三轨无缝混音器与独立音量滑块",
+          "2": "自定义睡眠定时器与结束前柔和淡出",
+          "3": "收藏专属混音组合 + 锁屏后台稳定播放",
+          "4": "零广告、无需注册登录"
+        },
+        "cta": "免费下载体验"
+      },
+      "premium": {
+        "badge": "可选升级",
+        "name": "SleepFlow 高级版",
+        "priceLabel": "周 / 月 / 年灵活订阅",
+        "desc": "按需解锁 AI 专属声景生成与全部高级声源，随时可在 App Store 取消。",
+        "features": {
+          "0": "包含免费版全部功能",
+          "1": "每月 5 次一句话 AI 定制专属声景额度",
+          "2": "支持将 AI 生成声景与任意内置声源三轨混音",
+          "3": "解锁全部 21+ 内置声源（大雨、海浪、森林、壁炉、柔和钢琴）",
+          "4": "可选 Apple 登录实现多设备权益同步"
+        },
+        "cta": "前往 App Store 查看方案"
+      },
+      "storeNote": "具体订阅价格以您所在地区的 App Store 页面显示为准（提供周度、月度与年度方案）。订阅通过您的 Apple ID 计费，可随时在系统设置 → Apple 账户 → 订阅中管理或取消。",
+      "disclaimer": "SleepFlow 是一款日常放松与环境音助眠工具，不提供医疗建议，也不用于诊断、治疗或改善任何睡眠疾病。"
+    },
+    "faq": {
+      "eyebrow": "常见问题",
+      "heading": "你可能想了解的事",
+      "items": {
+        "0": {
+          "question": "使用 SleepFlow 需要注册账号，或者会看广告吗？",
+          "answer": "完全不需要。SleepFlow 坚持零广告、免登录设计，打开应用点一下声音即可立即播放。仅当您希望在多台设备间同步高级版权益时，才可自愿选择使用 Apple 登录。"
+        },
+        "1": {
+          "question": "免费版和 SleepFlow 高级版有什么区别？",
+          "answer": "免费版已包含 16 种离线精选声源（白/粉/棕噪音、柔和雨声、小雨、雷声、风声、林间风声、鸟鸣、蟋蟀、溪流、低速风扇、飞机客舱、远处火车、轻柔嘘声、简单摇篮曲）、完整三轨混音、收藏混音、定时柔和淡出以及后台锁屏播放。高级版进一步解锁大雨、海浪、森林、壁炉、柔和钢琴 5 种高级声源以及每月 5 次 AI 声景生成额度。"
+        },
+        "2": {
+          "question": "AI 专属声景是怎么生成的？可以混音吗？",
+          "answer": "只需在 AI 页面输入不超过 100 字的场景描述（例如「雨滴轻敲露营帐篷顶棚，远处传来隐约溪流声」），或直接点选内置预设，AI 就会生成一段可无缝循环的专属音频并保存到你的 AI 音库中，支持像内置声音一样加入三轨混音器叠放。"
+        },
+        "3": {
+          "question": "最多支持几轨同时混音？循环播放会有卡顿或接缝吗？",
+          "answer": "最多支持 3 轨声音同时播放，每轨均可独立微调音量，且内置声源与 AI 生成声景可以任意组合。音频内核采用平滑淡入淡出循环处理，整夜播放自然连贯。"
+        },
+        "4": {
+          "question": "锁屏、切后台或飞行模式下能正常播放吗？",
+          "answer": "可以。全部内置声源均支持离线播放，飞行模式或弱网环境同样顺畅；应用支持 iOS 后台与锁屏持续播放，配合「结束前淡出」定时器，熟睡后音量会悄然减弱停止。"
+        },
+        "5": {
+          "question": "订阅后如何管理或取消续费？",
+          "answer": "订阅由 Apple 通过您的 Apple ID 安全计费。如需更换方案或取消自动续费，随时打开 iPhone「设置」→ 顶部 Apple 账户 →「订阅」即可操作（请在当前周期结束前至少 24 小时关闭）。"
+        }
+      }
+    },
+    "download": {
+      "badge": "App Store 免费下载",
+      "heading": "今晚，给自己一片安静的声音",
+      "subtitle": "免登录、零广告，打开 SleepFlow 点一下即可进入你的专属夜色声景。",
+      "cta": "前往 App Store 下载",
+      "ctaAria": "在 App Store 下载 SleepFlow",
+      "requirements": "支持 iOS 17.6 及以上 · 适配 iPhone 与 iPad · 免费下载"
+    },
+    "footer": {
+      "brand": "SleepFlow",
+      "logoAlt": "SleepFlow 应用图标",
+      "tagline": "轻巧纯净的 AI 助眠声景与三轨白噪音混音器。",
+      "downloadLink": "App Store",
+      "supportLink": "技术支持",
+      "privacyLink": "隐私政策",
+      "termsLink": "服务条款",
+      "copyright": "© {year} SleepFlow。由 <link>TinyKit</link> 打造。"
     }
   },
   "StructuredData": {

@@ -1,103 +1,187 @@
 'use client';
 
 import { useState } from 'react';
-import Link from 'next/link';
-import { useTranslations } from 'next-intl';
-import { productConfig } from '../data/site-config';
-import { navItems } from '../data/page-data';
-import { Menu, X } from 'lucide-react';
-import FontAwesomeIcon from '@/app/components/FontAwesomeIcon';
 import Image from 'next/image';
+import { useLocale, useTranslations } from 'next-intl';
+import { Link } from '@/i18n/routing';
+import { Globe, Menu, X } from 'lucide-react';
+import FontAwesomeIcon from '@/app/components/FontAwesomeIcon';
+import { navItems } from '../data/page-data';
+import { productConfig, siteConfig } from '../data/site-config';
+
+const LOCALE_OPTIONS = [
+  { code: 'en', label: 'EN' },
+  { code: 'zh', label: '中文' },
+  { code: 'ja', label: '日本語' },
+  { code: 'ko', label: '한국어' },
+  { code: 'es', label: 'ES' },
+  { code: 'pt', label: 'PT' },
+  { code: 'de', label: 'DE' },
+  { code: 'ru', label: 'RU' },
+  { code: 'fr', label: 'FR' },
+] as const;
 
 export default function SleepFlowNavigation() {
   const t = useTranslations('SleepFlow.nav');
+  const locale = useLocale();
   const [isOpen, setIsOpen] = useState(false);
+  const [langOpen, setLangOpen] = useState(false);
+
+  const currentLangLabel =
+    LOCALE_OPTIONS.find((item) => item.code === locale)?.label ?? 'EN';
 
   return (
-    <nav className='bg-[#191C31] backdrop-blur-xl shadow-sm sticky top-0 z-50 border-b border-white/10'>
-      <div className='container mx-auto px-6 py-4'>
-        <div className='flex items-center justify-between'>
-          {/* Logo */}
-          <div className='flex items-center'>
-            <Image
-              src='https://cdn.tinykit.app/sleepflow/images/logo.png'
-              alt={t('logoAlt')}
-              width={40}
-              height={40}
-              className='w-10 h-10 mr-3 rounded-lg'
-            />
-            <div className='flex flex-col'>
-              <span className='text-xl font-bold text-white leading-tight'>
-                {t('brand')}
-              </span>
-            </div>
+    <header className='sticky top-0 z-50 bg-[#0A0B14]/85 backdrop-blur-xl border-b border-white/[0.08]'>
+      <nav
+        aria-label='Primary'
+        className='max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4'
+      >
+        {/* Brand */}
+        <a
+          href='#'
+          className='flex items-center gap-3 min-h-[44px] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#97A3FF] rounded-lg pr-2'
+        >
+          <Image
+            src={siteConfig.logo}
+            alt={t('logoAlt')}
+            width={36}
+            height={36}
+            className='w-9 h-9 rounded-[10px] ring-1 ring-white/15'
+            priority
+          />
+          <div className='flex items-center gap-2'>
+            <span className='sf-display text-base sm:text-lg font-bold text-[#E7E9F5]'>
+              {t('brand')}
+            </span>
+            <span className='hidden sm:inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-semibold bg-[#6B78E8]/15 text-[#BCC4FF] border border-[#97A3FF]/25'>
+              {t('badge')}
+            </span>
+          </div>
+        </a>
+
+        {/* Desktop Nav Links */}
+        <div className='hidden lg:flex items-center gap-6'>
+          {navItems.map((item) => (
+            <a
+              key={item.href}
+              href={item.href}
+              className='text-sm font-medium text-[#B3B8D4] hover:text-white transition-colors py-2'
+            >
+              {t(item.labelKey)}
+            </a>
+          ))}
+        </div>
+
+        {/* Desktop Right Actions */}
+        <div className='hidden md:flex items-center gap-3'>
+          {/* Compact Language Switcher */}
+          <div className='relative'>
+            <button
+              type='button'
+              onClick={() => setLangOpen((prev) => !prev)}
+              onBlur={() => setTimeout(() => setLangOpen(false), 150)}
+              className='inline-flex items-center gap-1.5 px-3 h-10 rounded-lg text-xs font-medium text-[#B3B8D4] hover:text-white hover:bg-white/[0.06] border border-transparent hover:border-white/10 transition-colors cursor-pointer'
+              aria-label='Select language'
+              aria-expanded={langOpen}
+            >
+              <Globe className='w-3.5 h-3.5' />
+              <span>{currentLangLabel}</span>
+            </button>
+
+            {langOpen && (
+              <div className='absolute right-0 mt-2 w-32 bg-[#14172A] rounded-xl border border-white/12 shadow-2xl py-1.5 z-50'>
+                {LOCALE_OPTIONS.map((opt) => (
+                  <Link
+                    key={opt.code}
+                    href='/sleepflow'
+                    locale={opt.code}
+                    className={`block px-3.5 py-2 text-xs font-medium transition-colors ${
+                      opt.code === locale
+                        ? 'text-[#BCC4FF] bg-[#6B78E8]/20 font-semibold'
+                        : 'text-[#B3B8D4] hover:bg-white/[0.06] hover:text-white'
+                    }`}
+                    onClick={() => setLangOpen(false)}
+                  >
+                    {opt.label}
+                  </Link>
+                ))}
+              </div>
+            )}
           </div>
 
-          {/* Desktop Navigation */}
-          <div className='hidden md:flex items-center space-x-8'>
+          <a
+            href={productConfig.appStoreUrl}
+            target='_blank'
+            rel='noopener noreferrer'
+            className='inline-flex items-center gap-2 px-4 h-10 rounded-xl bg-gradient-to-r from-[#6B78E8] to-[#7C8AFF] hover:from-[#7A87F2] hover:to-[#8B98FF] text-white text-sm font-semibold shadow-lg shadow-[#6B78E8]/25 transition-all'
+            aria-label={t('downloadAria')}
+          >
+            <FontAwesomeIcon name='fab fa-apple' className='text-base' />
+            <span>{t('download')}</span>
+          </a>
+        </div>
+
+        {/* Mobile Menu Button */}
+        <button
+          type='button'
+          onClick={() => setIsOpen((prev) => !prev)}
+          className='md:hidden inline-flex items-center justify-center w-11 h-11 rounded-lg text-[#B3B8D4] hover:text-white hover:bg-white/[0.06] transition-colors'
+          aria-label={isOpen ? t('closeMenu') : t('openMenu')}
+          aria-expanded={isOpen}
+        >
+          {isOpen ? <X className='w-5 h-5' /> : <Menu className='w-5 h-5' />}
+        </button>
+      </nav>
+
+      {/* Mobile Drawer */}
+      {isOpen && (
+        <div className='md:hidden bg-[#0E1020] border-b border-white/10 px-4 pt-3 pb-5 space-y-3'>
+          <div className='flex flex-col'>
             {navItems.map((item) => (
               <a
                 key={item.href}
                 href={item.href}
-                className='text-gray-300 hover:text-white transition font-medium'
+                onClick={() => setIsOpen(false)}
+                className='py-3 px-3 rounded-lg text-base font-medium text-[#E7E9F5] hover:bg-white/[0.06] transition-colors'
               >
                 {t(item.labelKey)}
               </a>
             ))}
-            <Link
+          </div>
+
+          <div className='pt-3 border-t border-white/10'>
+            <div className='flex flex-wrap gap-1.5 mb-4'>
+              {LOCALE_OPTIONS.map((opt) => (
+                <Link
+                  key={opt.code}
+                  href='/sleepflow'
+                  locale={opt.code}
+                  onClick={() => setIsOpen(false)}
+                  className={`px-3 py-2 rounded-lg text-xs font-medium border transition-colors ${
+                    opt.code === locale
+                      ? 'bg-[#6B78E8]/20 text-[#BCC4FF] border-[#97A3FF]/40'
+                      : 'bg-white/[0.03] text-[#B3B8D4] border-white/10'
+                  }`}
+                >
+                  {opt.label}
+                </Link>
+              ))}
+            </div>
+
+            <a
               href={productConfig.appStoreUrl}
-              className='group px-6 py-2.5 bg-gradient-to-r from-[#6B78E8] to-[#7C8AFF] rounded-full font-semibold text-white shadow-lg shadow-[#6B78E8]/30 hover:shadow-[#6B78E8]/50 transition-all hover:scale-105 active:scale-95 inline-flex items-center'
               target='_blank'
               rel='noopener noreferrer'
+              onClick={() => setIsOpen(false)}
+              className='w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-gradient-to-r from-[#6B78E8] to-[#7C8AFF] text-white text-base font-semibold shadow-lg shadow-[#6B78E8]/25 transition-all'
               aria-label={t('downloadAria')}
             >
-              <FontAwesomeIcon name='fab fa-apple' className='text-lg mr-2' />
-              {t('download')}
-            </Link>
-          </div>
-
-          {/* Mobile menu button */}
-          <div className='md:hidden'>
-            <button
-              onClick={() => setIsOpen(!isOpen)}
-              className='text-gray-300 hover:text-white focus:outline-none transition'
-              aria-label={isOpen ? t('closeMenu') : t('openMenu')}
-            >
-              {isOpen ? <X size={24} /> : <Menu size={24} />}
-            </button>
+              <FontAwesomeIcon name='fab fa-apple' className='text-lg' />
+              <span>{t('downloadNow')}</span>
+            </a>
           </div>
         </div>
-
-        {/* Mobile Navigation */}
-        {isOpen && (
-          <div className='md:hidden mt-6 pb-4'>
-            <div className='flex flex-col space-y-4'>
-              {navItems.map((item) => (
-                <a
-                  key={item.href}
-                  href={item.href}
-                  className='text-gray-300 hover:text-white transition font-medium py-2'
-                  onClick={() => setIsOpen(false)}
-                >
-                  {t(item.labelKey)}
-                </a>
-              ))}
-
-              <Link
-                href={productConfig.appStoreUrl}
-                className='group px-6 py-3 bg-gradient-to-r from-[#6B78E8] to-[#7C8AFF] rounded-full font-semibold text-white shadow-lg shadow-[#6B78E8]/30 inline-flex items-center justify-center'
-                target='_blank'
-                rel='noopener noreferrer'
-                aria-label={t('downloadAria')}
-                onClick={() => setIsOpen(false)}
-              >
-                <FontAwesomeIcon name='fab fa-apple' className='text-lg mr-2' />
-                {t('downloadNow')}
-              </Link>
-            </div>
-          </div>
-        )}
-      </div>
-    </nav>
+      )}
+    </header>
   );
 }

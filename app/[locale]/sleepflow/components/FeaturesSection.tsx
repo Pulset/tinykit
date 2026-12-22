@@ -1,76 +1,158 @@
 'use client';
 
-import FontAwesomeIcon from '@/app/components/FontAwesomeIcon';
+import { useState } from 'react';
 import { useTranslations } from 'next-intl';
-import { getAccent, type AccentName } from '../constants';
-
-interface Feature {
-  icon: string;
-  titleKey: string;
-  descKey: string;
-  accent: AccentName;
-}
+import {
+  Baby,
+  Bookmark,
+  Crown,
+  ShieldCheck,
+  SlidersHorizontal,
+  Sparkles,
+  Timer,
+} from 'lucide-react';
+import { getAccent } from '../constants';
+import {
+  SOUND_CATALOG,
+  SOUND_CATEGORIES,
+  type FeatureItem,
+  type SoundCategoryId,
+} from '../data/page-data';
 
 interface FeaturesSectionProps {
-  features: Feature[];
+  features: FeatureItem[];
 }
+
+const FEATURE_ICONS: Record<string, typeof Sparkles> = {
+  ai: Sparkles,
+  mixer: SlidersHorizontal,
+  timer: Timer,
+  saved: Bookmark,
+  baby: Baby,
+  pure: ShieldCheck,
+};
 
 export default function FeaturesSection({ features }: FeaturesSectionProps) {
   const t = useTranslations('SleepFlow.features');
+  const [activeCategory, setActiveCategory] = useState<SoundCategoryId>('all');
+
+  const visibleSounds =
+    activeCategory === 'all'
+      ? SOUND_CATALOG
+      : SOUND_CATALOG.filter((s) => s.category === activeCategory);
 
   return (
     <section
       id='features'
-      className='py-24 relative bg-gradient-to-b from-[#0E1020] via-[#0A0B14] to-[#0E1020] overflow-hidden'
+      className='py-20 sm:py-24 relative bg-[#0C0E1A] border-b border-white/[0.07] overflow-hidden scroll-mt-16'
+      aria-labelledby='features-heading'
     >
-      {/* Subtle glow — echoes the hero/ai orb language */}
-      <div
-        className='absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[400px] bg-[#6B78E8] rounded-full mix-blend-screen filter blur-[140px] opacity-10 pointer-events-none'
-        aria-hidden='true'
-      />
-
-      <div className='container mx-auto px-6 relative z-10'>
-        <div className='text-center mb-20'>
-          <h2 className='text-4xl md:text-5xl font-bold mb-4 text-transparent bg-clip-text bg-gradient-to-r from-[#97A3FF] via-[#BCC4FF] to-[#9775FA]'>
+      <div className='max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10'>
+        {/* Heading */}
+        <div className='text-center max-w-2xl mx-auto mb-14'>
+          <p className='text-xs font-bold uppercase tracking-widest text-[#97A3FF] mb-3'>
+            {t('eyebrow')}
+          </p>
+          <h2
+            id='features-heading'
+            className='sf-display text-3xl sm:text-4xl font-extrabold text-[#E7E9F5] mb-4 text-balance'
+          >
             {t('heading')}
           </h2>
-          <p className='text-gray-400 text-lg max-w-2xl mx-auto'>
+          <p className='text-base sm:text-lg text-[#B3B8D4] leading-relaxed'>
             {t('subtitle')}
           </p>
         </div>
 
-        <div className='grid md:grid-cols-2 lg:grid-cols-3 gap-8'>
-          {features.map((feature, index) => {
+        {/* 6 Core Feature Cards */}
+        <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6'>
+          {features.map((feature) => {
             const accent = getAccent(feature.accent);
+            const Icon = FEATURE_ICONS[feature.id] ?? Sparkles;
             return (
               <div
-                key={index}
-                className='group p-8 rounded-3xl bg-white/[0.04] backdrop-blur-sm border border-white/10 hover:bg-white/[0.07] hover:border-white/20 transition-all duration-300 hover:-translate-y-2'
+                key={feature.id}
+                className='sf-card p-7 rounded-2xl bg-[#14172A] border border-white/[0.08]'
               >
                 <div
-                  className='w-14 h-14 rounded-2xl mb-6 flex items-center justify-center text-2xl group-hover:scale-110 transition-transform'
+                  className='w-12 h-12 rounded-xl mb-5 flex items-center justify-center'
                   style={{
                     backgroundColor: accent.bg,
                     color: accent.text,
+                    border: `1px solid ${accent.ring}`,
                   }}
                 >
-                  <FontAwesomeIcon
-                    name={
-                      feature.icon as React.ComponentProps<
-                        typeof FontAwesomeIcon
-                      >['name']
-                    }
-                  />
+                  <Icon className='w-5 h-5' />
                 </div>
-                <h3 className='text-xl font-bold mb-3 text-white'>
+                <h3 className='sf-display text-lg font-bold mb-2.5 text-[#E7E9F5]'>
                   {t(`items.${feature.titleKey}`)}
                 </h3>
-                <p className='text-gray-400 leading-relaxed'>
+                <p className='text-sm sm:text-[15px] text-[#B3B8D4] leading-relaxed'>
                   {t(`items.${feature.descKey}`)}
                 </p>
               </div>
             );
           })}
+        </div>
+
+        {/* Built-in Sound Library Explorer */}
+        <div className='mt-14 rounded-3xl bg-[#14172A] border border-white/[0.09] p-6 sm:p-8'>
+          <div className='flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6'>
+            <div>
+              <h3 className='sf-display text-xl sm:text-2xl font-bold text-[#E7E9F5] mb-1.5'>
+                {t('libraryHeading')}
+              </h3>
+              <p className='text-sm text-[#B3B8D4]'>{t('librarySubtitle')}</p>
+            </div>
+
+            {/* Category Filter Pills */}
+            <div
+              className='flex flex-wrap gap-1.5'
+              role='tablist'
+              aria-label={t('libraryHeading')}
+            >
+              {SOUND_CATEGORIES.map((cat) => {
+                const isSelected = cat === activeCategory;
+                return (
+                  <button
+                    key={cat}
+                    type='button'
+                    role='tab'
+                    aria-selected={isSelected}
+                    onClick={() => setActiveCategory(cat)}
+                    className={`px-3.5 py-2 min-h-[38px] rounded-xl text-xs font-semibold transition-colors cursor-pointer ${
+                      isSelected
+                        ? 'bg-[#6B78E8] text-white'
+                        : 'bg-[#1A1E35] text-[#B3B8D4] hover:text-white border border-white/[0.06]'
+                    }`}
+                  >
+                    {t(`categories.${cat}`)}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+
+          <div className='flex flex-wrap gap-2.5'>
+            {visibleSounds.map((sound) => (
+              <span
+                key={sound.id}
+                className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium border ${
+                  sound.requiresVIP
+                    ? 'bg-[#6B78E8]/10 border-[#97A3FF]/25 text-[#E7E9F5]'
+                    : 'bg-[#1A1E35]/80 border-white/[0.07] text-[#E7E9F5]'
+                }`}
+              >
+                <span>{t(`sounds.${sound.id}`)}</span>
+                {sound.requiresVIP && (
+                  <span className='inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded-md bg-[#FFD29A]/15 text-[#FFD29A] text-[10px] font-bold uppercase'>
+                    <Crown className='w-2.5 h-2.5' />
+                    {t('proBadge')}
+                  </span>
+                )}
+              </span>
+            ))}
+          </div>
         </div>
       </div>
     </section>

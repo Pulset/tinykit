@@ -1,84 +1,229 @@
-// Night-theme accent tokens reused across feature & step cards.
 import type { AccentName } from '../constants';
 
-interface Feature {
-  icon: string;
+export const CDN_BASE = 'https://cdn.tinykit.app/sleepflow/v1.0.1';
+
+// Localized screenshots available in R2; Russian falls back cleanly to English.
+export const SUPPORTED_SCREENSHOT_LOCALES = [
+  'en',
+  'zh',
+  'ja',
+  'ko',
+  'es',
+  'pt',
+  'de',
+  'fr',
+] as const;
+
+export type ScreenshotLocale = (typeof SUPPORTED_SCREENSHOT_LOCALES)[number];
+
+export function resolveScreenshotLocale(locale: string): ScreenshotLocale {
+  return (SUPPORTED_SCREENSHOT_LOCALES as readonly string[]).includes(locale)
+    ? (locale as ScreenshotLocale)
+    : 'en';
+}
+
+export function getScreenshotUrl(locale: string, slug: string): string {
+  const imgLocale = resolveScreenshotLocale(locale);
+  return `${CDN_BASE}/screenshots/${imgLocale}/${slug}`;
+}
+
+export function getRawScreenUrl(locale: string, slug: string): string {
+  const imgLocale = resolveScreenshotLocale(locale);
+  return `${CDN_BASE}/raw/${imgLocale}/${slug}`;
+}
+
+export const HERO_BACKDROP_URL = `${CDN_BASE}/hero-backdrop.webp`;
+export const OG_IMAGE_URL = `${CDN_BASE}/og-image.jpg`;
+
+export interface ScreenshotItem {
+  id: string;
+  slug: string;
+  tabKey: string;
+  titleKey: string;
+  descKey: string;
+}
+
+export const screenshots: ScreenshotItem[] = [
+  {
+    id: 'ai',
+    slug: '01_ai.webp',
+    tabKey: 'items.0.tab',
+    titleKey: 'items.0.title',
+    descKey: 'items.0.desc',
+  },
+  {
+    id: 'sounds',
+    slug: '02_sounds.webp',
+    tabKey: 'items.1.tab',
+    titleKey: 'items.1.title',
+    descKey: 'items.1.desc',
+  },
+  {
+    id: 'mixer',
+    slug: '03_mixer.webp',
+    tabKey: 'items.2.tab',
+    titleKey: 'items.2.title',
+    descKey: 'items.2.desc',
+  },
+  {
+    id: 'timer',
+    slug: '04_timer.webp',
+    tabKey: 'items.3.tab',
+    titleKey: 'items.3.title',
+    descKey: 'items.3.desc',
+  },
+  {
+    id: 'saved',
+    slug: '05_saved.webp',
+    tabKey: 'items.4.tab',
+    titleKey: 'items.4.title',
+    descKey: 'items.4.desc',
+  },
+];
+
+export const HERO_PREVIEW_SCREENS = [
+  { id: 'mixer', slug: '03_mixer.webp', labelKey: 'previewTabs.mixer' },
+  { id: 'ai', slug: '01_ai.webp', labelKey: 'previewTabs.ai' },
+  { id: 'sounds', slug: '02_sounds.webp', labelKey: 'previewTabs.sounds' },
+] as const;
+
+export interface FeatureItem {
+  id: string;
   titleKey: string;
   descKey: string;
   accent: AccentName;
 }
 
-export const features: Feature[] = [
+export const features: FeatureItem[] = [
   {
-    icon: 'fas fa-layer-group',
+    id: 'ai',
     titleKey: '0.title',
     descKey: '0.description',
-    accent: 'indigo',
-  },
-  {
-    icon: 'fas fa-magic',
-    titleKey: '1.title',
-    descKey: '1.description',
     accent: 'violet',
   },
   {
-    icon: 'fas fa-clock',
+    id: 'mixer',
+    titleKey: '1.title',
+    descKey: '1.description',
+    accent: 'indigo',
+  },
+  {
+    id: 'timer',
     titleKey: '2.title',
     descKey: '2.description',
     accent: 'blue',
   },
   {
-    icon: 'fas fa-baby',
+    id: 'saved',
     titleKey: '3.title',
     descKey: '3.description',
-    accent: 'amber',
-  },
-  {
-    icon: 'fas fa-play-circle',
-    titleKey: '4.title',
-    descKey: '4.description',
     accent: 'teal',
   },
   {
-    icon: 'fas fa-crown',
+    id: 'baby',
+    titleKey: '4.title',
+    descKey: '4.description',
+    accent: 'amber',
+  },
+  {
+    id: 'pure',
     titleKey: '5.title',
     descKey: '5.description',
     accent: 'rose',
   },
 ];
 
-export const testimonials = [
+export type SoundCategoryId =
+  | 'all'
+  | 'noise'
+  | 'nature'
+  | 'indoor'
+  | 'travel'
+  | 'baby'
+  | 'music';
+
+export interface SoundCatalogItem {
+  id: string;
+  category: Exclude<SoundCategoryId, 'all'>;
+  requiresVIP?: boolean;
+}
+
+// Mirrors Sound.swift in the shipped iOS v1.0.1 app (21 sounds: 16 free, 5 Pro).
+export const SOUND_CATALOG: SoundCatalogItem[] = [
+  { id: 'white_noise', category: 'noise' },
+  { id: 'pink_noise', category: 'noise' },
+  { id: 'brown_noise', category: 'noise' },
+  { id: 'gentle_rain', category: 'nature' },
+  { id: 'light_rain', category: 'nature' },
+  { id: 'heavy_rain', category: 'nature', requiresVIP: true },
+  { id: 'thunder', category: 'nature' },
+  { id: 'waves', category: 'nature', requiresVIP: true },
+  { id: 'forest', category: 'nature', requiresVIP: true },
+  { id: 'wind', category: 'nature' },
+  { id: 'wind_in_trees', category: 'nature' },
+  { id: 'birds', category: 'nature' },
+  { id: 'crickets', category: 'nature' },
+  { id: 'trickling_stream', category: 'nature' },
+  { id: 'fan_low', category: 'indoor' },
+  { id: 'fire', category: 'indoor', requiresVIP: true },
+  { id: 'airplane_cabin', category: 'travel' },
+  { id: 'train_distant', category: 'travel' },
+  { id: 'hush_shh', category: 'baby' },
+  { id: 'lullaby_basic', category: 'baby' },
+  { id: 'soft_piano_loop', category: 'music', requiresVIP: true },
+];
+
+export const SOUND_CATEGORIES: SoundCategoryId[] = [
+  'all',
+  'noise',
+  'nature',
+  'indoor',
+  'travel',
+  'baby',
+  'music',
+];
+
+export interface AIPresetConfig {
+  id: string;
+  index: number;
+  defaultVolumes: [number, number, number];
+  waveform: number[];
+}
+
+export const AI_PRESETS: AIPresetConfig[] = [
   {
-    name: 'Olivia Bennett',
-    role: 'New Mom',
-    contentKey: 'items.0.content',
+    id: 'tent-rain',
+    index: 0,
+    defaultVolumes: [74, 84, 48],
+    waveform: [
+      0.38, 0.62, 0.78, 0.55, 0.92, 0.48, 0.74, 0.96, 0.64, 0.52, 0.86, 0.42,
+      0.7, 0.88, 0.58, 0.76, 0.62, 0.9, 0.5, 0.72,
+    ],
   },
   {
-    name: 'Daniel Park',
-    role: 'Shift Worker',
-    contentKey: 'items.1.content',
+    id: 'cabin-snowstorm',
+    index: 1,
+    defaultVolumes: [80, 62, 42],
+    waveform: [
+      0.48, 0.44, 0.68, 0.82, 0.54, 0.72, 0.88, 0.6, 0.46, 0.78, 0.94, 0.56,
+      0.66, 0.8, 0.48, 0.7, 0.84, 0.52, 0.64, 0.44,
+    ],
   },
   {
-    name: 'Sofia Rossi',
-    role: 'Frequent Traveler',
-    contentKey: 'items.2.content',
+    id: 'sleeper-train',
+    index: 2,
+    defaultVolumes: [78, 66, 36],
+    waveform: [
+      0.52, 0.6, 0.56, 0.72, 0.64, 0.58, 0.76, 0.68, 0.6, 0.74, 0.66, 0.58,
+      0.78, 0.7, 0.62, 0.72, 0.64, 0.56, 0.7, 0.6,
+    ],
   },
 ];
 
 export const navItems = [
-  { labelKey: 'items.0.label', href: '#ai' },
-  { labelKey: 'items.1.label', href: '#features' },
-];
-
-export const footerLinks = {
-  product: [
-    { labelKey: 'SleepFlow.footer.featuresLink', href: '#features' },
-    { labelKey: 'SleepFlow.footer.downloadLink', href: '#download' },
-  ],
-  support: [
-    {
-      labelKey: 'SleepFlow.footer.contactLink',
-      href: `mailto:${process.env.NEXT_PUBLIC_EMAIL || 'support@tinykit.app'}`,
-    },
-  ],
-};
+  { labelKey: 'items.0.label', href: '#screenshots' },
+  { labelKey: 'items.1.label', href: '#ai' },
+  { labelKey: 'items.2.label', href: '#features' },
+  { labelKey: 'items.3.label', href: '#pricing' },
+  { labelKey: 'items.4.label', href: '#faq' },
+] as const;
