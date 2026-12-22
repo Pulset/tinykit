@@ -1,6 +1,13 @@
-import { redirect } from 'next/navigation';
+import { permanentRedirect } from 'next/navigation';
+import { routing } from '@/i18n/routing';
 
-export default function PrivacyRedirect() {
-  // Permanent redirect (308) from /hairstyle/privacy to /ai-hairstyle-studio/privacy
-  redirect('/ai-hairstyle-studio/privacy');
+export default async function PrivacyRedirect({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  const prefix = locale === routing.defaultLocale ? '' : `/${locale}`;
+  // Permanent redirect (308) preserving locale
+  permanentRedirect(`${prefix}/ai-hairstyle-studio/privacy`);
 }

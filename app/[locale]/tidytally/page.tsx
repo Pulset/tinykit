@@ -1,6 +1,5 @@
 import './tidytally.css';
 import { getTranslations } from 'next-intl/server';
-import SmoothScroll from '@/app/components/SmoothScroll';
 import TidyTallyNavigation from './components/TidyTallyNavigation';
 import HeroSection from './components/HeroSection';
 import FormatsSection from './components/FormatsSection';
@@ -117,7 +116,6 @@ export default async function TidyTallyPage({
         {tPage('skipToContent')}
       </a>
 
-      <SmoothScroll />
       <TidyTallyNavigation />
 
       {schemas.map((schema, idx) => (

@@ -1,6 +1,13 @@
-import { redirect } from 'next/navigation';
+import { permanentRedirect } from 'next/navigation';
+import { routing } from '@/i18n/routing';
 
-export default function TermsRedirect() {
-  // Permanent redirect (308) from /hairstyle/terms to /ai-hairstyle-studio/terms
-  redirect('/ai-hairstyle-studio/terms');
+export default async function TermsRedirect({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  const prefix = locale === routing.defaultLocale ? '' : `/${locale}`;
+  // Permanent redirect (308) preserving locale
+  permanentRedirect(`${prefix}/ai-hairstyle-studio/terms`);
 }

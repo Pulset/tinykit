@@ -1,9 +1,41 @@
+import { timingSafeEqual } from 'node:crypto';
 import { NextRequest, NextResponse } from 'next/server';
 import { routing } from '@/i18n/routing';
 
 const INDEXNOW_KEY = '61603048a6d74159ba18880a560ad0d7';
-const BASE_URL = 'https://www.tinykit.app';
+const SITE_HOST = 'www.tinykit.app';
+const BASE_URL = `https://${SITE_HOST}`;
 const INDEXNOW_ENDPOINT = 'https://api.indexnow.org/IndexNow';
+const MAX_URLS_PER_REQUEST = 10000;
+
+function isAuthorized(authHeader: string | null): boolean {
+  const adminSecret = process.env.INDEXNOW_ADMIN_SECRET;
+  if (!adminSecret || !authHeader) return false;
+  const expected = Buffer.from(`Bearer ${adminSecret}`);
+  const actual = Buffer.from(authHeader);
+  if (expected.length !== actual.length) return false;
+  return timingSafeEqual(expected, actual);
+}
+
+function validateSubmittedUrls(urls: unknown[]): string[] | null {
+  if (urls.length === 0 || urls.length > MAX_URLS_PER_REQUEST) {
+    return null;
+  }
+  const validated: string[] = [];
+  for (const item of urls) {
+    if (typeof item !== 'string') return null;
+    try {
+      const parsed = new URL(item);
+      if (parsed.protocol !== 'https:' || parsed.hostname !== SITE_HOST) {
+        return null;
+      }
+      validated.push(parsed.toString());
+    } catch {
+      return null;
+    }
+  }
+  return validated;
+}
 
 // All site routes
 const routes = [
@@ -55,9 +87,16 @@ export async function GET() {
  */
 export async function POST(request: NextRequest) {
   try {
-    // Check for authorization (simple shared secret via header)
+    if (!process.env.INDEXNOW_ADMIN_SECRET) {
+      return NextResponse.json(
+        { error: 'IndexNow admin secret is not configured' },
+        { status: 503 },
+      );
+    }
+
+    // Require dedicated server-side secret (never the public IndexNow key)
     const authHeader = request.headers.get('authorization');
-    if (authHeader !== `Bearer ${INDEXNOW_KEY}`) {
+    if (!isAuthorized(authHeader)) {
       return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
     }
 
@@ -66,23 +105,37 @@ export async function POST(request: NextRequest) {
     // Parse request body
     const body = await request.json().catch(() => ({}));
 
-    if (body.urls && Array.isArray(body.urls) && body.urls.length > 0) {
-      // Submit specific URLs
-      urlList = body.urls;
+    if (body.urls !== undefined) {
+      if (!Array.isArray(body.urls)) {
+        return NextResponse.json(
+          { error: 'Invalid urls: expected an array of HTTPS URLs' },
+          { status: 400 },
+        );
+      }
+      const validated = validateSubmittedUrls(body.urls);
+      if (!validated) {
+        return NextResponse.json(
+          {
+            error: `Invalid urls: expected 1-${MAX_URLS_PER_REQUEST} HTTPS URLs belonging to ${SITE_HOST}`,
+          },
+          { status: 400 },
+        );
+      }
+      urlList = validated;
     } else {
       // Submit all URLs
       urlList = getAllUrls();
     }
 
     // IndexNow API allows max 10,000 URLs per request
-    const batchSize = 10000;
+    const batchSize = MAX_URLS_PER_REQUEST;
     const results: Array<{ batch: number; status: number; urls: number }> = [];
 
     for (let i = 0; i < urlList.length; i += batchSize) {
       const batch = urlList.slice(i, i + batchSize);
 
       const payload = {
-        host: 'www.tinykit.app',
+        host: SITE_HOST,
         key: INDEXNOW_KEY,
         keyLocation: `${BASE_URL}/${INDEXNOW_KEY}.txt`,
         urlList: batch,

@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import {
   ChevronLeft,
@@ -53,15 +53,18 @@ export default function ScreenshotsSection() {
     mobileImgRefs.current = [];
   };
 
-  const goTo = (nextIndex: number) => {
-    setActiveIndex(nextIndex);
-    const key = keyFor(nextIndex);
-    const img = mobileImgRefs.current[nextIndex];
-    if (loadedMap[key] || (img?.complete && img.naturalWidth > 0)) {
-      setLoadedMap((prev) => (prev[key] ? prev : { ...prev, [key]: true }));
-      setDisplayedIndex(nextIndex);
-    }
-  };
+  const goTo = useCallback(
+    (nextIndex: number) => {
+      setActiveIndex(nextIndex);
+      const key = `${device}-${nextIndex}`;
+      const img = mobileImgRefs.current[nextIndex];
+      if (loadedMap[key] || (img?.complete && img.naturalWidth > 0)) {
+        setLoadedMap((prev) => (prev[key] ? prev : { ...prev, [key]: true }));
+        setDisplayedIndex(nextIndex);
+      }
+    },
+    [device, loadedMap],
+  );
 
   const handlePrev = () => {
     goTo(safeIndex === 0 ? items.length - 1 : safeIndex - 1);
@@ -90,15 +93,15 @@ export default function ScreenshotsSection() {
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') setLightboxOpen(false);
       if (e.key === 'ArrowLeft') {
-        setActiveIndex((prev) => (prev === 0 ? items.length - 1 : prev - 1));
+        goTo(safeIndex === 0 ? items.length - 1 : safeIndex - 1);
       }
       if (e.key === 'ArrowRight') {
-        setActiveIndex((prev) => (prev === items.length - 1 ? 0 : prev + 1));
+        goTo(safeIndex === items.length - 1 ? 0 : safeIndex + 1);
       }
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [lightboxOpen, items.length]);
+  }, [lightboxOpen, safeIndex, items.length, goTo]);
 
   return (
     <section

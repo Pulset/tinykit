@@ -1,5 +1,6 @@
 'use client';
 
+import type { ComponentProps } from 'react';
 import type { IconProp } from '@fortawesome/fontawesome-svg-core';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import {
@@ -111,22 +112,29 @@ const iconMap: Record<FontAwesomeIconName, IconProp> = {
 interface FontAwesomeIconProps {
   name: FontAwesomeIconName;
   className?: string;
-  style?: React.CSSProperties;
+  style?: ComponentProps<typeof FontAwesomeIcon>['style'];
+  'aria-hidden'?: React.AriaAttributes['aria-hidden'];
 }
 
 export default function FontAwesomeIconComponent({
   name,
   className = '',
   style,
+  'aria-hidden': ariaHidden,
 }: FontAwesomeIconProps) {
   const icon = iconMap[name];
 
   if (!icon) {
     console.warn(`Font Awesome icon "${name}" not found`);
-    return <span className={className} />;
+    return <span className={className} aria-hidden={ariaHidden} />;
   }
 
   return (
-    <FontAwesomeIcon icon={icon} className={className} style={style as any} />
+    <FontAwesomeIcon
+      icon={icon}
+      className={className}
+      style={style}
+      aria-hidden={ariaHidden}
+    />
   );
 }

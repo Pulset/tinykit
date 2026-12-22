@@ -1,6 +1,5 @@
 import './file-sortify.css';
 import { getTranslations } from 'next-intl/server';
-import SmoothScroll from '@/app/components/SmoothScroll';
 import Navigation from './components/Navigation';
 import HeroSection from './components/HeroSection';
 import ScreenshotsSection from './components/ScreenshotsSection';
@@ -124,7 +123,6 @@ export default async function FileSortifyPage({
         {tPage('skipToContent')}
       </a>
 
-      <SmoothScroll />
       <Navigation />
 
       {schemas.map((schema, idx) => (

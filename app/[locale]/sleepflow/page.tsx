@@ -1,6 +1,5 @@
 import './sleepflow.css';
 import { getTranslations } from 'next-intl/server';
-import SmoothScroll from '@/app/components/SmoothScroll';
 import SleepFlowNavigation from './components/SleepFlowNavigation';
 import HeroSection from './components/HeroSection';
 import ScreenshotsSection from './components/ScreenshotsSection';
@@ -132,7 +131,6 @@ export default async function SleepFlowPage({
         {tPage('skipToContent')}
       </a>
 
-      <SmoothScroll />
       <SleepFlowNavigation />
 
       {schemas.map((schema, idx) => (

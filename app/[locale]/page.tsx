@@ -23,7 +23,7 @@ export default function HomePage() {
             <p className='text-2xl font-bold text-gray-800'>TinyKit</p>
           </div>
           {/* Language Switcher */}
-          <div className='flex flex-wrap gap-1.5 sm:gap-2 text-xs sm:text-sm'>
+          <div className='flex flex-wrap gap-1.5 sm:gap-2 text-xs sm:text-sm text-gray-700'>
             <Link
               href='/'
               locale='en'

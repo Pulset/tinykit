@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import {
   ChevronLeft,
@@ -25,16 +25,19 @@ export default function ScreenshotsSection() {
   const isTransitioning =
     activeIndex !== displayedIndex && !loadedMap[activeIndex];
 
-  const goTo = (nextIndex: number) => {
-    setActiveIndex(nextIndex);
-    const img = mobileImgRefs.current[nextIndex];
-    if (loadedMap[nextIndex] || (img?.complete && img.naturalWidth > 0)) {
-      setLoadedMap((prev) =>
-        prev[nextIndex] ? prev : { ...prev, [nextIndex]: true },
-      );
-      setDisplayedIndex(nextIndex);
-    }
-  };
+  const goTo = useCallback(
+    (nextIndex: number) => {
+      setActiveIndex(nextIndex);
+      const img = mobileImgRefs.current[nextIndex];
+      if (loadedMap[nextIndex] || (img?.complete && img.naturalWidth > 0)) {
+        setLoadedMap((prev) =>
+          prev[nextIndex] ? prev : { ...prev, [nextIndex]: true },
+        );
+        setDisplayedIndex(nextIndex);
+      }
+    },
+    [loadedMap],
+  );
 
   const handlePrev = () => {
     goTo(activeIndex === 0 ? screenshots.length - 1 : activeIndex - 1);
@@ -62,19 +65,15 @@ export default function ScreenshotsSection() {
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') setLightboxOpen(false);
       if (e.key === 'ArrowLeft') {
-        setActiveIndex((prev) =>
-          prev === 0 ? screenshots.length - 1 : prev - 1,
-        );
+        goTo(activeIndex === 0 ? screenshots.length - 1 : activeIndex - 1);
       }
       if (e.key === 'ArrowRight') {
-        setActiveIndex((prev) =>
-          prev === screenshots.length - 1 ? 0 : prev + 1,
-        );
+        goTo(activeIndex === screenshots.length - 1 ? 0 : activeIndex + 1);
       }
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [lightboxOpen]);
+  }, [lightboxOpen, activeIndex, goTo]);
 
   return (
     <section

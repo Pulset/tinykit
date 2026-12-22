@@ -84,9 +84,25 @@ class SleepFlowAudioEngine {
     return promise;
   }
 
+  private setIdleAndNotify() {
+    if (this.mode !== 'idle' || this.singleId !== null) {
+      this.mode = 'idle';
+      this.singleId = null;
+      this.notify();
+    }
+  }
+
   private teardownNodes(fadeSeconds = 0.14) {
     const ctx = this.ctx;
     this.activeNodes.forEach(({ source, gain }) => {
+      source.onended = () => {
+        try {
+          source.disconnect();
+          gain.disconnect();
+        } catch {
+          // Ignore already-disconnected nodes.
+        }
+      };
       try {
         if (ctx && fadeSeconds > 0) {
           const now = ctx.currentTime;
@@ -127,19 +143,27 @@ class SleepFlowAudioEngine {
     const seq = ++this.playSeq;
     this.ensureContext();
     this.teardownNodes(0.12);
+    this.setIdleAndNotify();
 
-    const buffers = await Promise.all(
-      tracks.map((track) => this.loadBuffer(track.id)),
-    );
-    if (seq !== this.playSeq) return;
+    try {
+      const buffers = await Promise.all(
+        tracks.map((track) => this.loadBuffer(track.id)),
+      );
+      if (seq !== this.playSeq) return;
 
-    tracks.forEach((track, idx) => {
-      this.startBuffer(track.id, buffers[idx], track.volume);
-    });
+      tracks.forEach((track, idx) => {
+        this.startBuffer(track.id, buffers[idx], track.volume);
+      });
 
-    this.mode = 'mixer';
-    this.singleId = null;
-    this.notify();
+      this.mode = 'mixer';
+      this.singleId = null;
+      this.notify();
+    } catch (err) {
+      if (seq === this.playSeq) {
+        this.setIdleAndNotify();
+      }
+      throw err;
+    }
   }
 
   setTrackVolume(trackId: string, volume: number) {
@@ -159,24 +183,28 @@ class SleepFlowAudioEngine {
     const seq = ++this.playSeq;
     this.ensureContext();
     this.teardownNodes(0.1);
+    this.setIdleAndNotify();
 
-    const buffer = await this.loadBuffer(trackId);
-    if (seq !== this.playSeq) return;
+    try {
+      const buffer = await this.loadBuffer(trackId);
+      if (seq !== this.playSeq) return;
 
-    this.startBuffer(trackId, buffer, volume);
-    this.mode = 'single';
-    this.singleId = trackId;
-    this.notify();
+      this.startBuffer(trackId, buffer, volume);
+      this.mode = 'single';
+      this.singleId = trackId;
+      this.notify();
+    } catch (err) {
+      if (seq === this.playSeq) {
+        this.setIdleAndNotify();
+      }
+      throw err;
+    }
   }
 
   stop() {
     this.playSeq++;
     this.teardownNodes(0.14);
-    if (this.mode !== 'idle' || this.singleId !== null) {
-      this.mode = 'idle';
-      this.singleId = null;
-      this.notify();
-    }
+    this.setIdleAndNotify();
   }
 }
 

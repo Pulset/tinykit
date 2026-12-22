@@ -1,6 +1,5 @@
 import './hairstyle.css';
 import { getTranslations } from 'next-intl/server';
-import SmoothScroll from '@/app/components/SmoothScroll';
 import HairstyleNavigation from './components/HairstyleNavigation';
 import HeroSection from './components/HeroSection';
 import ScreenshotsSection from './components/ScreenshotsSection';
@@ -116,7 +115,6 @@ export default async function HairstylePage({
         {tPage('skipToContent')}
       </a>
 
-      <SmoothScroll />
       <HairstyleNavigation />
 
       {schemas.map((schema, idx) => (

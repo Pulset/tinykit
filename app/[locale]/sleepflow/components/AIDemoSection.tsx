@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import {
   CloudRain,
@@ -27,6 +27,8 @@ export default function AIDemoSection() {
   const [isPlaying, setIsPlaying] = useState(false);
   const [isLoading, setIsLoading] = useState(false);
   const [audioError, setAudioError] = useState(false);
+  const requestIdRef = useRef(0);
+  const isMountedRef = useRef(true);
 
   const preset = AI_PRESETS[presetIdx];
   const promptText = t(`presets.${preset.index}.prompt`);
@@ -35,11 +37,13 @@ export default function AIDemoSection() {
   const layer3Name = t(`presets.${preset.index}.layer3`);
 
   useEffect(() => {
+    isMountedRef.current = true;
     const engine = getSleepFlowAudioEngine();
     const unsub = engine.subscribe((state) => {
       setIsPlaying(state.mode === 'mixer');
     });
     return () => {
+      isMountedRef.current = false;
       unsub();
       engine.stop();
     };
@@ -49,6 +53,7 @@ export default function AIDemoSection() {
     nextPresetIdx: number,
     nextVolumes: [number, number, number],
   ) => {
+    const reqId = ++requestIdRef.current;
     const target = AI_PRESETS[nextPresetIdx];
     const engine = getSleepFlowAudioEngine();
     setIsLoading(true);
@@ -60,16 +65,22 @@ export default function AIDemoSection() {
         { id: target.audioTracks[2], volume: nextVolumes[2] },
       ]);
     } catch {
-      setAudioError(true);
-      setIsPlaying(false);
+      if (isMountedRef.current && requestIdRef.current === reqId) {
+        setAudioError(true);
+        setIsPlaying(false);
+      }
     } finally {
-      setIsLoading(false);
+      if (isMountedRef.current && requestIdRef.current === reqId) {
+        setIsLoading(false);
+      }
     }
   };
 
   const handleTogglePlay = async () => {
     const engine = getSleepFlowAudioEngine();
     if (isPlaying) {
+      requestIdRef.current++;
+      setIsLoading(false);
       engine.stop();
       return;
     }

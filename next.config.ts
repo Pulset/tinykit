@@ -1,5 +1,4 @@
 import type { NextConfig } from 'next';
-import path from 'path';
 import createNextIntlPlugin from 'next-intl/plugin';
 
 const withNextIntl = createNextIntlPlugin();
@@ -7,7 +6,7 @@ const withNextIntl = createNextIntlPlugin();
 const nextConfig: NextConfig = {
   /* config options here */
   turbopack: {
-    root: path.join(__dirname, '..'),
+    root: __dirname,
   },
   images: {
     remotePatterns: [
