@@ -1,21 +1,8 @@
 import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
-import { Plus_Jakarta_Sans, JetBrains_Mono } from 'next/font/google';
+import { plusJakartaSans } from '@/app/fonts/plus-jakarta';
+import { jetBrainsMono } from '@/app/fonts/jetbrains-mono';
 import { getScreenshotUrl } from './data/page-data';
-
-const plusJakartaSans = Plus_Jakarta_Sans({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700', '800'],
-  variable: '--font-fs-sans',
-  display: 'swap',
-});
-
-const jetBrainsMono = JetBrains_Mono({
-  subsets: ['latin'],
-  weight: ['400', '500', '600'],
-  variable: '--font-fs-mono',
-  display: 'swap',
-});
 
 export async function generateMetadata({
   params,
@@ -45,7 +32,7 @@ export async function generateMetadata({
     title: t('title'),
     icons: {
       icon: '/file-sortify-icon.ico',
-      apple: '/fileSortify-logo-1.png',
+      apple: '/file-sortify-apple-icon.png',
     },
     description: t('description'),
     keywords: [

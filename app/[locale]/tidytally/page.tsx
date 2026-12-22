@@ -1,5 +1,11 @@
 import './tidytally.css';
-import { getTranslations } from 'next-intl/server';
+import { NextIntlClientProvider } from 'next-intl';
+import {
+  getMessages,
+  getTranslations,
+  setRequestLocale,
+} from 'next-intl/server';
+import { pickProductMessages } from '@/lib/i18n-messages';
 import TidyTallyNavigation from './components/TidyTallyNavigation';
 import HeroSection from './components/HeroSection';
 import FormatsSection from './components/FormatsSection';
@@ -17,17 +23,23 @@ export default async function TidyTallyPage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
-  const tMeta = await getTranslations({ locale, namespace: 'TidyTally.meta' });
-  const tPage = await getTranslations({ locale, namespace: 'TidyTally.page' });
-  const tBreadcrumb = await getTranslations({
-    locale,
-    namespace: 'TidyTally.breadcrumb',
-  });
-  const tFeatures = await getTranslations({
-    locale,
-    namespace: 'TidyTally.features',
-  });
-  const tFaq = await getTranslations({ locale, namespace: 'TidyTally.faq' });
+  setRequestLocale(locale);
+
+  const [messages, tMeta, tPage, tBreadcrumb, tFeatures, tFaq] =
+    await Promise.all([
+      getMessages({ locale }),
+      getTranslations({ locale, namespace: 'TidyTally.meta' }),
+      getTranslations({ locale, namespace: 'TidyTally.page' }),
+      getTranslations({ locale, namespace: 'TidyTally.breadcrumb' }),
+      getTranslations({ locale, namespace: 'TidyTally.features' }),
+      getTranslations({ locale, namespace: 'TidyTally.faq' }),
+    ]);
+
+  const clientMessages = pickProductMessages(messages, 'TidyTally', [
+    'nav',
+    'demo',
+    'faq',
+  ]);
 
   const baseUrl = `https://www.tinykit.app${locale === 'en' ? '' : `/${locale}`}`;
   const pageUrl = `${baseUrl}/tidytally`;
@@ -108,7 +120,7 @@ export default async function TidyTallyPage({
   ];
 
   return (
-    <>
+    <NextIntlClientProvider locale={locale} messages={clientMessages}>
       <a
         href='#main-content'
         className='sr-only focus-visible:not-sr-only focus-visible:fixed focus-visible:top-4 focus-visible:left-4 focus-visible:z-[60] focus-visible:px-4 focus-visible:py-2 focus-visible:bg-[#0058BC] focus-visible:text-white focus-visible:rounded-lg focus-visible:font-semibold'
@@ -137,6 +149,6 @@ export default async function TidyTallyPage({
       </main>
 
       <FooterSection siteConfig={siteConfig} productConfig={productConfig} />
-    </>
+    </NextIntlClientProvider>
   );
 }

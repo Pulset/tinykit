@@ -5,7 +5,7 @@ import Image from 'next/image';
 import { useLocale, useTranslations } from 'next-intl';
 import { Link } from '@/i18n/routing';
 import { Globe, Menu, X } from 'lucide-react';
-import FontAwesomeIcon from '@/app/components/FontAwesomeIcon';
+import AppleIcon from '@/app/components/AppleIcon';
 import { navItems } from '../data/page-data';
 import { productConfig, siteConfig } from '../data/site-config';
 
@@ -157,7 +157,7 @@ export default function HairstyleNavigation() {
               className='inline-flex items-center gap-2 px-4 h-10 rounded-xl bg-[#2A1917] hover:bg-[#3F2724] text-white text-sm font-semibold shadow-xs transition-colors'
               aria-label={t('downloadAria')}
             >
-              <FontAwesomeIcon name='fab fa-apple' className='text-base' />
+              <AppleIcon className='text-base' />
               <span>{t('download')}</span>
             </a>
           </div>
@@ -218,7 +218,7 @@ export default function HairstyleNavigation() {
               className='w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-[#2A1917] hover:bg-[#3F2724] text-white text-base font-semibold shadow-xs transition-colors'
               aria-label={t('downloadAria')}
             >
-              <FontAwesomeIcon name='fab fa-apple' className='text-lg' />
+              <AppleIcon className='text-lg' />
               <span>{t('downloadNow')}</span>
             </a>
           </div>

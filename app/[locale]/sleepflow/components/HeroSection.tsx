@@ -12,7 +12,7 @@ import {
   Volume2,
   WifiOff,
 } from 'lucide-react';
-import FontAwesomeIcon from '@/app/components/FontAwesomeIcon';
+import AppleIcon from '@/app/components/AppleIcon';
 import {
   getRawScreenUrl,
   HERO_BACKDROP_URL,
@@ -65,7 +65,7 @@ export default function HeroSection({
           width={1920}
           height={823}
           loading='eager'
-          fetchPriority='high'
+          fetchPriority='low'
           decoding='async'
           className='w-full h-full object-cover object-center opacity-[0.22]'
         />
@@ -142,11 +142,7 @@ export default function HeroSection({
                 aria-label={t('ctaDownloadAria')}
                 className='w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 min-h-[52px] rounded-xl bg-gradient-to-r from-[#6B78E8] to-[#7C8AFF] hover:from-[#7A87F2] hover:to-[#8B98FF] text-white text-base font-semibold shadow-xl shadow-[#6B78E8]/30 transition-all hover:scale-[1.02] active:scale-[0.98]'
               >
-                <FontAwesomeIcon
-                  name='fab fa-apple'
-                  className='text-xl'
-                  aria-hidden='true'
-                />
+                <AppleIcon className='text-xl' />
                 <span>{t('ctaDownload')}</span>
               </a>
 

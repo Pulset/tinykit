@@ -1,11 +1,14 @@
-'use client';
-
 import { siteConfig } from '../data/site-config';
-import { useTranslations, useLocale } from 'next-intl';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 
-export default function PrivacyPage() {
-  const t = useTranslations('Legal');
-  const locale = useLocale();
+export default async function PrivacyPage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+  const t = await getTranslations({ locale, namespace: 'Legal' });
 
   return (
     <div className='min-h-screen bg-gray-50'>

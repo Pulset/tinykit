@@ -1,18 +1,24 @@
-'use client';
-
 import { ArrowLeft } from 'lucide-react';
-import { useTranslations, useLocale } from 'next-intl';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { Link } from '@/i18n/routing';
 import TermsContentZh from './TermsContentZh';
 
-export default function TermsPage() {
-  const t = useTranslations('Legal');
-  const tFooter = useTranslations('SleepFlow.footer');
-  const locale = useLocale();
+export default async function TermsPage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  setRequestLocale(locale);
 
   if (locale === 'zh') {
     return <TermsContentZh />;
   }
+
+  const [t, tFooter] = await Promise.all([
+    getTranslations({ locale, namespace: 'Legal' }),
+    getTranslations({ locale, namespace: 'SleepFlow.footer' }),
+  ]);
 
   const showNotice = locale !== 'en';
 

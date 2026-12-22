@@ -1,8 +1,6 @@
-'use client';
-
 import { useTranslations } from 'next-intl';
 import { Lock, CheckCircle2, Sparkles, ArrowDown } from 'lucide-react';
-import FontAwesomeIcon from '@/app/components/FontAwesomeIcon';
+import AppleIcon from '@/app/components/AppleIcon';
 import type { ProductConfig } from '../data/site-config';
 import WorkspaceDemo from './WorkspaceDemo';
 
@@ -49,7 +47,7 @@ export default function HeroSection({ productConfig }: HeroSectionProps) {
               className='w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 min-h-[50px] rounded-xl bg-[#0058BC] hover:bg-[#006EE6] text-white text-base font-semibold shadow-md shadow-[#0058BC]/20 transition-all'
               aria-label={t('ctaPrimaryAria')}
             >
-              <FontAwesomeIcon name='fab fa-apple' className='text-xl' />
+              <AppleIcon className='text-xl' />
               <span>{t('ctaPrimary')}</span>
             </a>
 

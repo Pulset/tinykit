@@ -1,5 +1,11 @@
 import './sleepflow.css';
-import { getTranslations } from 'next-intl/server';
+import { NextIntlClientProvider } from 'next-intl';
+import {
+  getMessages,
+  getTranslations,
+  setRequestLocale,
+} from 'next-intl/server';
+import { pickProductMessages } from '@/lib/i18n-messages';
 import SleepFlowNavigation from './components/SleepFlowNavigation';
 import HeroSection from './components/HeroSection';
 import ScreenshotsSection from './components/ScreenshotsSection';
@@ -27,9 +33,11 @@ export default async function SleepFlowPage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  setRequestLocale(locale);
 
-  const [tMeta, tPage, tBreadcrumb, tFeatures, tFaq, liveRating] =
+  const [messages, tMeta, tPage, tBreadcrumb, tFeatures, tFaq, liveRating] =
     await Promise.all([
+      getMessages({ locale }),
       getTranslations({ locale, namespace: 'SleepFlow.meta' }),
       getTranslations({ locale, namespace: 'SleepFlow.page' }),
       getTranslations({ locale, namespace: 'SleepFlow.breadcrumb' }),
@@ -37,6 +45,19 @@ export default async function SleepFlowPage({
       getTranslations({ locale, namespace: 'SleepFlow.faq' }),
       fetchSleepFlowRating(locale),
     ]);
+
+  const clientMessages = pickProductMessages(messages, 'SleepFlow', [
+    'nav',
+    'hero',
+    'screenshots',
+    'aiDemo',
+    'features',
+    'pricing',
+    'faq',
+    'download',
+    'footer',
+    'sticky',
+  ]);
 
   const baseUrl = `https://www.tinykit.app${locale === 'en' ? '' : `/${locale}`}`;
   const pageUrl = `${baseUrl}/sleepflow`;
@@ -123,7 +144,7 @@ export default async function SleepFlowPage({
   ];
 
   return (
-    <>
+    <NextIntlClientProvider locale={locale} messages={clientMessages}>
       <a
         href='#main-content'
         className='sr-only focus-visible:not-sr-only focus-visible:fixed focus-visible:top-4 focus-visible:left-4 focus-visible:z-[60] focus-visible:px-4 focus-visible:py-2 focus-visible:bg-[#6B78E8] focus-visible:text-white focus-visible:rounded-lg focus-visible:font-semibold'
@@ -157,6 +178,6 @@ export default async function SleepFlowPage({
 
       <FooterSection siteConfig={siteConfig} productConfig={productConfig} />
       <MobileStickyCTA productConfig={productConfig} />
-    </>
+    </NextIntlClientProvider>
   );
 }

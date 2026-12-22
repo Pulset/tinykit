@@ -1,11 +1,14 @@
-'use client';
-
 import Link from 'next/link';
-import { useTranslations, useLocale } from 'next-intl';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 
-export default function TermsPage() {
-  const t = useTranslations('Legal');
-  const locale = useLocale();
+export default async function TermsPage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+  const t = await getTranslations({ locale, namespace: 'Legal' });
 
   const showNotice = locale !== 'en';
   const privacyHref =

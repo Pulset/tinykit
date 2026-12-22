@@ -16,6 +16,8 @@ interface BeforeAfterComparisonProps {
   afterAlt: string;
   theme?: 'light' | 'dark';
   initialPosition?: number;
+  priority?: boolean;
+  preloadReady?: boolean;
 }
 
 export default function BeforeAfterComparison({
@@ -30,6 +32,8 @@ export default function BeforeAfterComparison({
   afterAlt,
   theme = 'light',
   initialPosition = 50,
+  priority = false,
+  preloadReady = false,
 }: BeforeAfterComparisonProps) {
   const [position, setPosition] = useState(initialPosition);
   const [isDragging, setIsDragging] = useState(false);
@@ -85,7 +89,8 @@ export default function BeforeAfterComparison({
         alt={beforeAlt}
         width={864}
         height={1152}
-        loading='eager'
+        loading={priority || preloadReady ? 'eager' : 'lazy'}
+        fetchPriority={priority ? 'high' : 'low'}
         decoding='async'
         draggable={false}
         className='absolute inset-0 w-full h-full object-cover object-top pointer-events-none'
@@ -107,7 +112,8 @@ export default function BeforeAfterComparison({
               aria-hidden={!isSelected}
               width={1080}
               height={1440}
-              loading='eager'
+              loading={priority || preloadReady ? 'eager' : 'lazy'}
+              fetchPriority={priority && isSelected ? 'high' : 'low'}
               decoding='async'
               draggable={false}
               className={`absolute inset-0 w-full h-full object-cover object-top transition-opacity duration-300 ease-out ${

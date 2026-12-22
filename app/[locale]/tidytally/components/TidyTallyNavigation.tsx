@@ -5,7 +5,7 @@ import Image from 'next/image';
 import { useTranslations, useLocale } from 'next-intl';
 import { Link } from '@/i18n/routing';
 import { Menu, X, Globe } from 'lucide-react';
-import FontAwesomeIcon from '@/app/components/FontAwesomeIcon';
+import AppleIcon from '@/app/components/AppleIcon';
 import { navItems } from '../data/page-data';
 import { productConfig, siteConfig } from '../data/site-config';
 
@@ -155,7 +155,7 @@ export default function TidyTallyNavigation() {
               className='inline-flex items-center gap-2 px-4 h-10 rounded-lg bg-[#0058BC] hover:bg-[#006EE6] text-white text-sm font-semibold shadow-sm transition-colors'
               aria-label={t('downloadAria')}
             >
-              <FontAwesomeIcon name='fab fa-apple' className='text-base' />
+              <AppleIcon className='text-base' />
               <span>{t('download')}</span>
             </a>
           </div>
@@ -214,7 +214,7 @@ export default function TidyTallyNavigation() {
               className='w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-[#0058BC] hover:bg-[#006EE6] text-white text-base font-semibold shadow-sm transition-colors'
               aria-label={t('downloadAria')}
             >
-              <FontAwesomeIcon name='fab fa-apple' className='text-lg' />
+              <AppleIcon className='text-lg' />
               <span>{t('downloadNow')}</span>
             </a>
           </div>

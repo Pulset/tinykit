@@ -1,5 +1,3 @@
-'use client';
-
 import { useTranslations } from 'next-intl';
 import { HardDrive, Undo2, FolderLock, Check, X } from 'lucide-react';
 

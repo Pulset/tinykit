@@ -1,8 +1,6 @@
-'use client';
-
 import Image from 'next/image';
 import { useTranslations } from 'next-intl';
-import FontAwesomeIcon from '@/app/components/FontAwesomeIcon';
+import AppleIcon from '@/app/components/AppleIcon';
 import type { ProductConfig, SiteConfig } from '../data/site-config';
 
 interface CTASectionProps {
@@ -51,7 +49,7 @@ export default function CTASection({
               aria-label={t('buttonAria')}
               className='inline-flex items-center justify-center gap-2.5 px-7 py-4 min-h-[52px] rounded-xl bg-white hover:bg-[#F5F8FF] text-[#004696] text-base font-bold shadow-lg transition-colors'
             >
-              <FontAwesomeIcon name='fab fa-apple' className='text-xl' />
+              <AppleIcon className='text-xl' />
               <span>{t('button')}</span>
             </a>
 

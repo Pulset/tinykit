@@ -22,7 +22,7 @@
   background-color: var(--sf-bg);
   color: var(--sf-ink);
   font-family:
-    var(--font-sf-sans),
+    var(--font-plus-jakarta),
     -apple-system,
     BlinkMacSystemFont,
     'PingFang SC',
@@ -33,7 +33,7 @@
 
 .sf-display {
   font-family:
-    var(--font-sf-sans),
+    var(--font-plus-jakarta),
     -apple-system,
     BlinkMacSystemFont,
     'PingFang SC',

@@ -1,8 +1,6 @@
-'use client';
-
 import { useTranslations } from 'next-intl';
 import { CheckCircle2, Info } from 'lucide-react';
-import FontAwesomeIcon from '@/app/components/FontAwesomeIcon';
+import AppleIcon from '@/app/components/AppleIcon';
 import { productConfig } from '../data/site-config';
 
 export default function PricingSection() {
@@ -64,11 +62,7 @@ export default function PricingSection() {
               rel='noopener noreferrer'
               className='w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 min-h-[48px] rounded-xl bg-[#FAF0EA] hover:bg-[#F4E4DA] text-[#2A1917] text-sm font-semibold border border-[#E6B8A2]/60 transition-colors'
             >
-              <FontAwesomeIcon
-                name='fab fa-apple'
-                className='text-base'
-                aria-hidden='true'
-              />
+              <AppleIcon className='text-base' />
               <span>{t('free.cta')}</span>
             </a>
           </div>
@@ -106,11 +100,7 @@ export default function PricingSection() {
               rel='noopener noreferrer'
               className='w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 min-h-[48px] rounded-xl bg-white hover:bg-[#FAF0EA] text-[#2A1917] text-sm font-semibold border border-[#DEC8BC] transition-colors'
             >
-              <FontAwesomeIcon
-                name='fab fa-apple'
-                className='text-base'
-                aria-hidden='true'
-              />
+              <AppleIcon className='text-base' />
               <span>{t('credits.cta')}</span>
             </a>
           </div>
@@ -150,11 +140,7 @@ export default function PricingSection() {
               rel='noopener noreferrer'
               className='w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 min-h-[48px] rounded-xl bg-[#E6B8A2] hover:bg-[#DDB099] text-[#2A1917] text-sm font-bold shadow-md transition-colors'
             >
-              <FontAwesomeIcon
-                name='fab fa-apple'
-                className='text-base'
-                aria-hidden='true'
-              />
+              <AppleIcon className='text-base' />
               <span>{t('subscription.cta')}</span>
             </a>
           </div>

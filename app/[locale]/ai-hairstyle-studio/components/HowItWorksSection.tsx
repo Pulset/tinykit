@@ -1,5 +1,3 @@
-'use client';
-
 import { useTranslations } from 'next-intl';
 import { ImageUp, SlidersHorizontal, Sparkles } from 'lucide-react';
 

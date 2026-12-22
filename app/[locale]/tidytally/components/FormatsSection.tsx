@@ -1,5 +1,3 @@
-'use client';
-
 import { useTranslations } from 'next-intl';
 import { FileCode2, FileText, ScanLine, Globe2 } from 'lucide-react';
 

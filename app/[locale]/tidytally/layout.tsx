@@ -1,20 +1,7 @@
 import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
-import { Plus_Jakarta_Sans, JetBrains_Mono } from 'next/font/google';
-
-const plusJakartaSans = Plus_Jakarta_Sans({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700', '800'],
-  variable: '--font-tt-sans',
-  display: 'swap',
-});
-
-const jetBrainsMono = JetBrains_Mono({
-  subsets: ['latin'],
-  weight: ['400', '500', '600'],
-  variable: '--font-tt-mono',
-  display: 'swap',
-});
+import { plusJakartaSans } from '@/app/fonts/plus-jakarta';
+import { jetBrainsMono } from '@/app/fonts/jetbrains-mono';
 
 export async function generateMetadata({
   params,

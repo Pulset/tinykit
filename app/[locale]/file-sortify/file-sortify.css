@@ -19,16 +19,16 @@
 
   background-color: var(--fs-bg);
   color: var(--fs-ink);
-  font-family: var(--font-fs-sans), -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif;
+  font-family: var(--font-plus-jakarta), -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif;
 }
 
 .fs-display {
-  font-family: var(--font-fs-sans), -apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif;
+  font-family: var(--font-plus-jakarta), -apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif;
   letter-spacing: -0.028em;
 }
 
 .fs-mono {
-  font-family: var(--font-fs-mono), ui-monospace, 'SF Mono', Menlo, monospace;
+  font-family: var(--font-jetbrains-mono), ui-monospace, 'SF Mono', Menlo, monospace;
   font-variant-numeric: tabular-nums;
 }
 

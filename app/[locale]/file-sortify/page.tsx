@@ -1,5 +1,11 @@
 import './file-sortify.css';
-import { getTranslations } from 'next-intl/server';
+import { NextIntlClientProvider } from 'next-intl';
+import {
+  getMessages,
+  getTranslations,
+  setRequestLocale,
+} from 'next-intl/server';
+import { pickProductMessages } from '@/lib/i18n-messages';
 import Navigation from './components/Navigation';
 import HeroSection from './components/HeroSection';
 import ScreenshotsSection from './components/ScreenshotsSection';
@@ -18,18 +24,24 @@ export default async function FileSortifyPage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  setRequestLocale(locale);
 
-  const tMeta = await getTranslations({ locale, namespace: 'FileSortify.meta' });
-  const tPage = await getTranslations({ locale, namespace: 'FileSortify.page' });
-  const tBreadcrumb = await getTranslations({
-    locale,
-    namespace: 'FileSortify.breadcrumb',
-  });
-  const tFeatures = await getTranslations({
-    locale,
-    namespace: 'FileSortify.features',
-  });
-  const tFaq = await getTranslations({ locale, namespace: 'FileSortify.faq' });
+  const [messages, tMeta, tPage, tBreadcrumb, tFeatures, tFaq] =
+    await Promise.all([
+      getMessages({ locale }),
+      getTranslations({ locale, namespace: 'FileSortify.meta' }),
+      getTranslations({ locale, namespace: 'FileSortify.page' }),
+      getTranslations({ locale, namespace: 'FileSortify.breadcrumb' }),
+      getTranslations({ locale, namespace: 'FileSortify.features' }),
+      getTranslations({ locale, namespace: 'FileSortify.faq' }),
+    ]);
+
+  const clientMessages = pickProductMessages(messages, 'FileSortify', [
+    'nav',
+    'demo',
+    'screenshots',
+    'faq',
+  ]);
 
   const baseUrl = `https://www.tinykit.app${locale === 'en' ? '' : `/${locale}`}`;
   const pageUrl = `${baseUrl}/file-sortify`;
@@ -115,7 +127,7 @@ export default async function FileSortifyPage({
   ];
 
   return (
-    <>
+    <NextIntlClientProvider locale={locale} messages={clientMessages}>
       <a
         href='#main-content'
         className='sr-only focus-visible:not-sr-only focus-visible:fixed focus-visible:top-4 focus-visible:left-4 focus-visible:z-[60] focus-visible:px-4 focus-visible:py-2 focus-visible:bg-[#18181B] focus-visible:text-white focus-visible:rounded-lg focus-visible:font-semibold'
@@ -144,6 +156,6 @@ export default async function FileSortifyPage({
       </main>
 
       <FooterSection />
-    </>
+    </NextIntlClientProvider>
   );
 }

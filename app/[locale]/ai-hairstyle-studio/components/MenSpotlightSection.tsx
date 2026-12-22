@@ -1,8 +1,9 @@
 'use client';
 
-import { useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
-import FontAwesomeIcon from '@/app/components/FontAwesomeIcon';
+import AppleIcon from '@/app/components/AppleIcon';
+import { useEarlyPreload } from '@/lib/use-early-preload';
 import {
   getPortraitUrl,
   getRegionForLocale,
@@ -21,6 +22,15 @@ export default function MenSpotlightSection() {
   const [activePresetId, setActivePresetId] = useState(
     portraitSet.presets[0].id,
   );
+  const sectionRef = useRef<HTMLElement | null>(null);
+  const preloadUrls = useMemo(
+    () => [
+      getPortraitUrl(portraitSet.before),
+      ...portraitSet.presets.map((p) => getPortraitUrl(p.imageName)),
+    ],
+    [portraitSet],
+  );
+  const preloadReady = useEarlyPreload(sectionRef, preloadUrls);
 
   const activePreset =
     portraitSet.presets.find((p) => p.id === activePresetId) ??
@@ -28,6 +38,7 @@ export default function MenSpotlightSection() {
 
   return (
     <section
+      ref={sectionRef}
       id='men'
       className='py-20 sm:py-24 bg-[#1A1413] text-[#F5ECE7] relative overflow-hidden hs-dark-dots scroll-mt-16'
       aria-labelledby='men-heading'
@@ -60,6 +71,7 @@ export default function MenSpotlightSection() {
                   style: tStudio(activePreset.labelKey),
                 })}
                 theme='dark'
+                preloadReady={preloadReady}
               />
             </div>
           </div>
@@ -107,7 +119,8 @@ export default function MenSpotlightSection() {
                         alt={tStudio(preset.labelKey)}
                         width={540}
                         height={720}
-                        loading='eager'
+                        loading={preloadReady ? 'eager' : 'lazy'}
+                        fetchPriority='low'
                         decoding='async'
                         className='w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105'
                       />
@@ -133,11 +146,7 @@ export default function MenSpotlightSection() {
                 rel='noopener noreferrer'
                 className='inline-flex items-center justify-center gap-2.5 px-6 py-3.5 min-h-[50px] rounded-xl bg-[#E6B8A2] hover:bg-[#DDB099] text-[#2A1917] text-sm sm:text-base font-bold shadow-md transition-colors'
               >
-                <FontAwesomeIcon
-                  name='fab fa-apple'
-                  className='text-lg'
-                  aria-hidden='true'
-                />
+                <AppleIcon className='text-lg' />
                 <span>{t('cta')}</span>
               </a>
               <p className='text-xs sm:text-sm text-[#A9958D]'>

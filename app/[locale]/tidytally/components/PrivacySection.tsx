@@ -1,5 +1,3 @@
-'use client';
-
 import { useTranslations } from 'next-intl';
 import { WifiOff, UserX, FolderCheck, Check, X } from 'lucide-react';
 

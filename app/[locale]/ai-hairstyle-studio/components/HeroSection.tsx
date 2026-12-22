@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import { CheckCircle2, Images, Sparkles, Wand2 } from 'lucide-react';
-import FontAwesomeIcon from '@/app/components/FontAwesomeIcon';
+import AppleIcon from '@/app/components/AppleIcon';
 import {
   getRegionForLocale,
   HAIR_COLOR_SWATCHES,
@@ -78,11 +78,7 @@ export default function HeroSection() {
                 className='w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 min-h-[52px] rounded-xl bg-[#2A1917] hover:bg-[#3F2724] text-white text-base font-semibold shadow-md shadow-[#2A1917]/15 transition-colors'
                 aria-label={t('ctaDownloadAria')}
               >
-                <FontAwesomeIcon
-                  name='fab fa-apple'
-                  className='text-xl'
-                  aria-hidden='true'
-                />
+                <AppleIcon className='text-xl' />
                 <span>{t('ctaDownload')}</span>
               </a>
 
@@ -146,6 +142,7 @@ export default function HeroSection() {
                   style: tStudio(activePreset.labelKey),
                 })}
                 theme='light'
+                priority
               />
 
               {/* Style Preset Selector Pills */}

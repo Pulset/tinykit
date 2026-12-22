@@ -1,23 +1,12 @@
 import { NextIntlClientProvider } from 'next-intl';
-import {
-  getMessages,
-  getTranslations,
-  setRequestLocale,
-} from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { routing } from '@/i18n/routing';
 import type { Metadata } from 'next';
-import { Inter } from 'next/font/google';
-import '@fortawesome/fontawesome-svg-core/styles.css';
 import '../globals.css';
 import { Analytics } from '@vercel/analytics/next';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 import { PerformanceTracker } from '../components/PerformanceTracker';
 import { notFound } from 'next/navigation';
-
-const inter = Inter({
-  subsets: ['latin'],
-  display: 'swap',
-});
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -151,9 +140,6 @@ export default async function RootLayout({
   // Enable static rendering
   setRequestLocale(locale);
 
-  // Providing all messages to client
-  // side is easiest way to get started
-  const messages = await getMessages();
   const t = await getTranslations({ locale, namespace: 'StructuredData' });
 
   const jsonLd = {
@@ -180,8 +166,8 @@ export default async function RootLayout({
           data-website-id='ab9992f4-ff7b-43d3-839c-08d5fdba599e'
         ></script>
       </head>
-      <body className={`${inter.className} antialiased bg-gray-50`}>
-        <NextIntlClientProvider messages={messages}>
+      <body className='antialiased bg-gray-50'>
+        <NextIntlClientProvider locale={locale} messages={{}}>
           <PerformanceTracker />
           {children}
           <Analytics />

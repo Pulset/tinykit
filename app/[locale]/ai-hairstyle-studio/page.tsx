@@ -1,5 +1,11 @@
 import './hairstyle.css';
-import { getTranslations } from 'next-intl/server';
+import { NextIntlClientProvider } from 'next-intl';
+import {
+  getMessages,
+  getTranslations,
+  setRequestLocale,
+} from 'next-intl/server';
+import { pickProductMessages } from '@/lib/i18n-messages';
 import HairstyleNavigation from './components/HairstyleNavigation';
 import HeroSection from './components/HeroSection';
 import ScreenshotsSection from './components/ScreenshotsSection';
@@ -19,18 +25,26 @@ export default async function HairstylePage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  setRequestLocale(locale);
 
-  const tMeta = await getTranslations({ locale, namespace: 'AIHairstyle.meta' });
-  const tPage = await getTranslations({ locale, namespace: 'AIHairstyle.page' });
-  const tBreadcrumb = await getTranslations({
-    locale,
-    namespace: 'AIHairstyle.breadcrumb',
-  });
-  const tFeatures = await getTranslations({
-    locale,
-    namespace: 'AIHairstyle.features',
-  });
-  const tFaq = await getTranslations({ locale, namespace: 'AIHairstyle.faq' });
+  const [messages, tMeta, tPage, tBreadcrumb, tFeatures, tFaq] =
+    await Promise.all([
+      getMessages({ locale }),
+      getTranslations({ locale, namespace: 'AIHairstyle.meta' }),
+      getTranslations({ locale, namespace: 'AIHairstyle.page' }),
+      getTranslations({ locale, namespace: 'AIHairstyle.breadcrumb' }),
+      getTranslations({ locale, namespace: 'AIHairstyle.features' }),
+      getTranslations({ locale, namespace: 'AIHairstyle.faq' }),
+    ]);
+
+  const clientMessages = pickProductMessages(messages, 'AIHairstyle', [
+    'nav',
+    'hero',
+    'studio',
+    'screenshots',
+    'menSpotlight',
+    'faq',
+  ]);
 
   const baseUrl = `https://www.tinykit.app${locale === 'en' ? '' : `/${locale}`}`;
   const pageUrl = `${baseUrl}/ai-hairstyle-studio`;
@@ -107,7 +121,7 @@ export default async function HairstylePage({
   ];
 
   return (
-    <>
+    <NextIntlClientProvider locale={locale} messages={clientMessages}>
       <a
         href='#main-content'
         className='sr-only focus-visible:not-sr-only focus-visible:fixed focus-visible:top-4 focus-visible:left-4 focus-visible:z-[60] focus-visible:px-4 focus-visible:py-2 focus-visible:bg-[#2A1917] focus-visible:text-white focus-visible:rounded-lg focus-visible:font-semibold'
@@ -137,6 +151,6 @@ export default async function HairstylePage({
       </main>
 
       <FooterSection />
-    </>
+    </NextIntlClientProvider>
   );
 }

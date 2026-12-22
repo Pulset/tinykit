@@ -1,6 +1,6 @@
 'use client';
 
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import {
   ChevronLeft,
@@ -9,6 +9,7 @@ import {
   Loader2,
   X,
 } from 'lucide-react';
+import { useEarlyPreload } from '@/lib/use-early-preload';
 import { getScreenshotUrl, screenshots } from '../data/page-data';
 
 export default function ScreenshotsSection() {
@@ -20,6 +21,12 @@ export default function ScreenshotsSection() {
   const [loadedMap, setLoadedMap] = useState<Record<number, boolean>>({});
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const mobileImgRefs = useRef<(HTMLImageElement | null)[]>([]);
+  const sectionRef = useRef<HTMLElement | null>(null);
+  const preloadUrls = useMemo(
+    () => screenshots.map((item) => getScreenshotUrl(locale, item.slug)),
+    [locale],
+  );
+  const preloadReady = useEarlyPreload(sectionRef, preloadUrls);
 
   const active = screenshots[activeIndex];
   const isTransitioning =
@@ -77,6 +84,7 @@ export default function ScreenshotsSection() {
 
   return (
     <section
+      ref={sectionRef}
       id='screenshots'
       className='py-20 sm:py-24 bg-white border-b border-[#EFE2DA] scroll-mt-16'
       aria-labelledby='screenshots-heading'
@@ -153,7 +161,8 @@ export default function ScreenshotsSection() {
                   alt={t(item.titleKey)}
                   width={1320}
                   height={2868}
-                  loading='eager'
+                  loading={preloadReady ? 'eager' : 'lazy'}
+                  fetchPriority='low'
                   decoding='async'
                   className='w-full h-full object-cover block'
                 />
@@ -192,9 +201,9 @@ export default function ScreenshotsSection() {
                   alt={t(item.titleKey)}
                   width={1320}
                   height={2868}
-                  loading='eager'
+                  loading={preloadReady ? 'eager' : 'lazy'}
                   decoding='async'
-                  fetchPriority={idx === 0 ? 'high' : 'low'}
+                  fetchPriority='low'
                   onLoad={() => handleImageLoaded(idx)}
                   onError={() => handleImageError(idx)}
                   aria-hidden={!isActive}

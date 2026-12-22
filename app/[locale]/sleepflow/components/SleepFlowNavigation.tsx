@@ -5,7 +5,7 @@ import Image from 'next/image';
 import { useLocale, useTranslations } from 'next-intl';
 import { Link } from '@/i18n/routing';
 import { Globe, Menu, X } from 'lucide-react';
-import FontAwesomeIcon from '@/app/components/FontAwesomeIcon';
+import AppleIcon from '@/app/components/AppleIcon';
 import { navItems } from '../data/page-data';
 import { productConfig, siteConfig } from '../data/site-config';
 import { getTrackedAppStoreUrl, trackAppStoreClick } from '../lib/analytics';
@@ -159,7 +159,7 @@ export default function SleepFlowNavigation() {
               className='inline-flex items-center gap-2 px-4 h-10 rounded-xl bg-gradient-to-r from-[#6B78E8] to-[#7C8AFF] hover:from-[#7A87F2] hover:to-[#8B98FF] text-white text-sm font-semibold shadow-lg shadow-[#6B78E8]/25 transition-all'
               aria-label={t('downloadAria')}
             >
-              <FontAwesomeIcon name='fab fa-apple' className='text-base' />
+              <AppleIcon className='text-base' />
               <span>{t('download')}</span>
             </a>
           </div>
@@ -223,7 +223,7 @@ export default function SleepFlowNavigation() {
               className='w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-gradient-to-r from-[#6B78E8] to-[#7C8AFF] text-white text-base font-semibold shadow-lg shadow-[#6B78E8]/25 transition-all'
               aria-label={t('downloadAria')}
             >
-              <FontAwesomeIcon name='fab fa-apple' className='text-lg' />
+              <AppleIcon className='text-lg' />
               <span>{t('downloadNow')}</span>
             </a>
           </div>

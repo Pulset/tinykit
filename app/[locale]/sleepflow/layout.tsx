@@ -1,15 +1,8 @@
 import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
-import { Plus_Jakarta_Sans } from 'next/font/google';
+import { plusJakartaSans } from '@/app/fonts/plus-jakarta';
 import { OG_IMAGE_URL } from './data/page-data';
 import { siteConfig } from './data/site-config';
-
-const plusJakartaSans = Plus_Jakarta_Sans({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700', '800'],
-  variable: '--font-sf-sans',
-  display: 'swap',
-});
 
 export async function generateMetadata({
   params,

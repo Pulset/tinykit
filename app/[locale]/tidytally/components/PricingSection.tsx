@@ -1,8 +1,6 @@
-'use client';
-
 import { useTranslations } from 'next-intl';
 import { CheckCircle2 } from 'lucide-react';
-import FontAwesomeIcon from '@/app/components/FontAwesomeIcon';
+import AppleIcon from '@/app/components/AppleIcon';
 import type { ProductConfig } from '../data/site-config';
 
 interface PricingSectionProps {
@@ -64,7 +62,7 @@ export default function PricingSection({ productConfig }: PricingSectionProps) {
               href={productConfig.appStoreUrl}
               className='w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 min-h-[48px] rounded-xl bg-white hover:bg-[#F1F3F6] text-[#141821] text-sm sm:text-base font-semibold border border-[#D4D9E2] transition-colors'
             >
-              <FontAwesomeIcon name='fab fa-apple' className='text-lg' />
+              <AppleIcon className='text-lg' />
               <span>{t('free.cta')}</span>
             </a>
           </div>
@@ -103,7 +101,7 @@ export default function PricingSection({ productConfig }: PricingSectionProps) {
                 href={productConfig.appStoreUrl}
                 className='w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 min-h-[48px] rounded-xl bg-[#0058BC] hover:bg-[#006EE6] text-white text-sm sm:text-base font-semibold shadow-md shadow-[#0058BC]/20 transition-colors'
               >
-                <FontAwesomeIcon name='fab fa-apple' className='text-lg' />
+                <AppleIcon className='text-lg' />
                 <span>{t('pro.cta')}</span>
               </a>
               <p className='text-xs text-[#6B7280] mt-3 text-center leading-relaxed'>

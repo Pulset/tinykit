@@ -2,7 +2,7 @@
 
 import Image from 'next/image';
 import { useLocale, useTranslations } from 'next-intl';
-import FontAwesomeIcon from '@/app/components/FontAwesomeIcon';
+import AppleIcon from '@/app/components/AppleIcon';
 import { siteConfig, type ProductConfig } from '../data/site-config';
 import { getTrackedAppStoreUrl, trackAppStoreClick } from '../lib/analytics';
 
@@ -68,11 +68,7 @@ export default function DownloadSection({
               aria-label={t('ctaAria')}
               className='inline-flex items-center justify-center gap-2.5 px-7 py-4 min-h-[52px] rounded-xl bg-gradient-to-r from-[#6B78E8] to-[#7C8AFF] hover:from-[#7A87F2] hover:to-[#8B98FF] text-white text-base font-bold shadow-xl shadow-[#6B78E8]/35 transition-all hover:scale-[1.02] active:scale-[0.98]'
             >
-              <FontAwesomeIcon
-                name='fab fa-apple'
-                className='text-xl'
-                aria-hidden='true'
-              />
+              <AppleIcon className='text-xl' />
               <span>{t('cta')}</span>
             </a>
 

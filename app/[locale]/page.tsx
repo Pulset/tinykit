@@ -1,12 +1,26 @@
-import { useTranslations } from 'next-intl';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
+import { Inter } from 'next/font/google';
 import { Link } from '@/i18n/routing';
 import Image from 'next/image';
 
-export default function HomePage() {
-  const t = useTranslations('Index');
+const inter = Inter({
+  subsets: ['latin'],
+  display: 'swap',
+});
+
+export default async function HomePage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+  const t = await getTranslations({ locale, namespace: 'Index' });
 
   return (
-    <div className='min-h-screen bg-gradient-to-br from-purple-50 via-white to-blue-50'>
+    <div
+      className={`${inter.className} min-h-screen bg-gradient-to-br from-purple-50 via-white to-blue-50`}
+    >
       {/* Header */}
       <header className='container mx-auto px-6 py-8'>
         <div className='flex items-center justify-between'>

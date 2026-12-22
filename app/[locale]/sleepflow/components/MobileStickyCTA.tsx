@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react';
 import Image from 'next/image';
 import { useLocale, useTranslations } from 'next-intl';
-import FontAwesomeIcon from '@/app/components/FontAwesomeIcon';
+import AppleIcon from '@/app/components/AppleIcon';
 import { siteConfig, type ProductConfig } from '../data/site-config';
 import { getTrackedAppStoreUrl, trackAppStoreClick } from '../lib/analytics';
 
@@ -85,11 +85,7 @@ export default function MobileStickyCTA({
             tabIndex={visible ? 0 : -1}
             className='inline-flex items-center justify-center gap-1.5 px-4 h-10 rounded-xl bg-gradient-to-r from-[#6B78E8] to-[#7C8AFF] text-white text-xs font-bold shrink-0 shadow-md shadow-[#6B78E8]/30'
           >
-            <FontAwesomeIcon
-              name='fab fa-apple'
-              className='text-sm'
-              aria-hidden='true'
-            />
+            <AppleIcon className='text-sm' />
             <span>{t('cta')}</span>
           </a>
         </div>

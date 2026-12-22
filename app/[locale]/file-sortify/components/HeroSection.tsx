@@ -1,5 +1,3 @@
-'use client';
-
 import { useTranslations } from 'next-intl';
 import {
   ArrowDown,
@@ -8,7 +6,7 @@ import {
   PlayCircle,
   Sparkles,
 } from 'lucide-react';
-import FontAwesomeIcon from '@/app/components/FontAwesomeIcon';
+import AppleIcon from '@/app/components/AppleIcon';
 import { productConfig } from '../data/site-config';
 import OrganizerDemo from './OrganizerDemo';
 
@@ -62,11 +60,7 @@ export default function HeroSection() {
               className='w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 min-h-[50px] rounded-xl bg-[#18181B] hover:bg-[#27272A] text-white text-base font-semibold shadow-md shadow-[#18181B]/15 transition-all'
               aria-label={t('ctaDownloadAria')}
             >
-              <FontAwesomeIcon
-                name='fab fa-apple'
-                className='text-xl'
-                aria-hidden='true'
-              />
+              <AppleIcon className='text-xl' />
               <span>{t('ctaDownload')}</span>
             </a>
 

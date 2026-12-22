@@ -1,6 +1,6 @@
 'use client';
 
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import {
   ChevronLeft,
@@ -11,6 +11,7 @@ import {
   Tablet,
   X,
 } from 'lucide-react';
+import { useEarlyPreload } from '@/lib/use-early-preload';
 import {
   getIpadScreenshotUrl,
   getScreenshotUrl,
@@ -30,9 +31,20 @@ export default function ScreenshotsSection() {
   const [loadedMap, setLoadedMap] = useState<Record<string, boolean>>({});
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const mobileImgRefs = useRef<(HTMLImageElement | null)[]>([]);
+  const sectionRef = useRef<HTMLElement | null>(null);
 
   const items = device === 'iphone' ? screenshots : ipadScreenshots;
   const isIpad = device === 'ipad';
+  const preloadUrls = useMemo(
+    () =>
+      (isIpad ? ipadScreenshots : screenshots).map((item) =>
+        isIpad
+          ? getIpadScreenshotUrl(locale, item.slug)
+          : getScreenshotUrl(locale, item.slug),
+      ),
+    [isIpad, locale],
+  );
+  const preloadReady = useEarlyPreload(sectionRef, preloadUrls);
   const safeIndex = activeIndex < items.length ? activeIndex : 0;
   const active = items[safeIndex];
 
@@ -105,6 +117,7 @@ export default function ScreenshotsSection() {
 
   return (
     <section
+      ref={sectionRef}
       id='screenshots'
       className='py-20 sm:py-24 bg-[#0C0E1A] border-b border-white/[0.07] scroll-mt-16'
       aria-labelledby='screenshots-heading'
@@ -227,7 +240,8 @@ export default function ScreenshotsSection() {
                   alt={t(item.titleKey)}
                   width={isIpad ? 1400 : 1320}
                   height={isIpad ? 1867 : 2868}
-                  loading='eager'
+                  loading={preloadReady ? 'eager' : 'lazy'}
+                  fetchPriority='low'
                   decoding='async'
                   className='w-full h-full object-cover block'
                 />
@@ -274,9 +288,9 @@ export default function ScreenshotsSection() {
                   alt={t(item.titleKey)}
                   width={isIpad ? 1400 : 1320}
                   height={isIpad ? 1867 : 2868}
-                  loading='eager'
+                  loading={preloadReady ? 'eager' : 'lazy'}
                   decoding='async'
-                  fetchPriority={idx === 0 ? 'high' : 'low'}
+                  fetchPriority='low'
                   onLoad={() => handleImageLoaded(idx)}
                   onError={() => handleImageError(idx)}
                   aria-hidden={!isActive}

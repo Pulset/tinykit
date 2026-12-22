@@ -19,7 +19,7 @@
   background-color: var(--hs-bg);
   color: var(--hs-ink);
   font-family:
-    var(--font-hs-sans),
+    var(--font-plus-jakarta),
     -apple-system,
     BlinkMacSystemFont,
     'PingFang SC',
@@ -30,7 +30,7 @@
 
 .hs-display {
   font-family:
-    var(--font-hs-sans),
+    var(--font-plus-jakarta),
     -apple-system,
     BlinkMacSystemFont,
     'PingFang SC',
