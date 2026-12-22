@@ -10,12 +10,17 @@ import PricingSection from './components/PricingSection';
 import FaqSection from './components/FaqSection';
 import DownloadSection from './components/DownloadSection';
 import FooterSection from './components/FooterSection';
+import MobileStickyCTA from './components/MobileStickyCTA';
 import {
   features,
   getScreenshotUrl,
   screenshots,
 } from './data/page-data';
 import { productConfig, siteConfig } from './data/site-config';
+import { fetchSleepFlowRating } from './lib/app-store-rating';
+
+// Revalidate daily so genuine App Store ratings surface automatically once published.
+export const revalidate = 86400;
 
 export default async function SleepFlowPage({
   params,
@@ -24,17 +29,15 @@ export default async function SleepFlowPage({
 }) {
   const { locale } = await params;
 
-  const tMeta = await getTranslations({ locale, namespace: 'SleepFlow.meta' });
-  const tPage = await getTranslations({ locale, namespace: 'SleepFlow.page' });
-  const tBreadcrumb = await getTranslations({
-    locale,
-    namespace: 'SleepFlow.breadcrumb',
-  });
-  const tFeatures = await getTranslations({
-    locale,
-    namespace: 'SleepFlow.features',
-  });
-  const tFaq = await getTranslations({ locale, namespace: 'SleepFlow.faq' });
+  const [tMeta, tPage, tBreadcrumb, tFeatures, tFaq, liveRating] =
+    await Promise.all([
+      getTranslations({ locale, namespace: 'SleepFlow.meta' }),
+      getTranslations({ locale, namespace: 'SleepFlow.page' }),
+      getTranslations({ locale, namespace: 'SleepFlow.breadcrumb' }),
+      getTranslations({ locale, namespace: 'SleepFlow.features' }),
+      getTranslations({ locale, namespace: 'SleepFlow.faq' }),
+      fetchSleepFlowRating(locale),
+    ]);
 
   const baseUrl = `https://www.tinykit.app${locale === 'en' ? '' : `/${locale}`}`;
   const pageUrl = `${baseUrl}/sleepflow`;
@@ -54,35 +57,47 @@ export default async function SleepFlowPage({
     getScreenshotUrl(locale, s.slug),
   );
 
-  const schemas = [
-    {
-      '@context': 'https://schema.org',
-      '@type': 'SoftwareApplication',
-      name: tMeta('applicationName'),
-      applicationCategory: 'HealthAndFitnessApplication',
-      operatingSystem: 'iOS 17.6+',
-      softwareVersion: productConfig.version,
-      description: tMeta('jsonLdDescription'),
-      url: pageUrl,
-      image: siteConfig.logo,
-      screenshot: screenshotUrls,
-      downloadUrl: `https://www.tinykit.app${productConfig.appStoreUrl}`,
-      inLanguage: locale,
-      featureList,
-      author: {
-        '@type': 'Organization',
-        name: 'TinyKit',
-        url: 'https://www.tinykit.app',
-      },
-      offers: {
-        '@type': 'Offer',
-        name: 'Free Download with Optional SleepFlow Premium',
-        price: '0',
-        priceCurrency: 'USD',
-        availability: 'https://schema.org/InStock',
-        url: `https://www.tinykit.app${productConfig.appStoreUrl}`,
-      },
+  const softwareAppSchema: Record<string, unknown> = {
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    name: tMeta('applicationName'),
+    applicationCategory: 'HealthAndFitnessApplication',
+    operatingSystem: 'iOS 17.6+',
+    softwareVersion: productConfig.version,
+    description: tMeta('jsonLdDescription'),
+    url: pageUrl,
+    image: siteConfig.logo,
+    screenshot: screenshotUrls,
+    downloadUrl: `https://www.tinykit.app${productConfig.appStoreUrl}`,
+    inLanguage: locale,
+    featureList,
+    author: {
+      '@type': 'Organization',
+      name: 'TinyKit',
+      url: 'https://www.tinykit.app',
     },
+    offers: {
+      '@type': 'Offer',
+      name: 'Free Download with Optional SleepFlow Premium',
+      price: '0',
+      priceCurrency: 'USD',
+      availability: 'https://schema.org/InStock',
+      url: `https://www.tinykit.app${productConfig.appStoreUrl}`,
+    },
+  };
+
+  if (liveRating) {
+    softwareAppSchema.aggregateRating = {
+      '@type': 'AggregateRating',
+      ratingValue: liveRating.ratingValue,
+      ratingCount: String(liveRating.ratingCount),
+      bestRating: '5',
+      worstRating: '1',
+    };
+  }
+
+  const schemas = [
+    softwareAppSchema,
     {
       '@context': 'https://schema.org',
       '@type': 'FAQPage',
@@ -133,7 +148,7 @@ export default async function SleepFlowPage({
         className='bg-[#0A0B14] text-[#E7E9F5] selection:bg-[#6B78E8]/40 selection:text-white overflow-x-hidden'
         lang={locale}
       >
-        <HeroSection productConfig={productConfig} />
+        <HeroSection productConfig={productConfig} rating={liveRating} />
         <ScreenshotsSection />
         <AIDemoSection />
         <FeaturesSection features={features} />
@@ -143,6 +158,7 @@ export default async function SleepFlowPage({
       </main>
 
       <FooterSection siteConfig={siteConfig} productConfig={productConfig} />
+      <MobileStickyCTA productConfig={productConfig} />
     </>
   );
 }

@@ -2,7 +2,7 @@ import type { AccentName } from '../constants';
 
 export const CDN_BASE = 'https://cdn.tinykit.app/sleepflow/v1.0.1';
 
-// Localized screenshots available in R2; Russian falls back cleanly to English.
+// All 9 website locales now have dedicated localized WebP screenshots on R2.
 export const SUPPORTED_SCREENSHOT_LOCALES = [
   'en',
   'zh',
@@ -12,6 +12,7 @@ export const SUPPORTED_SCREENSHOT_LOCALES = [
   'pt',
   'de',
   'fr',
+  'ru',
 ] as const;
 
 export type ScreenshotLocale = (typeof SUPPORTED_SCREENSHOT_LOCALES)[number];
@@ -30,6 +31,11 @@ export function getScreenshotUrl(locale: string, slug: string): string {
 export function getRawScreenUrl(locale: string, slug: string): string {
   const imgLocale = resolveScreenshotLocale(locale);
   return `${CDN_BASE}/raw/${imgLocale}/${slug}`;
+}
+
+export function getIpadScreenshotUrl(locale: string, slug: string): string {
+  const ipadLocale = locale === 'zh' ? 'zh' : 'en';
+  return `${CDN_BASE}/ipad/${ipadLocale}/${slug}`;
 }
 
 export const HERO_BACKDROP_URL = `${CDN_BASE}/hero-backdrop.webp`;
@@ -78,6 +84,30 @@ export const screenshots: ScreenshotItem[] = [
     tabKey: 'items.4.tab',
     titleKey: 'items.4.title',
     descKey: 'items.4.desc',
+  },
+];
+
+export const ipadScreenshots: ScreenshotItem[] = [
+  {
+    id: 'ipad-sounds',
+    slug: '01_sounds.webp',
+    tabKey: 'ipadItems.0.tab',
+    titleKey: 'ipadItems.0.title',
+    descKey: 'ipadItems.0.desc',
+  },
+  {
+    id: 'ipad-ai',
+    slug: '02_ai.webp',
+    tabKey: 'ipadItems.1.tab',
+    titleKey: 'ipadItems.1.title',
+    descKey: 'ipadItems.1.desc',
+  },
+  {
+    id: 'ipad-mixer',
+    slug: '03_mixer.webp',
+    tabKey: 'ipadItems.2.tab',
+    titleKey: 'ipadItems.2.title',
+    descKey: 'ipadItems.2.desc',
   },
 ];
 
@@ -186,6 +216,7 @@ export const SOUND_CATEGORIES: SoundCategoryId[] = [
 export interface AIPresetConfig {
   id: string;
   index: number;
+  audioTracks: [string, string, string];
   defaultVolumes: [number, number, number];
   waveform: number[];
 }
@@ -194,6 +225,7 @@ export const AI_PRESETS: AIPresetConfig[] = [
   {
     id: 'tent-rain',
     index: 0,
+    audioTracks: ['ai_tent_rain', 'gentle_rain', 'fire'],
     defaultVolumes: [74, 84, 48],
     waveform: [
       0.38, 0.62, 0.78, 0.55, 0.92, 0.48, 0.74, 0.96, 0.64, 0.52, 0.86, 0.42,
@@ -203,6 +235,7 @@ export const AI_PRESETS: AIPresetConfig[] = [
   {
     id: 'cabin-snowstorm',
     index: 1,
+    audioTracks: ['ai_snow_cabin', 'wind_in_trees', 'soft_piano_loop'],
     defaultVolumes: [80, 62, 42],
     waveform: [
       0.48, 0.44, 0.68, 0.82, 0.54, 0.72, 0.88, 0.6, 0.46, 0.78, 0.94, 0.56,
@@ -212,6 +245,7 @@ export const AI_PRESETS: AIPresetConfig[] = [
   {
     id: 'sleeper-train',
     index: 2,
+    audioTracks: ['train_distant', 'light_rain', 'brown_noise'],
     defaultVolumes: [78, 66, 36],
     waveform: [
       0.52, 0.6, 0.56, 0.72, 0.64, 0.58, 0.76, 0.68, 0.6, 0.74, 0.66, 0.58,

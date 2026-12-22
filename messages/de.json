@@ -699,7 +699,7 @@
     "heroTitle": "Entwicklung minimalistischer und praktischer Apps",
     "rights": "Alle Rechte vorbehalten.",
     "sleepFlow": "SleepFlow",
-    "sleepFlowDesc": "White Noise und Ambient-Sounds für besseren Schlaf. Mische Regen, Natur und White Noise, erzeuge individuelle KI-Soundscapes und schlafe mit einem Sleep-Timer ein.",
+    "sleepFlowDesc": "KI-Schlafklänge aus einem Satz & nahtloser 3-Spur-White-Noise-Mixer für iOS. 20+ Offline-Klänge und sanfter Fade-out-Timer – werbefrei und ohne Login.",
     "title": "TinyKit - Entwicklung minimalistischer und praktischer Apps",
     "tidyTally": "TidyTally",
     "tidyTallyDesc": "100 % Offline-Tool für Mac zum Umbenennen und Auswerten von PDF-Belegen & E-Rechnungen (ZUGFeRD, XRechnung, Factur-X) mit Duplikaterkennung, Excel-Export und A4-Sammeldruck."
@@ -787,7 +787,10 @@
         "ai": "KI-Audio",
         "sounds": "Klänge"
       },
-      "previewAria": "SleepFlow-Bildschirmvorschau wechseln"
+      "previewAria": "SleepFlow-Bildschirmvorschau wechseln",
+      "ctaListen": "Live anhören",
+      "ctaListenAria": "Zur Live-Hörprobe des 3-Spur-Mixers springen",
+      "ratingBadge": "{rating} im App Store ({count})"
     },
     "screenshots": {
       "eyebrow": "Einblick in SleepFlow v1.0.1",
@@ -823,6 +826,26 @@
           "tab": "Meine Mixe",
           "title": "Mixe speichern und die ganze Nacht hören.",
           "desc": "Starte Routinen für Schlaf, Fokus oder Baby mit einem Tipp—stabil im Hintergrund und am Sperrbildschirm."
+        }
+      },
+      "deviceSwitchAria": "Zwischen iPhone- und iPad-Screenshots wechseln",
+      "deviceIphone": "iPhone",
+      "deviceIpad": "iPad",
+      "ipadItems": {
+        "0": {
+          "tab": "Klangübersicht",
+          "title": "Alle 21 Klänge im Überblick auf dem iPad",
+          "desc": "Regen, Ventilator, Braunes & Weißes Rauschen übersichtlich auf dem großen Display."
+        },
+        "1": {
+          "tab": "KI-Audio",
+          "title": "KI-Klangwelten in einem Satz auf dem iPad",
+          "desc": "Beschreibe deine Szene oder tippe eine Vorlage an für einen nahtlosen Loop."
+        },
+        "2": {
+          "tab": "3-Spur-Mixer",
+          "title": "Präzises 3-Spur-Mixing auf dem iPad",
+          "desc": "Mische bis zu 3 Spuren mit feinen Reglern und stabiler Hintergrundwiedergabe."
         }
       }
     },
@@ -860,7 +883,15 @@
       "layersCount": "3/3",
       "timerSummary": "30 Min · 5 Min sanftes Ausblenden",
       "interactiveHint": "Vorlage wählen oder Regler verschieben",
-      "quotaNote": "SleepFlow Premium enthält monatlich 5 KI-Klangwelt-Generierungen. Jeder generierte Track bleibt in deiner Bibliothek und lässt sich frei mit integrierten Klängen mischen."
+      "quotaNote": "SleepFlow Premium enthält monatlich 5 KI-Klangwelt-Generierungen. Jeder generierte Track bleibt in deiner Bibliothek und lässt sich frei mit integrierten Klängen mischen.",
+      "liveAudioBadge": "Echte 3-Spur-Hörprobe",
+      "playingStatus": "Live-Audio aktiv",
+      "listenPrompt": "Zum Anhören auf Play tippen",
+      "playLabel": "Anhören",
+      "pauseLabel": "Pause",
+      "playPreviewAria": "Live-Hörprobe des 3-Spur-Mixers starten",
+      "pausePreviewAria": "Live-Hörprobe pausieren",
+      "audioError": "Audiovorschau in diesem Browser nicht verfügbar."
     },
     "features": {
       "eyebrow": "Alles Wichtige, nichts im Weg",
@@ -926,7 +957,8 @@
         "hush_shh": "Sanftes Schhh",
         "lullaby_basic": "Einfaches Schlaflied",
         "soft_piano_loop": "Sanfte Klavierschleife"
-      }
+      },
+      "tapToListen": "Tippen zum Anhören"
     },
     "pricing": {
       "eyebrow": "Einfach & transparent",
@@ -1009,7 +1041,12 @@
       "supportLink": "Support",
       "privacyLink": "Datenschutz",
       "termsLink": "Nutzungsbedingungen",
-      "copyright": "© {year} SleepFlow. Entwickelt von <link>TinyKit</link>."
+      "copyright": "© {year} SleepFlow. Entwickelt von <link>TinyKit</link>.",
+      "backHome": "Zurück zu SleepFlow"
+    },
+    "sticky": {
+      "tagline": "Werbefrei · Kein Login · Kostenlos",
+      "cta": "Gratis laden"
     }
   },
   "StructuredData": {

@@ -28,11 +28,13 @@ export async function GET(
 
   const country = request.headers.get('x-vercel-ip-country')?.toLowerCase();
   const storefront = country && /^[a-z]{2}$/.test(country) ? country : 'us';
+  const rawSrc = new URL(request.url).searchParams.get('src') ?? 'direct';
+  const src = /^[a-z0-9_-]{1,32}$/i.test(rawSrc) ? rawSrc : 'unknown';
   const response = NextResponse.redirect(
     `https://apps.apple.com/${storefront}/app/id${appId}`,
     307,
   );
-  console.log({ country, appId });
+  console.log({ country, product, appId, src });
   response.headers.set('Cache-Control', 'private, no-store');
   return response;
 }

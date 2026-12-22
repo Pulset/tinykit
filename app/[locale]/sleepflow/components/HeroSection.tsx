@@ -3,12 +3,12 @@
 import { useState } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import {
-  Images,
   Layers,
   Moon,
   ShieldCheck,
   SlidersHorizontal,
   Sparkles,
+  Star,
   Volume2,
   WifiOff,
 } from 'lucide-react';
@@ -19,9 +19,12 @@ import {
   HERO_PREVIEW_SCREENS,
 } from '../data/page-data';
 import type { ProductConfig } from '../data/site-config';
+import type { AppStoreRating } from '../lib/app-store-rating';
+import { getTrackedAppStoreUrl, trackAppStoreClick } from '../lib/analytics';
 
 interface HeroSectionProps {
   productConfig: ProductConfig;
+  rating?: AppStoreRating | null;
 }
 
 const STAR_POSITIONS = [
@@ -40,7 +43,10 @@ const TAB_ICONS = {
   sounds: Volume2,
 } as const;
 
-export default function HeroSection({ productConfig }: HeroSectionProps) {
+export default function HeroSection({
+  productConfig,
+  rating,
+}: HeroSectionProps) {
   const t = useTranslations('SleepFlow.hero');
   const locale = useLocale();
   const [activeScreenIdx, setActiveScreenIdx] = useState(0);
@@ -124,11 +130,15 @@ export default function HeroSection({ productConfig }: HeroSectionProps) {
             </p>
 
             {/* Primary + Secondary CTAs */}
-            <div className='flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 mb-8'>
+            <div
+              id='hero-cta-sentinel'
+              className='flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 mb-8'
+            >
               <a
-                href={productConfig.appStoreUrl}
+                href={getTrackedAppStoreUrl('hero', productConfig.appStoreUrl)}
                 target='_blank'
                 rel='noopener noreferrer'
+                onClick={() => trackAppStoreClick('hero', locale)}
                 aria-label={t('ctaDownloadAria')}
                 className='w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 min-h-[52px] rounded-xl bg-gradient-to-r from-[#6B78E8] to-[#7C8AFF] hover:from-[#7A87F2] hover:to-[#8B98FF] text-white text-base font-semibold shadow-xl shadow-[#6B78E8]/30 transition-all hover:scale-[1.02] active:scale-[0.98]'
               >
@@ -141,17 +151,28 @@ export default function HeroSection({ productConfig }: HeroSectionProps) {
               </a>
 
               <a
-                href='#screenshots'
-                aria-label={t('ctaScreenshotsAria')}
+                href='#ai'
+                aria-label={t('ctaListenAria')}
                 className='w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 min-h-[52px] rounded-xl bg-white/[0.05] hover:bg-white/[0.1] text-[#E7E9F5] text-base font-semibold border border-white/15 transition-colors'
               >
-                <Images className='w-4 h-4 text-[#97A3FF]' />
-                <span>{t('ctaScreenshots')}</span>
+                <Volume2 className='w-4 h-4 text-[#97A3FF]' />
+                <span>{t('ctaListen')}</span>
               </a>
             </div>
 
-            {/* 3-Item Zero-Friction Trust Strip */}
+            {/* 3-Item Zero-Friction Trust Strip (+ Live App Store Rating once available) */}
             <div className='flex flex-wrap items-center justify-center lg:justify-start gap-x-6 gap-y-2.5 text-xs sm:text-sm text-[#B3B8D4]'>
+              {rating && (
+                <span className='inline-flex items-center gap-1.5 text-[#FFD29A] font-semibold'>
+                  <Star className='w-4 h-4 fill-current' />
+                  <span>
+                    {t('ratingBadge', {
+                      rating: rating.ratingValue,
+                      count: rating.ratingCount,
+                    })}
+                  </span>
+                </span>
+              )}
               <span className='inline-flex items-center gap-1.5'>
                 <ShieldCheck className='w-4 h-4 text-[#6FD39A]' />
                 <span>{t('trust1')}</span>

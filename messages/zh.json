@@ -699,7 +699,7 @@
     "heroTitle": "打造极简实用的应用程序",
     "rights": "版权所有。",
     "sleepFlow": "SleepFlow",
-    "sleepFlowDesc": "助眠的白噪音与环境音。混合雨声、自然声与白噪音，用 AI 生成专属声景，配合睡眠定时器安然入睡。",
+    "sleepFlowDesc": "一句话 AI 定制助眠声景与三轨无缝白噪音混音器（iOS）。内置 20+ 离线自然声源与柔和定时淡出，零广告、免登录，打开即听。",
     "title": "TinyKit - 打造极简实用的应用程序",
     "tidyTally": "TidyTally",
     "tidyTallyDesc": "100% 离线运行的 Mac 账单与电子发票整理工具。支持数电票 OFD/XML、欧洲 ZUGFeRD/XRechnung 与 PDF 批量规范重命名、智能查重、一键导出报销 Excel 与 A4 拼版打印。"
@@ -787,7 +787,10 @@
         "ai": "AI 声景",
         "sounds": "纯净音库"
       },
-      "previewAria": "切换 SleepFlow 实机界面预览"
+      "previewAria": "切换 SleepFlow 实机界面预览",
+      "ctaListen": "在线试听",
+      "ctaListenAria": "跳转到三轨真实混音试听区",
+      "ratingBadge": "App Store {rating} 分（{count} 条评分）"
     },
     "screenshots": {
       "eyebrow": "SleepFlow v1.0.1 实机界面",
@@ -823,6 +826,26 @@
           "tab": "收藏伴睡",
           "title": "收藏专属组合，锁屏后台整夜陪伴",
           "desc": "将助眠、专注、壁炉与哄睡组合一键收藏，熄屏与后台稳定运行，锁屏随时控制。"
+        }
+      },
+      "deviceSwitchAria": "切换 iPhone 与 iPad 应用截图",
+      "deviceIphone": "iPhone",
+      "deviceIpad": "iPad",
+      "ipadItems": {
+        "0": {
+          "tab": "全景声库",
+          "title": "iPad 大屏一览全部精选声源",
+          "desc": "21 种雨声、白/粉/棕噪音、风扇与自然环境音一屏排布，轻点即播。"
+        },
+        "1": {
+          "tab": "AI 声景",
+          "title": "iPad 一句话生成专属助眠声景",
+          "desc": "输入脑海里的安静画面或点选场景预设，轻松定制可无缝循环的环境音。"
+        },
+        "2": {
+          "tab": "三轨混音",
+          "title": "iPad 三轨独立精细混音",
+          "desc": "在宽屏悬浮面板中细腻微调 3 轨音量比例，配合柔和淡出安心入眠。"
         }
       }
     },
@@ -860,7 +883,15 @@
       "layersCount": "3/3",
       "timerSummary": "30 分钟定时 · 结束前淡出 5 分钟",
       "interactiveHint": "可切换预设或拖动滑块体验混音配比",
-      "quotaNote": "SleepFlow 高级版每月包含 5 次 AI 专属声景生成额度，生成的音轨将保存至你的 AI 音库并可与任意内置声音无缝叠轨。"
+      "quotaNote": "SleepFlow 高级版每月包含 5 次 AI 专属声景生成额度，生成的音轨将保存至你的 AI 音库并可与任意内置声音无缝叠轨。",
+      "liveAudioBadge": "真实三轨在线试听",
+      "playingStatus": "正在实时播放",
+      "listenPrompt": "点击试听真实三轨混音",
+      "playLabel": "试听混音",
+      "pauseLabel": "暂停",
+      "playPreviewAria": "播放三轨真实混音试听",
+      "pausePreviewAria": "暂停三轨真实混音试听",
+      "audioError": "当前浏览器暂不支持在线试听，可尝试切换 Safari 或 Chrome。"
     },
     "features": {
       "eyebrow": "少即是多，专注每一晚的安稳",
@@ -926,7 +957,8 @@
         "hush_shh": "轻柔嘘声",
         "lullaby_basic": "简单摇篮曲",
         "soft_piano_loop": "柔和钢琴循环"
-      }
+      },
+      "tapToListen": "点击即可试听"
     },
     "pricing": {
       "eyebrow": "清晰透明，无隐藏套路",
@@ -1009,7 +1041,12 @@
       "supportLink": "技术支持",
       "privacyLink": "隐私政策",
       "termsLink": "服务条款",
-      "copyright": "© {year} SleepFlow。由 <link>TinyKit</link> 打造。"
+      "copyright": "© {year} SleepFlow。由 <link>TinyKit</link> 打造。",
+      "backHome": "返回 SleepFlow"
+    },
+    "sticky": {
+      "tagline": "免登录 · 零广告 · iOS 免费下载",
+      "cta": "免费下载"
     }
   },
   "StructuredData": {

@@ -1,9 +1,10 @@
 'use client';
 
 import Image from 'next/image';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import FontAwesomeIcon from '@/app/components/FontAwesomeIcon';
 import { siteConfig, type ProductConfig } from '../data/site-config';
+import { getTrackedAppStoreUrl, trackAppStoreClick } from '../lib/analytics';
 
 interface DownloadSectionProps {
   productConfig: ProductConfig;
@@ -13,6 +14,7 @@ export default function DownloadSection({
   productConfig,
 }: DownloadSectionProps) {
   const t = useTranslations('SleepFlow.download');
+  const locale = useLocale();
 
   return (
     <section
@@ -56,9 +58,13 @@ export default function DownloadSection({
             </p>
 
             <a
-              href={productConfig.appStoreUrl}
+              href={getTrackedAppStoreUrl(
+                'download',
+                productConfig.appStoreUrl,
+              )}
               target='_blank'
               rel='noopener noreferrer'
+              onClick={() => trackAppStoreClick('download', locale)}
               aria-label={t('ctaAria')}
               className='inline-flex items-center justify-center gap-2.5 px-7 py-4 min-h-[52px] rounded-xl bg-gradient-to-r from-[#6B78E8] to-[#7C8AFF] hover:from-[#7A87F2] hover:to-[#8B98FF] text-white text-base font-bold shadow-xl shadow-[#6B78E8]/35 transition-all hover:scale-[1.02] active:scale-[0.98]'
             >

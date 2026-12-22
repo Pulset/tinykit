@@ -1,9 +1,10 @@
 'use client';
 
 import Image from 'next/image';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import { Link } from '@/i18n/routing';
 import type { SiteConfig, ProductConfig } from '../data/site-config';
+import { getTrackedAppStoreUrl, trackAppStoreClick } from '../lib/analytics';
 
 interface FooterSectionProps {
   siteConfig: SiteConfig;
@@ -15,10 +16,11 @@ export default function FooterSection({
   productConfig,
 }: FooterSectionProps) {
   const t = useTranslations('SleepFlow.footer');
+  const locale = useLocale();
 
   return (
     <footer
-      className='bg-[#0C0E1A] border-t border-white/[0.08] py-10 sm:py-12'
+      className='bg-[#0C0E1A] border-t border-white/[0.08] py-10 sm:py-12 pb-24 md:pb-12'
       role='contentinfo'
     >
       <div className='max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center'>
@@ -42,9 +44,10 @@ export default function FooterSection({
           aria-label='Footer navigation'
         >
           <a
-            href={productConfig.appStoreUrl}
+            href={getTrackedAppStoreUrl('footer', productConfig.appStoreUrl)}
             target='_blank'
             rel='noopener noreferrer'
+            onClick={() => trackAppStoreClick('footer', locale)}
             className='hover:text-[#97A3FF] transition-colors py-1'
           >
             {t('downloadLink')}

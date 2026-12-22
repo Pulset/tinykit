@@ -700,7 +700,7 @@
     "rights": "Todos os direitos reservados.",
     "title": "TinyKit - Criando aplicativos minimalistas e práticos",
     "sleepFlow": "SleepFlow",
-    "sleepFlowDesc": "Ruído branco e sons ambientais para dormir melhor. Misture chuva, natureza e ruído branco, gere paisagens sonoras com IA e adormeça com um temporizador.",
+    "sleepFlowDesc": "Paisagens sonoras para dormir com IA em uma frase e mixer contínuo de 3 camadas para iOS. 20+ sons offline e timer com fade-out suave, sem anúncios nem login.",
     "tidyTally": "TidyTally",
     "tidyTallyDesc": "Organizador 100% offline de faturas PDF, recibos e faturas eletrônicas para Mac. Renomeie em lote, detecte duplicatas e exporte planilhas Excel ou PDFs em A4."
   },
@@ -799,7 +799,10 @@
         "ai": "Áudio IA",
         "sounds": "Sons"
       },
-      "previewAria": "Alternar prévia de tela do SleepFlow"
+      "previewAria": "Alternar prévia de tela do SleepFlow",
+      "ctaListen": "Ouvir ao vivo",
+      "ctaListenAria": "Ir para a prévia de áudio real de 3 camadas",
+      "ratingBadge": "{rating} na App Store ({count})"
     },
     "screenshots": {
       "eyebrow": "Por dentro do SleepFlow v1.0.1",
@@ -835,6 +838,26 @@
           "tab": "Meus mixes",
           "title": "Salve seus mixes e toque a noite toda.",
           "desc": "Atalhos em um toque para dormir, focar ou acalmar o bebê, rodando com estabilidade na tela bloqueada."
+        }
+      },
+      "deviceSwitchAria": "Alternar entre capturas de iPhone e iPad",
+      "deviceIphone": "iPhone",
+      "deviceIpad": "iPad",
+      "ipadItems": {
+        "0": {
+          "tab": "Biblioteca",
+          "title": "Biblioteca completa de sons no iPad",
+          "desc": "Veja todos os 21 sons de chuva, ventilador e ruído branco/marrom na tela grande."
+        },
+        "1": {
+          "tab": "Áudio IA",
+          "title": "Paisagens sonoras com IA em 1 frase no iPad",
+          "desc": "Descreva o cenário ou escolha um preset para gerar seu loop contínuo."
+        },
+        "2": {
+          "tab": "Mixer 3x",
+          "title": "Mixagem precisa de 3 camadas no iPad",
+          "desc": "Combine até 3 faixas com sliders independentes e reprodução contínua em segundo plano."
         }
       }
     },
@@ -872,7 +895,15 @@
       "layersCount": "3/3",
       "timerSummary": "30 min · fade-out suave de 5 min",
       "interactiveHint": "Toque em um preset ou arraste os sliders",
-      "quotaNote": "O SleepFlow Premium inclui 5 gerações mensais de paisagens sonoras com IA. Cada faixa fica salva na sua biblioteca e pode ser combinada com sons integrados."
+      "quotaNote": "O SleepFlow Premium inclui 5 gerações mensais de paisagens sonoras com IA. Cada faixa fica salva na sua biblioteca e pode ser combinada com sons integrados.",
+      "liveAudioBadge": "Prévia de áudio real em 3 camadas",
+      "playingStatus": "Tocando ao vivo",
+      "listenPrompt": "Toque em ouvir para testar o áudio",
+      "playLabel": "Ouvir agora",
+      "pauseLabel": "Pausar",
+      "playPreviewAria": "Tocar prévia de áudio de 3 camadas",
+      "pausePreviewAria": "Pausar prévia de áudio de 3 camadas",
+      "audioError": "Prévia de áudio indisponível neste navegador."
     },
     "features": {
       "eyebrow": "Tudo o que importa, sem distrações",
@@ -938,7 +969,8 @@
         "hush_shh": "Shhh suave",
         "lullaby_basic": "Canção de ninar simples",
         "soft_piano_loop": "Loop de piano suave"
-      }
+      },
+      "tapToListen": "Toque para ouvir"
     },
     "pricing": {
       "eyebrow": "Simples e transparente",
@@ -1021,7 +1053,12 @@
       "supportLink": "Suporte",
       "privacyLink": "Política de Privacidade",
       "termsLink": "Termos de Uso",
-      "copyright": "© {year} SleepFlow. Feito pela <link>TinyKit</link>."
+      "copyright": "© {year} SleepFlow. Feito pela <link>TinyKit</link>.",
+      "backHome": "Voltar para SleepFlow"
+    },
+    "sticky": {
+      "tagline": "Sem anúncios · Sem login · Grátis",
+      "cta": "Baixar grátis"
     }
   },
   "TidyTally": {

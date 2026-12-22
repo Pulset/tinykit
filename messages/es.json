@@ -699,7 +699,7 @@
     "heroTitle": "Creando aplicaciones minimalistas y prácticas",
     "rights": "Todos los derechos reservados.",
     "sleepFlow": "SleepFlow",
-    "sleepFlowDesc": "Ruido blanco y sonidos ambientales para dormir mejor. Mezcla lluvia, naturaleza y ruido blanco, genera paisajes sonoros con IA y duerme con un temporizador.",
+    "sleepFlowDesc": "Paisajes sonoros de sueño con IA en una frase y mezclador continuo de 3 capas para iOS. Más de 20 sonidos offline y atenuación suave, sin anuncios ni registro.",
     "title": "TinyKit - Creando aplicaciones minimalistas y prácticas",
     "tidyTally": "TidyTally",
     "tidyTallyDesc": "Organizador 100 % sin conexión de facturas PDF, recibos y facturas electrónicas para Mac. Renombra en lote, detecta duplicados y exporta resúmenes a Excel o PDF A4."
@@ -787,7 +787,10 @@
         "ai": "Audio IA",
         "sounds": "Sonidos"
       },
-      "previewAria": "Cambiar vista previa de pantalla de SleepFlow"
+      "previewAria": "Cambiar vista previa de pantalla de SleepFlow",
+      "ctaListen": "Escuchar en vivo",
+      "ctaListenAria": "Ir a la prueba de audio en vivo de 3 capas",
+      "ratingBadge": "{rating} en App Store ({count})"
     },
     "screenshots": {
       "eyebrow": "Dentro de SleepFlow v1.0.1",
@@ -823,6 +826,26 @@
           "tab": "Mis mezclas",
           "title": "Guarda tus mezclas y reproduce toda la noche.",
           "desc": "Accede en un toque a tus rutinas de descanso, enfoque o bebé con reproducción estable en pantalla bloqueada."
+        }
+      },
+      "deviceSwitchAria": "Cambiar entre capturas de iPhone y iPad",
+      "deviceIphone": "iPhone",
+      "deviceIpad": "iPad",
+      "ipadItems": {
+        "0": {
+          "tab": "Biblioteca",
+          "title": "Toda la biblioteca de sonidos en iPad",
+          "desc": "Explora los 21 sonidos de lluvia, ventilador y ruido blanco/marrón de un vistazo."
+        },
+        "1": {
+          "tab": "Audio IA",
+          "title": "Paisajes sonoros IA en una frase en iPad",
+          "desc": "Describe tu ambiente o elige un preajuste para generar un bucle continuo."
+        },
+        "2": {
+          "tab": "Mezclador 3x",
+          "title": "Mezcla precisa de 3 capas en iPad",
+          "desc": "Combina hasta 3 pistas con controles independientes y reproducción estable en segundo plano."
         }
       }
     },
@@ -860,7 +883,15 @@
       "layersCount": "3/3",
       "timerSummary": "30 min · atenuación suave de 5 min",
       "interactiveHint": "Pulsa un preajuste o mueve los deslizadores",
-      "quotaNote": "SleepFlow Premium incluye 5 generaciones de paisajes sonoros con IA al mes. Cada pista se guarda en tu biblioteca y puede mezclarse con cualquier sonido integrado."
+      "quotaNote": "SleepFlow Premium incluye 5 generaciones de paisajes sonoros con IA al mes. Cada pista se guarda en tu biblioteca y puede mezclarse con cualquier sonido integrado.",
+      "liveAudioBadge": "Audio real en vivo de 3 capas",
+      "playingStatus": "Reproduciendo en vivo",
+      "listenPrompt": "Pulsa reproducir para escuchar",
+      "playLabel": "Escuchar",
+      "pauseLabel": "Pausar",
+      "playPreviewAria": "Reproducir prueba de audio de 3 capas",
+      "pausePreviewAria": "Pausar prueba de audio de 3 capas",
+      "audioError": "No se pudo reproducir la vista previa de audio en este navegador."
     },
     "features": {
       "eyebrow": "Todo lo esencial, sin distracciones",
@@ -926,7 +957,8 @@
         "hush_shh": "Shhh suave",
         "lullaby_basic": "Canción de cuna sencilla",
         "soft_piano_loop": "Bucle de piano suave"
-      }
+      },
+      "tapToListen": "Toca para escuchar"
     },
     "pricing": {
       "eyebrow": "Claro y transparente",
@@ -1009,7 +1041,12 @@
       "supportLink": "Soporte",
       "privacyLink": "Política de Privacidad",
       "termsLink": "Términos de Servicio",
-      "copyright": "© {year} SleepFlow. Creado por <link>TinyKit</link>."
+      "copyright": "© {year} SleepFlow. Creado por <link>TinyKit</link>.",
+      "backHome": "Volver a SleepFlow"
+    },
+    "sticky": {
+      "tagline": "Sin anuncios · Sin registro · Gratis",
+      "cta": "Descargar gratis"
     }
   },
   "StructuredData": {

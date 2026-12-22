@@ -699,7 +699,7 @@
     "heroTitle": "미니멀하고 실용적인 앱을 만듭니다",
     "rights": "모든 권리 보유.",
     "sleepFlow": "SleepFlow",
-    "sleepFlowDesc": "더 나은 수면을 위한 백색소음 & 환경 사운드. 비, 자연, 백색소음을 믹스하고 AI로 맞춤 사운드스케이프를 생성하며 수면 타이머로 잠드세요.",
+    "sleepFlowDesc": "한 문장으로 AI 수면 사운드를 생성하는 iOS 3레이어 백색소음 믹서. 20+ 오프라인 자연음과 부드러운 페이드아웃 타이머, 광고 없음·로그인 불필요.",
     "title": "TinyKit - 미니멀하고 실용적인 앱 제작",
     "tidyTally": "TidyTally",
     "tidyTallyDesc": "100% 오프라인으로 동작하는 Mac용 PDF 영수증·전자세금계산서 정리 도구. 일괄 이름 변경, 중복 감지, Excel/CSV 내보내기, A4 모아찍기를 로컬에서 한 번에 처리하세요."
@@ -787,7 +787,10 @@
         "ai": "AI 소리",
         "sounds": "사운드"
       },
-      "previewAria": "SleepFlow 앱 화면 미리보기 전환"
+      "previewAria": "SleepFlow 앱 화면 미리보기 전환",
+      "ctaListen": "실시간 미리듣기",
+      "ctaListenAria": "3레이어 실시간 사운드 미리듣기로 이동",
+      "ratingBadge": "App Store ★{rating} ({count})"
     },
     "screenshots": {
       "eyebrow": "SleepFlow v1.0.1 미리보기",
@@ -823,6 +826,26 @@
           "tab": "내 믹스 저장",
           "title": "나만의 조합을 저장하고 밤새 안정 재생",
           "desc": "수면·집중·아기 진정 조합을 원탭으로 불러오고 잠금 화면과 백그라운드에서도 끊김 없이 유지합니다."
+        }
+      },
+      "deviceSwitchAria": "iPhone 및 iPad 스크린샷 전환",
+      "deviceIphone": "iPhone",
+      "deviceIpad": "iPad",
+      "ipadItems": {
+        "0": {
+          "tab": "사운드 그리드",
+          "title": "iPad 대화면에서 한눈에 보는 사운드 라이브러리",
+          "desc": "21종의 빗소리·선풍기·백색소음을 넓은 화면에서 편하게 고르세요."
+        },
+        "1": {
+          "tab": "AI 오디오",
+          "title": "iPad에서도 한 문장 AI 사운드스케이프",
+          "desc": "원하는 장면을 적거나 프리셋을 눌러 나만의 끊김 없는 루프를 생성합니다."
+        },
+        "2": {
+          "tab": "3레이어 믹서",
+          "title": "iPad에서 정교한 3레이어 믹싱",
+          "desc": "최대 3개 사운드의 볼륨을 슬라이더로 섬세하게 맞추고 백그라운드로 유지합니다."
         }
       }
     },
@@ -860,7 +883,15 @@
       "layersCount": "3/3",
       "timerSummary": "30분 타이머 · 5분 부드러운 페이드아웃",
       "interactiveHint": "프리셋을 누르거나 슬라이더를 움직여 보세요",
-      "quotaNote": "SleepFlow 프리미엄은 매월 5회의 AI 맞춤 사운드 생성을 포함하며, 생성된 트랙은 라이브러리에 저장되어 내장 사운드와 함께 믹스할 수 있습니다."
+      "quotaNote": "SleepFlow 프리미엄은 매월 5회의 AI 맞춤 사운드 생성을 포함하며, 생성된 트랙은 라이브러리에 저장되어 내장 사운드와 함께 믹스할 수 있습니다.",
+      "liveAudioBadge": "실시간 3레이어 오디오 미리듣기",
+      "playingStatus": "실시간 재생 중",
+      "listenPrompt": "재생을 눌러 실제 3레이어 믹스 듣기",
+      "playLabel": "미리듣기",
+      "pauseLabel": "일시정지",
+      "playPreviewAria": "실시간 3레이어 오디오 재생",
+      "pausePreviewAria": "실시간 3레이어 오디오 일시정지",
+      "audioError": "이 브라우저에서는 미리듣기를 재생할 수 없습니다."
     },
     "features": {
       "eyebrow": "필요한 것만 담고 방해 요소는 비웠습니다",
@@ -926,7 +957,8 @@
         "hush_shh": "부드러운 쉬 소리",
         "lullaby_basic": "간단한 자장가",
         "soft_piano_loop": "부드러운 피아노 루프"
-      }
+      },
+      "tapToListen": "눌러서 미리듣기"
     },
     "pricing": {
       "eyebrow": "투명한 구성",
@@ -1009,7 +1041,12 @@
       "supportLink": "지원",
       "privacyLink": "개인정보 처리방침",
       "termsLink": "이용약관",
-      "copyright": "© {year} SleepFlow. <link>TinyKit</link> 제작."
+      "copyright": "© {year} SleepFlow. <link>TinyKit</link> 제작.",
+      "backHome": "SleepFlow로 돌아가기"
+    },
+    "sticky": {
+      "tagline": "광고 없음 · 로그인 불필요 · 무료",
+      "cta": "무료 다운로드"
     }
   },
   "StructuredData": {

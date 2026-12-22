@@ -8,6 +8,7 @@ import { Globe, Menu, X } from 'lucide-react';
 import FontAwesomeIcon from '@/app/components/FontAwesomeIcon';
 import { navItems } from '../data/page-data';
 import { productConfig, siteConfig } from '../data/site-config';
+import { getTrackedAppStoreUrl, trackAppStoreClick } from '../lib/analytics';
 
 const LOCALE_OPTIONS = [
   { code: 'en', label: 'EN' },
@@ -110,9 +111,10 @@ export default function SleepFlowNavigation() {
           </div>
 
           <a
-            href={productConfig.appStoreUrl}
+            href={getTrackedAppStoreUrl('nav', productConfig.appStoreUrl)}
             target='_blank'
             rel='noopener noreferrer'
+            onClick={() => trackAppStoreClick('nav', locale)}
             className='inline-flex items-center gap-2 px-4 h-10 rounded-xl bg-gradient-to-r from-[#6B78E8] to-[#7C8AFF] hover:from-[#7A87F2] hover:to-[#8B98FF] text-white text-sm font-semibold shadow-lg shadow-[#6B78E8]/25 transition-all'
             aria-label={t('downloadAria')}
           >
@@ -169,10 +171,13 @@ export default function SleepFlowNavigation() {
             </div>
 
             <a
-              href={productConfig.appStoreUrl}
+              href={getTrackedAppStoreUrl('nav_mobile', productConfig.appStoreUrl)}
               target='_blank'
               rel='noopener noreferrer'
-              onClick={() => setIsOpen(false)}
+              onClick={() => {
+                trackAppStoreClick('nav_mobile', locale);
+                setIsOpen(false);
+              }}
               className='w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-gradient-to-r from-[#6B78E8] to-[#7C8AFF] text-white text-base font-semibold shadow-lg shadow-[#6B78E8]/25 transition-all'
               aria-label={t('downloadAria')}
             >

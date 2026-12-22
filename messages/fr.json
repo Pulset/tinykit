@@ -699,7 +699,7 @@
     "heroTitle": "Création d'applications minimalistes et pratiques",
     "rights": "Tous droits réservés.",
     "sleepFlow": "SleepFlow",
-    "sleepFlowDesc": "Bruit blanc et sons d'ambiance pour mieux dormir. Mélangez pluie, nature et bruit blanc, générez des paysages sonores avec l'IA et endormez-vous avec un minuteur.",
+    "sleepFlowDesc": "Paysages sonores IA en une phrase et mixeur continu 3 pistes pour iOS. 20+ sons hors ligne et fondu doux, sans publicité ni compte.",
     "title": "TinyKit - Création d'applications minimalistes et pratiques",
     "tidyTally": "TidyTally",
     "tidyTallyDesc": "Utilitaire Mac 100 % hors ligne pour renommer vos factures PDF et e-factures (Factur-X, ZUGFeRD, XRechnung), détecter les doublons et exporter vos tableaux Excel ou planches A4."
@@ -787,7 +787,10 @@
         "ai": "Audio IA",
         "sounds": "Sons"
       },
-      "previewAria": "Changer l’aperçu d’écran SleepFlow"
+      "previewAria": "Changer l’aperçu d’écran SleepFlow",
+      "ctaListen": "Écouter en direct",
+      "ctaListenAria": "Aller à l’écoute en direct du mixeur 3 pistes",
+      "ratingBadge": "{rating} sur l’App Store ({count})"
     },
     "screenshots": {
       "eyebrow": "Découvrir SleepFlow v1.0.1",
@@ -823,6 +826,26 @@
           "tab": "Mes mixes",
           "title": "Enregistrez vos mixes pour toute la nuit.",
           "desc": "Retrouvez en un geste vos routines sommeil, focus ou bébé avec lecture stable sur écran verrouillé."
+        }
+      },
+      "deviceSwitchAria": "Basculer entre les captures iPhone et iPad",
+      "deviceIphone": "iPhone",
+      "deviceIpad": "iPad",
+      "ipadItems": {
+        "0": {
+          "tab": "Bibliothèque",
+          "title": "Toute la bibliothèque sonore sur iPad",
+          "desc": "Parcourez les 21 sons de pluie, ventilateur et bruits blanc/brun en un coup d’œil."
+        },
+        "1": {
+          "tab": "Audio IA",
+          "title": "Paysages sonores IA en une phrase sur iPad",
+          "desc": "Décrivez votre ambiance ou touchez un préréglage pour créer une boucle fluide."
+        },
+        "2": {
+          "tab": "Mixeur 3x",
+          "title": "Mixage précis sur 3 pistes sur iPad",
+          "desc": "Superposez jusqu’à 3 pistes avec curseurs indépendants et lecture stable en arrière-plan."
         }
       }
     },
@@ -860,7 +883,15 @@
       "layersCount": "3/3",
       "timerSummary": "30 min · fondu doux 5 min",
       "interactiveHint": "Choisissez un préréglage ou glissez les curseurs",
-      "quotaNote": "SleepFlow Premium inclut 5 générations mensuelles de paysages sonores IA. Chaque piste est enregistrée dans votre bibliothèque et se mixe avec les sons intégrés."
+      "quotaNote": "SleepFlow Premium inclut 5 générations mensuelles de paysages sonores IA. Chaque piste est enregistrée dans votre bibliothèque et se mixe avec les sons intégrés.",
+      "liveAudioBadge": "Écoute réelle sur 3 pistes",
+      "playingStatus": "Lecture en direct",
+      "listenPrompt": "Cliquez sur Écouter pour tester",
+      "playLabel": "Écouter",
+      "pauseLabel": "Pause",
+      "playPreviewAria": "Lancer l’écoute en direct sur 3 pistes",
+      "pausePreviewAria": "Mettre en pause l’écoute en direct",
+      "audioError": "Aperçu audio indisponible dans ce navigateur."
     },
     "features": {
       "eyebrow": "L’essentiel, sans superflu",
@@ -926,7 +957,8 @@
         "hush_shh": "Chut doux",
         "lullaby_basic": "Berceuse simple",
         "soft_piano_loop": "Boucle de piano douce"
-      }
+      },
+      "tapToListen": "Touchez pour écouter"
     },
     "pricing": {
       "eyebrow": "Simple et transparent",
@@ -1009,7 +1041,12 @@
       "supportLink": "Assistance",
       "privacyLink": "Politique de confidentialité",
       "termsLink": "Conditions d’utilisation",
-      "copyright": "© {year} SleepFlow. Conçu par <link>TinyKit</link>."
+      "copyright": "© {year} SleepFlow. Conçu par <link>TinyKit</link>.",
+      "backHome": "Retour à SleepFlow"
+    },
+    "sticky": {
+      "tagline": "Sans pub · Sans compte · Gratuit",
+      "cta": "Gratuit"
     }
   },
   "StructuredData": {

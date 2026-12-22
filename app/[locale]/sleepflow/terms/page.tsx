@@ -1,16 +1,33 @@
 'use client';
 
+import { ArrowLeft } from 'lucide-react';
 import { useTranslations, useLocale } from 'next-intl';
+import { Link } from '@/i18n/routing';
+import TermsContentZh from './TermsContentZh';
 
 export default function TermsPage() {
   const t = useTranslations('Legal');
+  const tFooter = useTranslations('SleepFlow.footer');
   const locale = useLocale();
+
+  if (locale === 'zh') {
+    return <TermsContentZh />;
+  }
 
   const showNotice = locale !== 'en';
 
   return (
     <div className='min-h-screen bg-[#0A0B14] text-gray-200'>
       <div className='max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8'>
+        <div className='mb-4'>
+          <Link
+            href='/sleepflow'
+            className='inline-flex items-center gap-2 text-sm font-medium text-[#97A3FF] hover:text-white transition-colors'
+          >
+            <ArrowLeft className='w-4 h-4' />
+            <span>{tFooter('backHome')}</span>
+          </Link>
+        </div>
         <div className='bg-white/[0.03] rounded-2xl shadow-lg overflow-hidden border border-white/10'>
           {/* Header */}
           <div className='bg-gradient-to-r from-[#6B78E8] to-[#9775FA] text-white p-6 sm:p-8 text-center'>

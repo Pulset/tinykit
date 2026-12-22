@@ -699,7 +699,7 @@
     "heroTitle": "Crafting Minimalist & Practical Apps",
     "rights": "All rights reserved.",
     "sleepFlow": "SleepFlow",
-    "sleepFlowDesc": "White noise & ambient sounds for better sleep. Mix rain, nature, and white noise, generate custom AI soundscapes, and drift off with a sleep timer.",
+    "sleepFlowDesc": "One-sentence AI sleep soundscapes & 3-layer seamless white noise mixer for iOS. 20+ offline curated sounds, gentle fade-out timer—zero ads, no login required.",
     "title": "TinyKit - Crafting Minimalist & Practical Apps",
     "tidyTally": "TidyTally",
     "tidyTallyDesc": "100% offline PDF bill, receipt & e-invoice organizer for Mac. Batch rename ZUGFeRD, XRechnung, OFD/XML, catch duplicates, and export tax-ready Excel or merged A4 sheets."
@@ -787,7 +787,10 @@
         "ai": "AI Audio",
         "sounds": "Sounds"
       },
-      "previewAria": "Switch live SleepFlow app screen preview"
+      "previewAria": "Switch live SleepFlow app screen preview",
+      "ctaListen": "Listen Live",
+      "ctaListenAria": "Jump to live 3-layer soundscape audio preview",
+      "ratingBadge": "{rating} on App Store ({count})"
     },
     "screenshots": {
       "eyebrow": "Inside SleepFlow v1.0.1",
@@ -823,6 +826,26 @@
           "tab": "Saved Mixes",
           "title": "Save Your Mixes. Plays All Night.",
           "desc": "Keep one-tap presets for sleep, deep focus, cozy nights, and baby soothing—continuing smoothly on your lock screen."
+        }
+      },
+      "deviceSwitchAria": "Switch between iPhone and iPad screenshots",
+      "deviceIphone": "iPhone",
+      "deviceIpad": "iPad",
+      "ipadItems": {
+        "0": {
+          "tab": "Sound Grid",
+          "title": "Full Sound Library on iPad",
+          "desc": "Browse all 21 curated rain, fan, brown & white noise tracks at a glance on the big screen."
+        },
+        "1": {
+          "tab": "AI Audio",
+          "title": "One-Sentence AI Soundscapes on iPad",
+          "desc": "Describe any calming atmosphere or tap built-in presets to create your custom seamless loop."
+        },
+        "2": {
+          "tab": "3-Layer Mixer",
+          "title": "Precision 3-Layer Mixing on iPad",
+          "desc": "Layer up to 3 sounds with tactile sliders and keep playing calmly in the background."
         }
       }
     },
@@ -860,7 +883,15 @@
       "layersCount": "3/3",
       "timerSummary": "30 min · 5 min gentle fade-out",
       "interactiveHint": "Click a preset or drag sliders to preview",
-      "quotaNote": "SleepFlow Premium includes 5 custom AI soundscape generations every month. Every generated track saves to your library and layers seamlessly with built-in sounds."
+      "quotaNote": "SleepFlow Premium includes 5 custom AI soundscape generations every month. Every generated track saves to your library and layers seamlessly with built-in sounds.",
+      "liveAudioBadge": "Live 3-Layer Audio Preview",
+      "playingStatus": "Playing Live Audio",
+      "listenPrompt": "Click Play to Listen",
+      "playLabel": "Listen Live",
+      "pauseLabel": "Pause",
+      "playPreviewAria": "Play live 3-layer audio preview",
+      "pausePreviewAria": "Pause live 3-layer audio preview",
+      "audioError": "Audio preview unavailable in this browser. Try opening in Safari or Chrome."
     },
     "features": {
       "eyebrow": "Everything You Need, Nothing in Your Way",
@@ -926,7 +957,8 @@
         "hush_shh": "Soft Shush",
         "lullaby_basic": "Simple Lullaby",
         "soft_piano_loop": "Soft Piano Loop"
-      }
+      },
+      "tapToListen": "Tap to listen"
     },
     "pricing": {
       "eyebrow": "Simple & Transparent",
@@ -1009,7 +1041,12 @@
       "supportLink": "Support",
       "privacyLink": "Privacy Policy",
       "termsLink": "Terms of Service",
-      "copyright": "© {year} SleepFlow. Crafted by <link>TinyKit</link>."
+      "copyright": "© {year} SleepFlow. Crafted by <link>TinyKit</link>.",
+      "backHome": "Back to SleepFlow"
+    },
+    "sticky": {
+      "tagline": "Zero ads · No login · Free on iOS",
+      "cta": "Free Download"
     }
   },
   "StructuredData": {

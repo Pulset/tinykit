@@ -699,7 +699,7 @@
     "heroTitle": "ミニマリストで実用的なアプリを制作",
     "rights": "All rights reserved.",
     "sleepFlow": "SleepFlow",
-    "sleepFlowDesc": "睡眠のためのホワイトノイズ＆環境音。雨、自然音、ホワイトノイズをミックスし、AIでカスタムサウンドスケープを生成、スリープタイマーで眠りへ。",
+    "sleepFlowDesc": "ひとことでAIカスタム睡眠音を生成できるiOS向け3層ホワイトノイズミキサー。20種類以上のオフライン自然音とやさしいフェードアウト、広告なし・ログイン不要。",
     "title": "TinyKit - ミニマリストで実用的なアプリを制作",
     "tidyTally": "TidyTally",
     "tidyTallyDesc": "100% オフライン動作の Mac 向け請求書・領収書 PDF 一括リネーム＆集計ツール。重複検出、Excel/CSV 出力、A4 まとめ印刷までローカルで完結。"
@@ -787,7 +787,10 @@
         "ai": "AI音源",
         "sounds": "音一覧"
       },
-      "previewAria": "SleepFlowアプリ画面プレビューを切り替え"
+      "previewAria": "SleepFlowアプリ画面プレビューを切り替え",
+      "ctaListen": "今すぐ試聴",
+      "ctaListenAria": "3層オーディオ試聴セクションへ移動",
+      "ratingBadge": "App Store ★{rating}（{count}件）"
     },
     "screenshots": {
       "eyebrow": "SleepFlow v1.0.1 画面紹介",
@@ -823,6 +826,26 @@
           "tab": "マイミックス",
           "title": "お気に入りミックスを保存して一晩中再生",
           "desc": "就寝・集中・寝かしつけ用の組み合わせを保存。バックグラウンドとロック画面でも安定再生。"
+        }
+      },
+      "deviceSwitchAria": "iPhoneとiPadのスクリーンショットを切り替え",
+      "deviceIphone": "iPhone",
+      "deviceIpad": "iPad",
+      "ipadItems": {
+        "0": {
+          "tab": "サウンド一覧",
+          "title": "iPadの大画面で全サウンドを一目で",
+          "desc": "雨音・ファン・ブラウン＆ホワイトノイズなど21種類を快適に選べます。"
+        },
+        "1": {
+          "tab": "AIサウンド",
+          "title": "iPadでもひとことでAI環境音を生成",
+          "desc": "情景を入力するかプリセットをタップして、オリジナルのシームレスループを作成。"
+        },
+        "2": {
+          "tab": "3層ミキサー",
+          "title": "iPadでの直感的な3層ミキシング",
+          "desc": "最大3つの音をスライダーで繊細に調整し、バックグラウンドで静かに再生。"
         }
       }
     },
@@ -860,7 +883,15 @@
       "layersCount": "3/3",
       "timerSummary": "30分タイマー · 5分フェードアウト",
       "interactiveHint": "プリセット切替やスライダー操作を試せます",
-      "quotaNote": "SleepFlowプレミアムには毎月5回のAIカスタムサウンド生成が含まれます。生成した音はライブラリに保存され、内蔵音と自由にミックス可能です。"
+      "quotaNote": "SleepFlowプレミアムには毎月5回のAIカスタムサウンド生成が含まれます。生成した音はライブラリに保存され、内蔵音と自由にミックス可能です。",
+      "liveAudioBadge": "3層ライブ試聴",
+      "playingStatus": "リアルタイム再生中",
+      "listenPrompt": "再生ボタンで3層ミックスを試聴",
+      "playLabel": "試聴する",
+      "pauseLabel": "一時停止",
+      "playPreviewAria": "3層オーディオ試聴を再生",
+      "pausePreviewAria": "3層オーディオ試聴を一時停止",
+      "audioError": "このブラウザでは試聴できませんでした。SafariまたはChromeでお試しください。"
     },
     "features": {
       "eyebrow": "必要なものだけを、静かに",
@@ -926,7 +957,8 @@
         "hush_shh": "やさしいシー音",
         "lullaby_basic": "シンプルな子守唄",
         "soft_piano_loop": "やわらかなピアノループ"
-      }
+      },
+      "tapToListen": "タップして試聴"
     },
     "pricing": {
       "eyebrow": "シンプルで明確なプラン",
@@ -1009,7 +1041,12 @@
       "supportLink": "サポート",
       "privacyLink": "プライバシーポリシー",
       "termsLink": "利用規約",
-      "copyright": "© {year} SleepFlow. <link>TinyKit</link> により制作。"
+      "copyright": "© {year} SleepFlow. <link>TinyKit</link> により制作。",
+      "backHome": "SleepFlowに戻る"
+    },
+    "sticky": {
+      "tagline": "広告なし · ログイン不要 · 無料",
+      "cta": "無料ダウンロード"
     }
   },
   "StructuredData": {

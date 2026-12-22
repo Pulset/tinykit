@@ -1,9 +1,10 @@
 'use client';
 
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import { CheckCircle2, Info, Sparkles } from 'lucide-react';
 import FontAwesomeIcon from '@/app/components/FontAwesomeIcon';
 import type { ProductConfig } from '../data/site-config';
+import { getTrackedAppStoreUrl, trackAppStoreClick } from '../lib/analytics';
 
 interface PricingSectionProps {
   productConfig: ProductConfig;
@@ -11,6 +12,7 @@ interface PricingSectionProps {
 
 export default function PricingSection({ productConfig }: PricingSectionProps) {
   const t = useTranslations('SleepFlow.pricing');
+  const locale = useLocale();
 
   return (
     <section
@@ -65,9 +67,13 @@ export default function PricingSection({ productConfig }: PricingSectionProps) {
             </div>
 
             <a
-              href={productConfig.appStoreUrl}
+              href={getTrackedAppStoreUrl(
+                'pricing_free',
+                productConfig.appStoreUrl,
+              )}
               target='_blank'
               rel='noopener noreferrer'
+              onClick={() => trackAppStoreClick('pricing_free', locale)}
               className='w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 min-h-[48px] rounded-xl bg-white/[0.06] hover:bg-white/[0.12] text-white text-sm font-semibold border border-white/15 transition-colors'
             >
               <FontAwesomeIcon
@@ -115,9 +121,13 @@ export default function PricingSection({ productConfig }: PricingSectionProps) {
             </div>
 
             <a
-              href={productConfig.appStoreUrl}
+              href={getTrackedAppStoreUrl(
+                'pricing_premium',
+                productConfig.appStoreUrl,
+              )}
               target='_blank'
               rel='noopener noreferrer'
+              onClick={() => trackAppStoreClick('pricing_premium', locale)}
               className='relative z-10 w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 min-h-[48px] rounded-xl bg-gradient-to-r from-[#6B78E8] to-[#7C8AFF] hover:from-[#7A87F2] hover:to-[#8B98FF] text-white text-sm font-bold shadow-lg shadow-[#6B78E8]/30 transition-all'
             >
               <FontAwesomeIcon

@@ -1,15 +1,19 @@
 'use client';
 
-import { useState } from 'react';
-import { useTranslations } from 'next-intl';
+import { useEffect, useState } from 'react';
+import { useLocale, useTranslations } from 'next-intl';
 import {
   Baby,
   Bookmark,
   Crown,
+  Loader2,
+  Pause,
+  Play,
   ShieldCheck,
   SlidersHorizontal,
   Sparkles,
   Timer,
+  Volume2,
 } from 'lucide-react';
 import { getAccent } from '../constants';
 import {
@@ -18,6 +22,8 @@ import {
   type FeatureItem,
   type SoundCategoryId,
 } from '../data/page-data';
+import { getSleepFlowAudioEngine } from '../lib/audio-engine';
+import { trackAudioPreview } from '../lib/analytics';
 
 interface FeaturesSectionProps {
   features: FeatureItem[];
@@ -34,12 +40,39 @@ const FEATURE_ICONS: Record<string, typeof Sparkles> = {
 
 export default function FeaturesSection({ features }: FeaturesSectionProps) {
   const t = useTranslations('SleepFlow.features');
+  const locale = useLocale();
   const [activeCategory, setActiveCategory] = useState<SoundCategoryId>('all');
+  const [playingSoundId, setPlayingSoundId] = useState<string | null>(null);
+  const [loadingSoundId, setLoadingSoundId] = useState<string | null>(null);
+
+  useEffect(() => {
+    const engine = getSleepFlowAudioEngine();
+    return engine.subscribe((state) => {
+      setPlayingSoundId(state.mode === 'single' ? state.singleId : null);
+    });
+  }, []);
 
   const visibleSounds =
     activeCategory === 'all'
       ? SOUND_CATALOG
       : SOUND_CATALOG.filter((s) => s.category === activeCategory);
+
+  const handlePreviewSound = async (soundId: string) => {
+    const engine = getSleepFlowAudioEngine();
+    if (playingSoundId === soundId) {
+      engine.stop();
+      return;
+    }
+    setLoadingSoundId(soundId);
+    trackAudioPreview('library_sound', soundId, locale);
+    try {
+      await engine.playSingle(soundId);
+    } catch {
+      // Fail quietly if audio cannot decode in restricted environments.
+    } finally {
+      setLoadingSoundId((prev) => (prev === soundId ? null : prev));
+    }
+  };
 
   return (
     <section
@@ -95,13 +128,19 @@ export default function FeaturesSection({ features }: FeaturesSectionProps) {
           })}
         </div>
 
-        {/* Built-in Sound Library Explorer */}
+        {/* Built-in Sound Library Explorer with Live Audio Preview */}
         <div className='mt-14 rounded-3xl bg-[#14172A] border border-white/[0.09] p-6 sm:p-8'>
           <div className='flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6'>
             <div>
-              <h3 className='sf-display text-xl sm:text-2xl font-bold text-[#E7E9F5] mb-1.5'>
-                {t('libraryHeading')}
-              </h3>
+              <div className='flex items-center gap-2.5 mb-1.5'>
+                <h3 className='sf-display text-xl sm:text-2xl font-bold text-[#E7E9F5]'>
+                  {t('libraryHeading')}
+                </h3>
+                <span className='inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-[#6B78E8]/15 text-[#BCC4FF] border border-[#97A3FF]/25'>
+                  <Volume2 className='w-3 h-3 text-[#97A3FF]' />
+                  {t('tapToListen')}
+                </span>
+              </div>
               <p className='text-sm text-[#B3B8D4]'>{t('librarySubtitle')}</p>
             </div>
 
@@ -134,24 +173,49 @@ export default function FeaturesSection({ features }: FeaturesSectionProps) {
           </div>
 
           <div className='flex flex-wrap gap-2.5'>
-            {visibleSounds.map((sound) => (
-              <span
-                key={sound.id}
-                className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium border ${
-                  sound.requiresVIP
-                    ? 'bg-[#6B78E8]/10 border-[#97A3FF]/25 text-[#E7E9F5]'
-                    : 'bg-[#1A1E35]/80 border-white/[0.07] text-[#E7E9F5]'
-                }`}
-              >
-                <span>{t(`sounds.${sound.id}`)}</span>
-                {sound.requiresVIP && (
-                  <span className='inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded-md bg-[#FFD29A]/15 text-[#FFD29A] text-[10px] font-bold uppercase'>
-                    <Crown className='w-2.5 h-2.5' />
-                    {t('proBadge')}
+            {visibleSounds.map((sound) => {
+              const isPlaying = playingSoundId === sound.id;
+              const isLoading = loadingSoundId === sound.id;
+              return (
+                <button
+                  key={sound.id}
+                  type='button'
+                  onClick={() => void handlePreviewSound(sound.id)}
+                  aria-pressed={isPlaying}
+                  className={`inline-flex items-center gap-2 px-3.5 py-2 min-h-[40px] rounded-xl text-xs sm:text-sm font-medium border transition-all cursor-pointer ${
+                    isPlaying
+                      ? 'bg-[#6B78E8]/25 border-[#97A3FF] text-white shadow-md shadow-[#6B78E8]/20'
+                      : sound.requiresVIP
+                        ? 'bg-[#6B78E8]/10 border-[#97A3FF]/25 text-[#E7E9F5] hover:bg-[#6B78E8]/20 hover:border-[#97A3FF]/50'
+                        : 'bg-[#1A1E35]/80 border-white/[0.07] text-[#E7E9F5] hover:bg-[#222747] hover:border-white/20'
+                  }`}
+                >
+                  <span
+                    className={`w-5 h-5 rounded-full flex items-center justify-center shrink-0 ${
+                      isPlaying
+                        ? 'bg-[#97A3FF] text-[#0A0B14]'
+                        : 'bg-white/[0.07] text-[#97A3FF]'
+                    }`}
+                    aria-hidden='true'
+                  >
+                    {isLoading ? (
+                      <Loader2 className='w-3 h-3 animate-spin' />
+                    ) : isPlaying ? (
+                      <Pause className='w-2.5 h-2.5 fill-current' />
+                    ) : (
+                      <Play className='w-2.5 h-2.5 fill-current ml-0.5' />
+                    )}
                   </span>
-                )}
-              </span>
-            ))}
+                  <span>{t(`sounds.${sound.id}`)}</span>
+                  {sound.requiresVIP && (
+                    <span className='inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded-md bg-[#FFD29A]/15 text-[#FFD29A] text-[10px] font-bold uppercase'>
+                      <Crown className='w-2.5 h-2.5' />
+                      {t('proBadge')}
+                    </span>
+                  )}
+                </button>
+              );
+            })}
           </div>
         </div>
       </div>

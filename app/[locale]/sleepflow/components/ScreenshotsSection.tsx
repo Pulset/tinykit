@@ -7,52 +7,80 @@ import {
   ChevronRight,
   Expand,
   Loader2,
+  Smartphone,
+  Tablet,
   X,
 } from 'lucide-react';
-import { getScreenshotUrl, screenshots } from '../data/page-data';
+import {
+  getIpadScreenshotUrl,
+  getScreenshotUrl,
+  ipadScreenshots,
+  screenshots,
+} from '../data/page-data';
+
+type DeviceMode = 'iphone' | 'ipad';
 
 export default function ScreenshotsSection() {
   const t = useTranslations('SleepFlow.screenshots');
   const locale = useLocale();
 
+  const [device, setDevice] = useState<DeviceMode>('iphone');
   const [activeIndex, setActiveIndex] = useState(0);
   const [displayedIndex, setDisplayedIndex] = useState(0);
-  const [loadedMap, setLoadedMap] = useState<Record<number, boolean>>({});
+  const [loadedMap, setLoadedMap] = useState<Record<string, boolean>>({});
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const mobileImgRefs = useRef<(HTMLImageElement | null)[]>([]);
 
-  const active = screenshots[activeIndex];
+  const items = device === 'iphone' ? screenshots : ipadScreenshots;
+  const isIpad = device === 'ipad';
+  const safeIndex = activeIndex < items.length ? activeIndex : 0;
+  const active = items[safeIndex];
+
+  const getUrl = (slug: string) =>
+    isIpad
+      ? getIpadScreenshotUrl(locale, slug)
+      : getScreenshotUrl(locale, slug);
+
+  const keyFor = (idx: number) => `${device}-${idx}`;
   const isTransitioning =
-    activeIndex !== displayedIndex && !loadedMap[activeIndex];
+    safeIndex !== displayedIndex && !loadedMap[keyFor(safeIndex)];
+
+  const handleSwitchDevice = (nextDevice: DeviceMode) => {
+    if (nextDevice === device) return;
+    setDevice(nextDevice);
+    setActiveIndex(0);
+    setDisplayedIndex(0);
+    mobileImgRefs.current = [];
+  };
 
   const goTo = (nextIndex: number) => {
     setActiveIndex(nextIndex);
+    const key = keyFor(nextIndex);
     const img = mobileImgRefs.current[nextIndex];
-    if (loadedMap[nextIndex] || (img?.complete && img.naturalWidth > 0)) {
-      setLoadedMap((prev) =>
-        prev[nextIndex] ? prev : { ...prev, [nextIndex]: true },
-      );
+    if (loadedMap[key] || (img?.complete && img.naturalWidth > 0)) {
+      setLoadedMap((prev) => (prev[key] ? prev : { ...prev, [key]: true }));
       setDisplayedIndex(nextIndex);
     }
   };
 
   const handlePrev = () => {
-    goTo(activeIndex === 0 ? screenshots.length - 1 : activeIndex - 1);
+    goTo(safeIndex === 0 ? items.length - 1 : safeIndex - 1);
   };
 
   const handleNext = () => {
-    goTo(activeIndex === screenshots.length - 1 ? 0 : activeIndex + 1);
+    goTo(safeIndex === items.length - 1 ? 0 : safeIndex + 1);
   };
 
   const handleImageLoaded = (idx: number) => {
-    setLoadedMap((prev) => (prev[idx] ? prev : { ...prev, [idx]: true }));
-    if (idx === activeIndex) {
+    const key = keyFor(idx);
+    setLoadedMap((prev) => (prev[key] ? prev : { ...prev, [key]: true }));
+    if (idx === safeIndex) {
       setDisplayedIndex(idx);
     }
   };
 
   const handleImageError = (idx: number) => {
-    if (idx === activeIndex) {
+    if (idx === safeIndex) {
       setDisplayedIndex(idx);
     }
   };
@@ -62,19 +90,15 @@ export default function ScreenshotsSection() {
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') setLightboxOpen(false);
       if (e.key === 'ArrowLeft') {
-        setActiveIndex((prev) =>
-          prev === 0 ? screenshots.length - 1 : prev - 1,
-        );
+        setActiveIndex((prev) => (prev === 0 ? items.length - 1 : prev - 1));
       }
       if (e.key === 'ArrowRight') {
-        setActiveIndex((prev) =>
-          prev === screenshots.length - 1 ? 0 : prev + 1,
-        );
+        setActiveIndex((prev) => (prev === items.length - 1 ? 0 : prev + 1));
       }
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [lightboxOpen]);
+  }, [lightboxOpen, items.length]);
 
   return (
     <section
@@ -83,7 +107,7 @@ export default function ScreenshotsSection() {
       aria-labelledby='screenshots-heading'
     >
       <div className='max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'>
-        <div className='text-center max-w-2xl mx-auto mb-10 sm:mb-12'>
+        <div className='text-center max-w-2xl mx-auto mb-8 sm:mb-10'>
           <p className='text-xs font-bold uppercase tracking-widest text-[#97A3FF] mb-3'>
             {t('eyebrow')}
           </p>
@@ -98,14 +122,52 @@ export default function ScreenshotsSection() {
           </p>
         </div>
 
+        {/* Device Toggle: iPhone / iPad */}
+        <div className='flex justify-center mb-6'>
+          <div
+            className='inline-flex items-center p-1 rounded-xl bg-[#14172A] border border-white/[0.09]'
+            role='tablist'
+            aria-label={t('deviceSwitchAria')}
+          >
+            <button
+              type='button'
+              role='tab'
+              aria-selected={!isIpad}
+              onClick={() => handleSwitchDevice('iphone')}
+              className={`inline-flex items-center gap-1.5 px-4 py-2 min-h-[38px] rounded-lg text-xs sm:text-sm font-semibold transition-all cursor-pointer ${
+                !isIpad
+                  ? 'bg-[#6B78E8] text-white shadow-sm'
+                  : 'text-[#B3B8D4] hover:text-white'
+              }`}
+            >
+              <Smartphone className='w-3.5 h-3.5' />
+              <span>{t('deviceIphone')}</span>
+            </button>
+            <button
+              type='button'
+              role='tab'
+              aria-selected={isIpad}
+              onClick={() => handleSwitchDevice('ipad')}
+              className={`inline-flex items-center gap-1.5 px-4 py-2 min-h-[38px] rounded-lg text-xs sm:text-sm font-semibold transition-all cursor-pointer ${
+                isIpad
+                  ? 'bg-[#6B78E8] text-white shadow-sm'
+                  : 'text-[#B3B8D4] hover:text-white'
+              }`}
+            >
+              <Tablet className='w-3.5 h-3.5' />
+              <span>{t('deviceIpad')}</span>
+            </button>
+          </div>
+        </div>
+
         {/* Interactive Tab Selector */}
         <div
           className='flex flex-wrap items-center justify-center gap-2 mb-10'
           role='tablist'
           aria-label={t('heading')}
         >
-          {screenshots.map((item, idx) => {
-            const isSelected = idx === activeIndex;
+          {items.map((item, idx) => {
+            const isSelected = idx === safeIndex;
             return (
               <button
                 key={item.id}
@@ -125,11 +187,17 @@ export default function ScreenshotsSection() {
           })}
         </div>
 
-        {/* Desktop 5-Screen Localized App Store Showcase */}
-        <div className='hidden lg:grid lg:grid-cols-5 gap-5 items-start'>
-          {screenshots.map((item, idx) => {
-            const isActive = idx === activeIndex;
-            const src = getScreenshotUrl(locale, item.slug);
+        {/* Desktop Localized Showcase Grid */}
+        <div
+          className={`hidden lg:grid gap-5 items-start ${
+            isIpad
+              ? 'lg:grid-cols-3 max-w-5xl mx-auto'
+              : 'lg:grid-cols-5'
+          }`}
+        >
+          {items.map((item, idx) => {
+            const isActive = idx === safeIndex;
+            const src = getUrl(item.slug);
             return (
               <button
                 key={item.id}
@@ -142,7 +210,9 @@ export default function ScreenshotsSection() {
                   }
                 }}
                 aria-label={`${t(item.titleKey)} — ${t('zoomAria')}`}
-                className={`group relative aspect-[1320/2868] w-full rounded-2xl overflow-hidden text-left transition-all duration-300 cursor-pointer bg-[#14172A] ${
+                className={`group relative w-full rounded-2xl overflow-hidden text-left transition-all duration-300 cursor-pointer bg-[#14172A] ${
+                  isIpad ? 'aspect-[3/4]' : 'aspect-[1320/2868]'
+                } ${
                   isActive
                     ? 'ring-2 ring-[#97A3FF] -translate-y-2 sf-phone-shadow'
                     : 'ring-1 ring-white/10 opacity-80 hover:opacity-100 hover:-translate-y-1 shadow-lg shadow-black/40'
@@ -152,8 +222,8 @@ export default function ScreenshotsSection() {
                 <img
                   src={src}
                   alt={t(item.titleKey)}
-                  width={1320}
-                  height={2868}
+                  width={isIpad ? 1400 : 1320}
+                  height={isIpad ? 1867 : 2868}
                   loading='eager'
                   decoding='async'
                   className='w-full h-full object-cover block'
@@ -174,13 +244,21 @@ export default function ScreenshotsSection() {
         </div>
 
         {/* Mobile & Tablet Focused Preloaded Cross-Fade Stage */}
-        <div className='lg:hidden max-w-[330px] mx-auto'>
-          <div className='relative aspect-[1320/2868] w-full rounded-[26px] overflow-hidden ring-1 ring-white/15 bg-[#14172A] sf-phone-shadow'>
-            {screenshots.map((item, idx) => {
-              const src = getScreenshotUrl(locale, item.slug);
-              const isActive = idx === activeIndex;
+        <div
+          className={`lg:hidden mx-auto ${
+            isIpad ? 'max-w-[380px]' : 'max-w-[330px]'
+          }`}
+        >
+          <div
+            className={`relative w-full rounded-[26px] overflow-hidden ring-1 ring-white/15 bg-[#14172A] sf-phone-shadow ${
+              isIpad ? 'aspect-[3/4]' : 'aspect-[1320/2868]'
+            }`}
+          >
+            {items.map((item, idx) => {
+              const src = getUrl(item.slug);
+              const isActive = idx === safeIndex;
               const isShown = idx === displayedIndex;
-              const isReady = isActive && (isShown || loadedMap[idx]);
+              const isReady = isActive && (isShown || loadedMap[keyFor(idx)]);
 
               return (
                 // eslint-disable-next-line @next/next/no-img-element
@@ -191,8 +269,8 @@ export default function ScreenshotsSection() {
                   }}
                   src={src}
                   alt={t(item.titleKey)}
-                  width={1320}
-                  height={2868}
+                  width={isIpad ? 1400 : 1320}
+                  height={isIpad ? 1867 : 2868}
                   loading='eager'
                   decoding='async'
                   fetchPriority={idx === 0 ? 'high' : 'low'}
@@ -314,10 +392,10 @@ export default function ScreenshotsSection() {
 
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={getScreenshotUrl(locale, active.slug)}
+                src={getUrl(active.slug)}
                 alt={t(active.titleKey)}
-                width={1320}
-                height={2868}
+                width={isIpad ? 1400 : 1320}
+                height={isIpad ? 1867 : 2868}
                 className='max-h-[82vh] w-auto rounded-[24px] shadow-2xl ring-1 ring-white/15'
               />
 
@@ -332,7 +410,7 @@ export default function ScreenshotsSection() {
             </div>
 
             <p className='mt-3 text-sm font-medium text-[#E7E9F5] text-center'>
-              {t(active.titleKey)} · {activeIndex + 1} / {screenshots.length}
+              {t(active.titleKey)} · {safeIndex + 1} / {items.length}
             </p>
           </div>
         </div>
