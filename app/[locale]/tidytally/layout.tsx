@@ -2,6 +2,14 @@ import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
 import { plusJakartaSans } from '@/app/fonts/plus-jakarta';
 import { jetBrainsMono } from '@/app/fonts/jetbrains-mono';
+import {
+  buildLocaleAlternates,
+  getAbsoluteUrl,
+  getOgLocale,
+  SITE_URL,
+  TWITTER_CREATOR,
+  TWITTER_SITE,
+} from '@/lib/seo';
 
 export async function generateMetadata({
   params,
@@ -10,21 +18,6 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'TidyTally.meta' });
-
-  const localeMap: Record<string, string> = {
-    en: 'en_US',
-    zh: 'zh_CN',
-    ja: 'ja_JP',
-    es: 'es_ES',
-    pt: 'pt_PT',
-    de: 'de_DE',
-    ru: 'ru_RU',
-    ko: 'ko_KR',
-    fr: 'fr_FR',
-  };
-
-  const localizedPath =
-    locale === 'en' ? '/tidytally' : `/${locale}/tidytally`;
 
   return {
     title: t('title'),
@@ -48,31 +41,17 @@ export async function generateMetadata({
       'OFD发票阅读器 Mac',
       'E-Rechnung Belege umbenennen',
     ],
-    alternates: {
-      canonical: localizedPath,
-      languages: {
-        en: '/tidytally',
-        zh: '/zh/tidytally',
-        ja: '/ja/tidytally',
-        es: '/es/tidytally',
-        pt: '/pt/tidytally',
-        de: '/de/tidytally',
-        ru: '/ru/tidytally',
-        ko: '/ko/tidytally',
-        fr: '/fr/tidytally',
-        'x-default': '/tidytally',
-      },
-    },
+    alternates: buildLocaleAlternates('/tidytally', locale),
     openGraph: {
       type: 'website',
-      locale: localeMap[locale] || 'en_US',
-      url: `https://www.tinykit.app${localizedPath}`,
+      locale: getOgLocale(locale),
+      url: getAbsoluteUrl('/tidytally', locale),
       title: t('ogTitle'),
       description: t('ogDescription'),
       siteName: 'TinyKit',
       images: [
         {
-          url: 'https://www.tinykit.app/tidytally-logo.png',
+          url: `${SITE_URL}/tidytally-logo.png`,
           width: 512,
           height: 512,
           alt: t('ogImageAlt'),
@@ -80,11 +59,12 @@ export async function generateMetadata({
       ],
     },
     twitter: {
-      card: 'summary_large_image',
+      card: 'summary',
       title: t('twitterTitle'),
       description: t('twitterDescription'),
-      images: ['https://www.tinykit.app/tidytally-logo.png'],
-      creator: '@GeekfanBo',
+      images: [`${SITE_URL}/tidytally-logo.png`],
+      creator: TWITTER_CREATOR,
+      site: TWITTER_SITE,
     },
   };
 }

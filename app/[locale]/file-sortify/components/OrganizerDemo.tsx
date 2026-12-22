@@ -1142,7 +1142,7 @@ export default function OrganizerDemo() {
 
                 <div className='space-y-2'>
                   <a
-                    href={productConfig.appStoreUrl}
+                    href={`${productConfig.appStoreUrl}?src=demo_paywall`}
                     target='_blank'
                     rel='noopener noreferrer'
                     className='w-full inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-[#18181B] hover:bg-[#27272A] text-white text-xs font-semibold transition-colors'

@@ -151,7 +151,9 @@ export default function TidyTallyNavigation() {
             </div>
 
             <a
-              href={productConfig.appStoreUrl}
+              href={`${productConfig.appStoreUrl}?src=nav`}
+              target='_blank'
+              rel='noopener noreferrer'
               className='inline-flex items-center gap-2 px-4 h-10 rounded-lg bg-[#0058BC] hover:bg-[#006EE6] text-white text-sm font-semibold shadow-sm transition-colors'
               aria-label={t('downloadAria')}
             >
@@ -209,7 +211,9 @@ export default function TidyTallyNavigation() {
             </div>
 
             <a
-              href={productConfig.appStoreUrl}
+              href={`${productConfig.appStoreUrl}?src=nav_mobile`}
+              target='_blank'
+              rel='noopener noreferrer'
               onClick={() => setIsOpen(false)}
               className='w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-[#0058BC] hover:bg-[#006EE6] text-white text-base font-semibold shadow-sm transition-colors'
               aria-label={t('downloadAria')}

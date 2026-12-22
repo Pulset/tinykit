@@ -72,7 +72,7 @@ export default function HeroSection() {
             {/* Primary + Secondary CTAs */}
             <div className='flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 mb-7'>
               <a
-                href={productConfig.appStoreUrl}
+                href={`${productConfig.appStoreUrl}?src=hero`}
                 target='_blank'
                 rel='noopener noreferrer'
                 className='w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 min-h-[52px] rounded-xl bg-[#2A1917] hover:bg-[#3F2724] text-white text-base font-semibold shadow-md shadow-[#2A1917]/15 transition-colors'

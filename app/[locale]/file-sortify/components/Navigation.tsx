@@ -151,7 +151,7 @@ export default function Navigation() {
             </div>
 
             <a
-              href={productConfig.appStoreUrl}
+              href={`${productConfig.appStoreUrl}?src=nav`}
               target='_blank'
               rel='noopener noreferrer'
               className='inline-flex items-center gap-2 px-4 h-10 rounded-lg bg-[#18181B] hover:bg-[#27272A] text-white text-sm font-semibold shadow-xs transition-colors'
@@ -211,7 +211,7 @@ export default function Navigation() {
             </div>
 
             <a
-              href={productConfig.appStoreUrl}
+              href={`${productConfig.appStoreUrl}?src=nav_mobile`}
               target='_blank'
               rel='noopener noreferrer'
               onClick={() => setIsOpen(false)}

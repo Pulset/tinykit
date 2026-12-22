@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { buildLocaleAlternates, SITE_URL } from '@/lib/seo';
 
 export async function generateMetadata({
   params,
@@ -7,7 +8,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const path = '/ai-hairstyle-studio/terms';
-  const canonicalPath = locale === 'en' ? path : `/${locale}${path}`;
+  const alternates = buildLocaleAlternates(path, locale, ['en']);
 
   return {
     title: 'Terms of Service - AI Hairstyle Studio',
@@ -15,26 +16,12 @@ export async function generateMetadata({
       'AI Hairstyle Studio Terms of Service - Legal terms and conditions for using AI Hairstyle Studio iOS application. Free download with in-app purchases, privacy protection, virtual hairstyle try-on.',
     keywords:
       'terms of service, ai hairstyle, virtual hairstyle, hair try on, hair salon app, ios app terms, user agreement, hairstyle simulator',
-    alternates: {
-      canonical: canonicalPath,
-      languages: {
-        en: path,
-        zh: `/zh${path}`,
-        ja: `/ja${path}`,
-        es: `/es${path}`,
-        pt: `/pt${path}`,
-        de: `/de${path}`,
-        ru: `/ru${path}`,
-        ko: `/ko${path}`,
-        fr: `/fr${path}`,
-        'x-default': path,
-      },
-    },
+    alternates,
     openGraph: {
       title: 'Terms of Service - AI Hairstyle Studio',
       description:
         'AI Hairstyle Studio Terms of Service - Legal terms and conditions for using AI Hairstyle Studio.',
-      url: `https://www.tinykit.app${canonicalPath}`,
+      url: `${SITE_URL}${alternates.canonical}`,
       type: 'website',
     },
     twitter: {

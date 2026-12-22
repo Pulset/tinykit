@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { buildLocaleAlternates, SITE_URL } from '@/lib/seo';
 
 export async function generateMetadata({
   params,
@@ -7,7 +8,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const path = '/sleepflow/terms';
-  const canonicalPath = locale === 'en' ? path : `/${locale}${path}`;
+  const alternates = buildLocaleAlternates(path, locale, ['en', 'zh']);
   const isZh = locale === 'zh';
 
   const title = isZh
@@ -23,25 +24,11 @@ export async function generateMetadata({
     keywords: isZh
       ? 'SleepFlow 服务条款, 用户协议, 自动续费规则, AI 音频条款'
       : 'terms of service, SleepFlow, white noise app terms, AI audio terms, subscription terms, auto-renewal',
-    alternates: {
-      canonical: canonicalPath,
-      languages: {
-        en: path,
-        zh: `/zh${path}`,
-        ja: `/ja${path}`,
-        es: `/es${path}`,
-        pt: `/pt${path}`,
-        de: `/de${path}`,
-        ru: `/ru${path}`,
-        ko: `/ko${path}`,
-        fr: `/fr${path}`,
-        'x-default': path,
-      },
-    },
+    alternates,
     openGraph: {
       title,
       description,
-      url: `https://www.tinykit.app${canonicalPath}`,
+      url: `${SITE_URL}${alternates.canonical}`,
       type: 'website',
     },
     twitter: {

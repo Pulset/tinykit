@@ -142,9 +142,9 @@ export default async function HomePage({
               </div>
               <div className='flex-1 w-full'>
                 <div className='flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3 mb-3'>
-                  <h3 className='text-2xl md:text-3xl font-bold text-gray-800'>
+                  <h2 className='text-2xl md:text-3xl font-bold text-gray-800'>
                     {t('tidyTally')}
-                  </h3>
+                  </h2>
                   <span className='bg-green-100 text-green-700 text-xs sm:text-sm font-semibold px-3 py-1 rounded-full w-fit'>
                     {t('availableNow')}
                   </span>
@@ -195,9 +195,9 @@ export default async function HomePage({
               </div>
               <div className='flex-1 w-full'>
                 <div className='flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3 mb-3'>
-                  <h3 className='text-2xl md:text-3xl font-bold text-gray-800'>
+                  <h2 className='text-2xl md:text-3xl font-bold text-gray-800'>
                     {t('fileSortify')}
-                  </h3>
+                  </h2>
                   <span className='bg-green-100 text-green-700 text-xs sm:text-sm font-semibold px-3 py-1 rounded-full w-fit'>
                     {t('availableNow')}
                   </span>
@@ -248,9 +248,9 @@ export default async function HomePage({
               </div>
               <div className='flex-1 w-full'>
                 <div className='flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3 mb-3'>
-                  <h3 className='text-2xl md:text-3xl font-bold text-gray-800'>
+                  <h2 className='text-2xl md:text-3xl font-bold text-gray-800'>
                     {t('aiHairstyle')}
-                  </h3>
+                  </h2>
                   <span className='bg-green-100 text-green-700 text-xs sm:text-sm font-semibold px-3 py-1 rounded-full w-fit'>
                     {t('availableNow')}
                   </span>
@@ -301,9 +301,9 @@ export default async function HomePage({
               </div>
               <div className='flex-1 w-full'>
                 <div className='flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3 mb-3'>
-                  <h3 className='text-2xl md:text-3xl font-bold text-gray-800'>
+                  <h2 className='text-2xl md:text-3xl font-bold text-gray-800'>
                     {t('sleepFlow')}
-                  </h3>
+                  </h2>
                   <span className='bg-green-100 text-green-700 text-xs sm:text-sm font-semibold px-3 py-1 rounded-full w-fit'>
                     {t('availableNow')}
                   </span>
@@ -331,8 +331,10 @@ export default async function HomePage({
           </Link>
 
           {/* FateCharts Card */}
-          <Link
+          <a
             href='https://fatecharts.com'
+            target='_blank'
+            rel='noopener noreferrer'
             className='group block bg-white rounded-2xl md:rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-300 p-6 md:p-8 mb-6 md:mb-8 hover:scale-[1.02]'
           >
             <div className='flex flex-col sm:flex-row items-start sm:items-center sm:space-x-6 space-y-4 sm:space-y-0'>
@@ -354,9 +356,9 @@ export default async function HomePage({
               </div>
               <div className='flex-1 w-full'>
                 <div className='flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3 mb-3'>
-                  <h3 className='text-2xl md:text-3xl font-bold text-gray-800'>
+                  <h2 className='text-2xl md:text-3xl font-bold text-gray-800'>
                     {t('fateCharts')}
-                  </h3>
+                  </h2>
                   <span className='bg-green-100 text-green-700 text-xs sm:text-sm font-semibold px-3 py-1 rounded-full w-fit'>
                     {t('availableNow')}
                   </span>
@@ -381,16 +383,16 @@ export default async function HomePage({
                 </svg>
               </div>
             </div>
-          </Link>
+          </a>
 
           {/* Coming Soon Card - Placeholder for future apps */}
           <div className='bg-gray-50 rounded-2xl md:rounded-3xl border-2 border-dashed border-gray-300 p-6 md:p-8 text-center'>
             <div className='w-16 h-16 bg-gray-200 rounded-2xl flex items-center justify-center mx-auto mb-4'>
               <span className='text-4xl text-gray-400'>+</span>
             </div>
-            <h3 className='text-lg md:text-xl font-bold text-gray-400 mb-2'>
+            <h2 className='text-lg md:text-xl font-bold text-gray-400 mb-2'>
               {t('comingSoon')}
-            </h3>
+            </h2>
             <p className='text-sm md:text-base text-gray-500'>
               {t('comingSoonDesc')}
             </p>

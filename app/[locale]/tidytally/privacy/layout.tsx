@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { buildLocaleAlternates, SITE_URL } from '@/lib/seo';
 
 export async function generateMetadata({
   params,
@@ -7,7 +8,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const path = '/tidytally/privacy';
-  const canonicalPath = locale === 'en' ? path : `/${locale}${path}`;
+  const alternates = buildLocaleAlternates(path, locale, ['en']);
 
   return {
     title: 'Privacy Policy - TidyTally',
@@ -15,26 +16,12 @@ export async function generateMetadata({
       'TidyTally Privacy Policy - 100% offline macOS bill, receipt, and e-invoice organizer. Zero data collection, zero cloud uploads, and zero outgoing network connections for file processing.',
     keywords:
       'privacy policy, TidyTally, offline receipt renamer privacy, macOS invoice app privacy, e-invoice privacy, ZUGFeRD, XRechnung, data security',
-    alternates: {
-      canonical: canonicalPath,
-      languages: {
-        en: path,
-        zh: `/zh${path}`,
-        ja: `/ja${path}`,
-        es: `/es${path}`,
-        pt: `/pt${path}`,
-        de: `/de${path}`,
-        ru: `/ru${path}`,
-        ko: `/ko${path}`,
-        fr: `/fr${path}`,
-        'x-default': path,
-      },
-    },
+    alternates,
     openGraph: {
       title: 'Privacy Policy - TidyTally',
       description:
         'TidyTally Privacy Policy - 100% offline document parsing, renaming, and Excel export on your Mac. Zero data collection and zero cloud uploads.',
-      url: `https://www.tinykit.app${canonicalPath}`,
+      url: `${SITE_URL}${alternates.canonical}`,
       type: 'website',
     },
     twitter: {

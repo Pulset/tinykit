@@ -34,7 +34,9 @@ export default function FooterSection({
 
         <div className='flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-[#4E5666] mb-6'>
           <a
-            href={productConfig.appStoreUrl}
+            href={`${productConfig.appStoreUrl}?src=footer`}
+            target='_blank'
+            rel='noopener noreferrer'
             className='hover:text-[#0058BC] transition-colors py-1'
           >
             {t('downloadLink')}

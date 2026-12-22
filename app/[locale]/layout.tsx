@@ -1,6 +1,15 @@
 import { NextIntlClientProvider } from 'next-intl';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { routing } from '@/i18n/routing';
+import {
+  buildLocaleAlternates,
+  getAbsoluteUrl,
+  getOgLocale,
+  SITE_URL,
+  TWITTER_CREATOR,
+  TWITTER_SITE,
+  TWITTER_URL,
+} from '@/lib/seo';
 import type { Metadata } from 'next';
 import '../globals.css';
 import { Analytics } from '@vercel/analytics/next';
@@ -20,20 +29,6 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'Metadata' });
 
-  const localeMap: Record<string, string> = {
-    en: 'en_US',
-    zh: 'zh_CN',
-    ja: 'ja_JP',
-    es: 'es_ES',
-    pt: 'pt_PT',
-    de: 'de_DE',
-    ru: 'ru_RU',
-    ko: 'ko_KR',
-    fr: 'fr_FR',
-  };
-
-  const canonicalPath = locale === 'en' ? '/' : `/${locale}`;
-
   return {
     title: {
       default: t('title'),
@@ -51,7 +46,7 @@ export async function generateMetadata({
       'practical apps',
       'tinykit',
     ],
-    authors: [{ name: 'TinyKit Team', url: 'https://www.tinykit.app' }],
+    authors: [{ name: 'TinyKit Team', url: SITE_URL }],
     creator: 'TinyKit',
     publisher: 'TinyKit',
     formatDetection: {
@@ -59,26 +54,12 @@ export async function generateMetadata({
       address: false,
       telephone: false,
     },
-    metadataBase: new URL('https://www.tinykit.app'),
-    alternates: {
-      canonical: canonicalPath,
-      languages: {
-        en: '/',
-        zh: '/zh',
-        ja: '/ja',
-        es: '/es',
-        pt: '/pt',
-        de: '/de',
-        ru: '/ru',
-        ko: '/ko',
-        fr: '/fr',
-        'x-default': '/',
-      },
-    },
+    metadataBase: new URL(SITE_URL),
+    alternates: buildLocaleAlternates('/', locale),
     openGraph: {
       type: 'website',
-      locale: localeMap[locale] || 'en_US',
-      url: `https://www.tinykit.app${locale === 'en' ? '' : `/${locale}`}`,
+      locale: getOgLocale(locale),
+      url: getAbsoluteUrl('/', locale),
       title: t('ogTitle'),
       description: t('ogDescription'),
       siteName: 'TinyKit',
@@ -96,7 +77,8 @@ export async function generateMetadata({
       title: t('twitterTitle'),
       description: t('twitterDescription'),
       images: ['https://cdn.tinykit.app/images/og-image.png'],
-      creator: '@GeekfanBo',
+      creator: TWITTER_CREATOR,
+      site: TWITTER_SITE,
     },
     robots: {
       index: true,
@@ -146,16 +128,15 @@ export default async function RootLayout({
     '@context': 'https://schema.org',
     '@type': 'Organization',
     name: 'TinyKit',
-    url: `https://www.tinykit.app${locale === 'en' ? '' : `/${locale}`}`,
-    logo: 'https://www.tinykit.app/tinykit-logo.png',
+    url: getAbsoluteUrl('/', locale),
+    logo: `${SITE_URL}/tinykit-logo.png`,
     description: t('orgDescription'),
-    sameAs: ['https://twitter.com/tinykit_app'],
+    sameAs: [TWITTER_URL],
   };
 
   return (
     <html lang={locale}>
       <head>
-        <meta name='apple-mobile-web-app-title' content='TinyKit' />
         <script
           type='application/ld+json'
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

@@ -9,36 +9,15 @@
  *   npx tsx scripts/submit-indexnow.ts --dry-run # Preview without submitting
  */
 
+import { getAllIndexableUrls } from '../lib/routes';
+import { SITE_HOST, SITE_URL } from '../lib/seo';
+
 const INDEXNOW_KEY = '61603048a6d74159ba18880a560ad0d7';
-const BASE_URL = 'https://www.tinykit.app';
+const BASE_URL = SITE_URL;
 const INDEXNOW_ENDPOINT = 'https://api.indexnow.org/IndexNow';
 
-const locales = ['en', 'zh', 'ja', 'es', 'pt', 'de', 'ru', 'ko', 'fr'];
-const defaultLocale = 'en';
-
-const routes = [
-  '',
-  '/file-sortify',
-  '/ai-hairstyle-studio',
-  '/file-sortify/privacy',
-  '/file-sortify/terms',
-  '/ai-hairstyle-studio/privacy',
-  '/ai-hairstyle-studio/terms',
-];
-
-function getAllUrls(): string[] {
-  const urls: string[] = [];
-  for (const route of routes) {
-    for (const locale of locales) {
-      const prefix = locale === defaultLocale ? '' : `/${locale}`;
-      urls.push(`${BASE_URL}${prefix}${route}`);
-    }
-  }
-  return urls;
-}
-
 async function submitToIndexNow(dryRun: boolean) {
-  const urls = getAllUrls();
+  const urls = getAllIndexableUrls();
 
   console.log(`\n📋 IndexNow URL Submission`);
   console.log(`${'─'.repeat(50)}`);
@@ -56,7 +35,7 @@ async function submitToIndexNow(dryRun: boolean) {
   }
 
   const payload = {
-    host: 'www.tinykit.app',
+    host: SITE_HOST,
     key: INDEXNOW_KEY,
     keyLocation: `${BASE_URL}/${INDEXNOW_KEY}.txt`,
     urlList: urls,

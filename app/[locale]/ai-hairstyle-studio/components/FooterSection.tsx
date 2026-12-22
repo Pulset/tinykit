@@ -32,7 +32,7 @@ export default function FooterSection() {
           aria-label='Footer navigation'
         >
           <a
-            href={productConfig.appStoreUrl}
+            href={`${productConfig.appStoreUrl}?src=footer`}
             target='_blank'
             rel='noopener noreferrer'
             className='hover:text-[#B8564B] transition-colors py-1'

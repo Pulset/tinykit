@@ -1,6 +1,14 @@
 import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
 import { plusJakartaSans } from '@/app/fonts/plus-jakarta';
+import {
+  buildLocaleAlternates,
+  getAbsoluteUrl,
+  getOgLocale,
+  SITE_URL,
+  TWITTER_CREATOR,
+  TWITTER_SITE,
+} from '@/lib/seo';
 import { OG_IMAGE_URL } from './data/page-data';
 import { siteConfig } from './data/site-config';
 
@@ -11,20 +19,6 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'SleepFlow.meta' });
-
-  const localeMap: Record<string, string> = {
-    en: 'en_US',
-    zh: 'zh_CN',
-    ja: 'ja_JP',
-    es: 'es_ES',
-    pt: 'pt_BR',
-    de: 'de_DE',
-    ru: 'ru_RU',
-    ko: 'ko_KR',
-    fr: 'fr_FR',
-  };
-
-  const localizedPath = locale === 'en' ? '/sleepflow' : `/${locale}/sleepflow`;
 
   return {
     title: t('title'),
@@ -49,28 +43,14 @@ export async function generateMetadata({
       'offline sleep sounds',
       'focus sounds',
     ],
-    authors: [{ name: 'TinyKit Team', url: 'https://www.tinykit.app' }],
+    authors: [{ name: 'TinyKit Team', url: SITE_URL }],
     creator: 'TinyKit',
     publisher: 'TinyKit',
-    alternates: {
-      canonical: localizedPath,
-      languages: {
-        en: '/sleepflow',
-        zh: '/zh/sleepflow',
-        ja: '/ja/sleepflow',
-        es: '/es/sleepflow',
-        pt: '/pt/sleepflow',
-        de: '/de/sleepflow',
-        ru: '/ru/sleepflow',
-        ko: '/ko/sleepflow',
-        fr: '/fr/sleepflow',
-        'x-default': '/sleepflow',
-      },
-    },
+    alternates: buildLocaleAlternates('/sleepflow', locale),
     openGraph: {
       type: 'website',
-      locale: localeMap[locale] || 'en_US',
-      url: `https://www.tinykit.app${localizedPath}`,
+      locale: getOgLocale(locale),
+      url: getAbsoluteUrl('/sleepflow', locale),
       title: t('ogTitle'),
       description: t('ogDescription'),
       siteName: 'TinyKit',
@@ -88,8 +68,8 @@ export async function generateMetadata({
       title: t('twitterTitle'),
       description: t('twitterDescription'),
       images: [OG_IMAGE_URL],
-      creator: '@GeekfanBo',
-      site: '@tinykitapp',
+      creator: TWITTER_CREATOR,
+      site: TWITTER_SITE,
     },
     robots: {
       index: true,

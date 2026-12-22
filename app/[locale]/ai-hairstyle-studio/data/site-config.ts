@@ -15,7 +15,7 @@ export const siteConfig: SiteConfig = {
   title: 'AI Hairstyle Studio',
   url: 'https://www.tinykit.app/ai-hairstyle-studio',
   author: 'TinyKit Team',
-  email: 'geek.bo@hotmail.com',
+  email: 'support@tinykit.app',
   logo: 'https://cdn.tinykit.app/hairstyle/images/logo.png',
 };
 

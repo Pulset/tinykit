@@ -44,7 +44,7 @@ export default function CTASection() {
             </p>
 
             <a
-              href={productConfig.appStoreUrl}
+              href={`${productConfig.appStoreUrl}?src=cta`}
               target='_blank'
               rel='noopener noreferrer'
               aria-label={t('buttonAria')}

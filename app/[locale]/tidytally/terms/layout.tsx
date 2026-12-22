@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { buildLocaleAlternates, SITE_URL } from '@/lib/seo';
 
 export async function generateMetadata({
   params,
@@ -7,7 +8,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const path = '/tidytally/terms';
-  const canonicalPath = locale === 'en' ? path : `/${locale}${path}`;
+  const alternates = buildLocaleAlternates(path, locale, ['en']);
 
   return {
     title: 'Terms of Service - TidyTally',
@@ -15,26 +16,12 @@ export async function generateMetadata({
       'TidyTally Terms of Service - License terms, one-time Pro Lifetime purchase, offline operation, OCR & tax verification disclaimer, and user responsibilities for the macOS app.',
     keywords:
       'terms of service, TidyTally, EULA, macOS app terms, one-time purchase, invoice renamer terms, receipt organizer license',
-    alternates: {
-      canonical: canonicalPath,
-      languages: {
-        en: path,
-        zh: `/zh${path}`,
-        ja: `/ja${path}`,
-        es: `/es${path}`,
-        pt: `/pt${path}`,
-        de: `/de${path}`,
-        ru: `/ru${path}`,
-        ko: `/ko${path}`,
-        fr: `/fr${path}`,
-        'x-default': path,
-      },
-    },
+    alternates,
     openGraph: {
       title: 'Terms of Service - TidyTally',
       description:
         'TidyTally Terms of Service - One-time Pro Lifetime unlock, offline operation, accuracy disclaimer, and Mac App Store terms.',
-      url: `https://www.tinykit.app${canonicalPath}`,
+      url: `${SITE_URL}${alternates.canonical}`,
       type: 'website',
     },
     twitter: {

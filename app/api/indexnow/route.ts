@@ -1,10 +1,10 @@
 import { timingSafeEqual } from 'node:crypto';
 import { NextRequest, NextResponse } from 'next/server';
-import { routing } from '@/i18n/routing';
+import { getAllIndexableUrls } from '@/lib/routes';
+import { SITE_HOST, SITE_URL } from '@/lib/seo';
 
 const INDEXNOW_KEY = '61603048a6d74159ba18880a560ad0d7';
-const SITE_HOST = 'www.tinykit.app';
-const BASE_URL = `https://${SITE_HOST}`;
+const BASE_URL = SITE_URL;
 const INDEXNOW_ENDPOINT = 'https://api.indexnow.org/IndexNow';
 const MAX_URLS_PER_REQUEST = 10000;
 
@@ -35,35 +35,6 @@ function validateSubmittedUrls(urls: unknown[]): string[] | null {
     }
   }
   return validated;
-}
-
-// All site routes
-const routes = [
-  '',
-  '/file-sortify',
-  '/ai-hairstyle-studio',
-  '/file-sortify/privacy',
-  '/file-sortify/terms',
-  '/ai-hairstyle-studio/privacy',
-  '/ai-hairstyle-studio/terms',
-];
-
-/**
- * Generate all URLs for the site (all routes x all locales)
- */
-function getAllUrls(): string[] {
-  const locales = routing.locales;
-  const defaultLocale = routing.defaultLocale;
-  const urls: string[] = [];
-
-  for (const route of routes) {
-    for (const locale of locales) {
-      const prefix = locale === defaultLocale ? '' : `/${locale}`;
-      urls.push(`${BASE_URL}${prefix}${route}`);
-    }
-  }
-
-  return urls;
 }
 
 /**
@@ -123,8 +94,8 @@ export async function POST(request: NextRequest) {
       }
       urlList = validated;
     } else {
-      // Submit all URLs
-      urlList = getAllUrls();
+      // Submit all indexable URLs
+      urlList = getAllIndexableUrls();
     }
 
     // IndexNow API allows max 10,000 URLs per request

@@ -45,7 +45,9 @@ export default function CTASection({
             </p>
 
             <a
-              href={productConfig.appStoreUrl}
+              href={`${productConfig.appStoreUrl}?src=cta`}
+              target='_blank'
+              rel='noopener noreferrer'
               aria-label={t('buttonAria')}
               className='inline-flex items-center justify-center gap-2.5 px-7 py-4 min-h-[52px] rounded-xl bg-white hover:bg-[#F5F8FF] text-[#004696] text-base font-bold shadow-lg transition-colors'
             >

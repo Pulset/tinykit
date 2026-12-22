@@ -2,6 +2,13 @@ import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
 import { plusJakartaSans } from '@/app/fonts/plus-jakarta';
 import { jetBrainsMono } from '@/app/fonts/jetbrains-mono';
+import {
+  buildLocaleAlternates,
+  getAbsoluteUrl,
+  getOgLocale,
+  TWITTER_CREATOR,
+  TWITTER_SITE,
+} from '@/lib/seo';
 import { getScreenshotUrl } from './data/page-data';
 
 export async function generateMetadata({
@@ -11,21 +18,6 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'FileSortify.meta' });
-
-  const localeMap: Record<string, string> = {
-    en: 'en_US',
-    zh: 'zh_CN',
-    ja: 'ja_JP',
-    es: 'es_ES',
-    pt: 'pt_PT',
-    de: 'de_DE',
-    ru: 'ru_RU',
-    ko: 'ko_KR',
-    fr: 'fr_FR',
-  };
-
-  const localizedPath =
-    locale === 'en' ? '/file-sortify' : `/${locale}/file-sortify`;
   const ogImageUrl = getScreenshotUrl(locale, '01-auto-sort-downloads.webp');
 
   return {
@@ -47,25 +39,11 @@ export async function generateMetadata({
       'free mac file organizer',
       'file sortify',
     ],
-    alternates: {
-      canonical: localizedPath,
-      languages: {
-        en: '/file-sortify',
-        zh: '/zh/file-sortify',
-        ja: '/ja/file-sortify',
-        es: '/es/file-sortify',
-        pt: '/pt/file-sortify',
-        de: '/de/file-sortify',
-        ru: '/ru/file-sortify',
-        ko: '/ko/file-sortify',
-        fr: '/fr/file-sortify',
-        'x-default': '/file-sortify',
-      },
-    },
+    alternates: buildLocaleAlternates('/file-sortify', locale),
     openGraph: {
       type: 'website',
-      locale: localeMap[locale] || 'en_US',
-      url: `https://www.tinykit.app${localizedPath}`,
+      locale: getOgLocale(locale),
+      url: getAbsoluteUrl('/file-sortify', locale),
       title: t('ogTitle'),
       description: t('ogDescription'),
       siteName: 'TinyKit',
@@ -83,7 +61,8 @@ export async function generateMetadata({
       title: t('twitterTitle'),
       description: t('twitterDescription'),
       images: [ogImageUrl],
-      creator: '@GeekfanBo',
+      creator: TWITTER_CREATOR,
+      site: TWITTER_SITE,
     },
     other: {
       'application-name': t('applicationName'),

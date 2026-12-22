@@ -59,7 +59,9 @@ export default function PricingSection({ productConfig }: PricingSectionProps) {
             </div>
 
             <a
-              href={productConfig.appStoreUrl}
+              href={`${productConfig.appStoreUrl}?src=pricing_free`}
+              target='_blank'
+              rel='noopener noreferrer'
               className='w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 min-h-[48px] rounded-xl bg-white hover:bg-[#F1F3F6] text-[#141821] text-sm sm:text-base font-semibold border border-[#D4D9E2] transition-colors'
             >
               <AppleIcon className='text-lg' />
@@ -98,7 +100,9 @@ export default function PricingSection({ productConfig }: PricingSectionProps) {
 
             <div>
               <a
-                href={productConfig.appStoreUrl}
+                href={`${productConfig.appStoreUrl}?src=pricing_pro`}
+                target='_blank'
+                rel='noopener noreferrer'
                 className='w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 min-h-[48px] rounded-xl bg-[#0058BC] hover:bg-[#006EE6] text-white text-sm sm:text-base font-semibold shadow-md shadow-[#0058BC]/20 transition-colors'
               >
                 <AppleIcon className='text-lg' />

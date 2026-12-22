@@ -43,7 +43,9 @@ export default function HeroSection({ productConfig }: HeroSectionProps) {
           {/* Primary + Secondary CTAs */}
           <div className='flex flex-col sm:flex-row items-center justify-center gap-3.5 mb-8'>
             <a
-              href={productConfig.appStoreUrl}
+              href={`${productConfig.appStoreUrl}?src=hero`}
+              target='_blank'
+              rel='noopener noreferrer'
               className='w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 min-h-[50px] rounded-xl bg-[#0058BC] hover:bg-[#006EE6] text-white text-base font-semibold shadow-md shadow-[#0058BC]/20 transition-all'
               aria-label={t('ctaPrimaryAria')}
             >

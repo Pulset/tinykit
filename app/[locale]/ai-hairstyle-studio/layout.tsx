@@ -1,6 +1,14 @@
 import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
 import { plusJakartaSans } from '@/app/fonts/plus-jakarta';
+import {
+  buildLocaleAlternates,
+  getAbsoluteUrl,
+  getOgLocale,
+  SITE_URL,
+  TWITTER_CREATOR,
+  TWITTER_SITE,
+} from '@/lib/seo';
 import { getOgImageUrl } from './data/page-data';
 
 export async function generateMetadata({
@@ -10,21 +18,6 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'AIHairstyle.meta' });
-
-  const localeMap: Record<string, string> = {
-    en: 'en_US',
-    zh: 'zh_CN',
-    ja: 'ja_JP',
-    es: 'es_ES',
-    pt: 'pt_PT',
-    de: 'de_DE',
-    ru: 'ru_RU',
-    ko: 'ko_KR',
-    fr: 'fr_FR',
-  };
-
-  const localizedPath =
-    locale === 'en' ? '/ai-hairstyle-studio' : `/${locale}/ai-hairstyle-studio`;
   const ogImageUrl = getOgImageUrl(locale);
 
   return {
@@ -49,28 +42,14 @@ export async function generateMetadata({
       'wolf cut filter',
       'fade haircut preview',
     ],
-    authors: [{ name: 'TinyKit Team', url: 'https://www.tinykit.app' }],
+    authors: [{ name: 'TinyKit Team', url: SITE_URL }],
     creator: 'TinyKit',
     publisher: 'TinyKit',
-    alternates: {
-      canonical: localizedPath,
-      languages: {
-        en: '/ai-hairstyle-studio',
-        zh: '/zh/ai-hairstyle-studio',
-        ja: '/ja/ai-hairstyle-studio',
-        es: '/es/ai-hairstyle-studio',
-        pt: '/pt/ai-hairstyle-studio',
-        de: '/de/ai-hairstyle-studio',
-        ru: '/ru/ai-hairstyle-studio',
-        ko: '/ko/ai-hairstyle-studio',
-        fr: '/fr/ai-hairstyle-studio',
-        'x-default': '/ai-hairstyle-studio',
-      },
-    },
+    alternates: buildLocaleAlternates('/ai-hairstyle-studio', locale),
     openGraph: {
       type: 'website',
-      locale: localeMap[locale] || 'en_US',
-      url: `https://www.tinykit.app${localizedPath}`,
+      locale: getOgLocale(locale),
+      url: getAbsoluteUrl('/ai-hairstyle-studio', locale),
       title: t('ogTitle'),
       description: t('ogDescription'),
       siteName: 'TinyKit',
@@ -88,8 +67,8 @@ export async function generateMetadata({
       title: t('twitterTitle'),
       description: t('twitterDescription'),
       images: [ogImageUrl],
-      creator: '@GeekfanBo',
-      site: '@tinykitapp',
+      creator: TWITTER_CREATOR,
+      site: TWITTER_SITE,
     },
     robots: {
       index: true,

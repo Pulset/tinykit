@@ -126,6 +126,7 @@ export default function WorkspaceDemo() {
                 <button
                   key={key}
                   type='button'
+                  aria-pressed={preset === key}
                   onClick={() => {
                     setPreset(key);
                     setShowAppliedNotice(false);
@@ -154,6 +155,7 @@ export default function WorkspaceDemo() {
               <button
                 key={mode}
                 type='button'
+                aria-pressed={filter === mode}
                 onClick={() => {
                   setFilter(mode);
                   if (mode === 'duplicates') setSelectedId('uber');
@@ -296,9 +298,15 @@ export default function WorkspaceDemo() {
           <div className='lg:col-span-5 bg-[#FAFAFC] p-4 flex flex-col justify-between gap-4'>
             {/* Inspector Mode Switcher */}
             <div>
-              <div className='grid grid-cols-3 gap-1 bg-[#EBEBEF] p-1 rounded-lg mb-4'>
+              <div
+                className='grid grid-cols-3 gap-1 bg-[#EBEBEF] p-1 rounded-lg mb-4'
+                role='tablist'
+                aria-label={t('interactiveHint')}
+              >
                 <button
                   type='button'
+                  role='tab'
+                  aria-selected={inspectorTab === 'card'}
                   onClick={() => setInspectorTab('card')}
                   className={`inline-flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-1.5 py-1.5 px-1.5 sm:px-2 rounded-md text-[11px] sm:text-xs font-medium leading-tight transition-colors ${
                     inspectorTab === 'card'
@@ -311,6 +319,8 @@ export default function WorkspaceDemo() {
                 </button>
                 <button
                   type='button'
+                  role='tab'
+                  aria-selected={inspectorTab === 'excel'}
                   onClick={() => setInspectorTab('excel')}
                   className={`inline-flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-1.5 py-1.5 px-1.5 sm:px-2 rounded-md text-[11px] sm:text-xs font-medium leading-tight transition-colors ${
                     inspectorTab === 'excel'
@@ -323,6 +333,8 @@ export default function WorkspaceDemo() {
                 </button>
                 <button
                   type='button'
+                  role='tab'
+                  aria-selected={inspectorTab === 'a4'}
                   onClick={() => setInspectorTab('a4')}
                   className={`inline-flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-1.5 py-1.5 px-1.5 sm:px-2 rounded-md text-[11px] sm:text-xs font-medium leading-tight transition-colors ${
                     inspectorTab === 'a4'
@@ -573,9 +585,10 @@ export default function WorkspaceDemo() {
             <span className='font-medium'>{t('appliedToast')}</span>
             <a
               href='#pricing'
+              aria-label={t('appliedToast')}
               className='font-semibold underline shrink-0 hover:text-[#047857]'
             >
-              →
+              <span aria-hidden='true'>→</span>
             </a>
           </div>
         )}

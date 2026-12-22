@@ -59,7 +59,7 @@ export default function PricingSection() {
             </div>
 
             <a
-              href={productConfig.appStoreUrl}
+              href={`${productConfig.appStoreUrl}?src=pricing_free`}
               target='_blank'
               rel='noopener noreferrer'
               className='w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 min-h-[48px] rounded-xl bg-white hover:bg-[#F3F1EC] text-[#18181B] text-sm sm:text-base font-semibold border border-[#D5CFC4] transition-colors'
@@ -103,7 +103,7 @@ export default function PricingSection() {
 
             <div>
               <a
-                href={productConfig.appStoreUrl}
+                href={`${productConfig.appStoreUrl}?src=pricing_pro`}
                 target='_blank'
                 rel='noopener noreferrer'
                 className='w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 min-h-[48px] rounded-xl bg-[#18181B] hover:bg-[#27272A] text-white text-sm sm:text-base font-semibold shadow-md shadow-[#18181B]/15 transition-colors'
