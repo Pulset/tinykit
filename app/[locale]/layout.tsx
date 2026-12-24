@@ -35,6 +35,10 @@ export async function generateMetadata({
       template: t('titleTemplate'),
     },
     icons: {
+      icon: [
+        { url: '/favicon.ico', sizes: '48x48', type: 'image/x-icon' },
+        { url: '/icon.png', sizes: '96x96', type: 'image/png' },
+      ],
       apple: '/apple-icon.png',
     },
     description: t('description'),

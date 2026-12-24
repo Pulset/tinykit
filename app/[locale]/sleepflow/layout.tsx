@@ -10,7 +10,6 @@ import {
   TWITTER_SITE,
 } from '@/lib/seo';
 import { OG_IMAGE_URL } from './data/page-data';
-import { siteConfig } from './data/site-config';
 
 export async function generateMetadata({
   params,
@@ -23,8 +22,8 @@ export async function generateMetadata({
   return {
     title: t('title'),
     icons: {
-      icon: siteConfig.logo,
-      apple: siteConfig.logo,
+      icon: '/sleepflow-icon.ico',
+      apple: '/sleepflow-apple-icon.png',
     },
     description: t('description'),
     keywords: [

@@ -22,8 +22,8 @@ export async function generateMetadata({
   return {
     title: t('title'),
     icons: {
-      icon: '/tidytally-logo.png',
-      apple: '/tidytally-logo.png',
+      icon: '/tidytally-icon.ico',
+      apple: '/tidytally-apple-icon.png',
     },
     description: t('description'),
     keywords: [
