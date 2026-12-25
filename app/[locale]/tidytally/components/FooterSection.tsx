@@ -61,6 +61,26 @@ export default function FooterSection({
           </Link>
         </div>
 
+        <div className='flex justify-center mb-6'>
+          <a
+            href='https://launchbuff.com/products/tidytally-j30jff'
+            target='_blank'
+            rel='noopener noreferrer'
+            title='Featured on LaunchBuff'
+            className='inline-block hover:opacity-90 transition-opacity'
+          >
+            <img
+              src='https://launchbuff.com/badge-featured-light.svg'
+              alt='Featured on LaunchBuff'
+              width={180}
+              height={56}
+              loading='lazy'
+              decoding='async'
+              className='h-12 w-auto'
+            />
+          </a>
+        </div>
+
         <p className='text-xs text-[#6B7280]'>
           {t.rich('copyright', {
             year: new Date().getFullYear(),
