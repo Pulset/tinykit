@@ -26,28 +26,44 @@ export default function FaqSection() {
         <div className='bg-white rounded-2xl border border-[#E2E4E9] divide-y divide-[#E2E4E9] overflow-hidden'>
           {[0, 1, 2, 3, 4, 5].map((index) => {
             const isOpen = openIndex === index;
+            const buttonId = `tidytally-faq-q-${index}`;
+            const panelId = `tidytally-faq-a-${index}`;
             return (
               <div key={index}>
-                <button
-                  type='button'
-                  onClick={() => setOpenIndex(isOpen ? null : index)}
-                  aria-expanded={isOpen}
-                  className='w-full text-left px-5 sm:px-6 py-5 flex items-center justify-between gap-4 hover:bg-[#FAFAFC] transition-colors'
+                <h3 className='m-0'>
+                  <button
+                    id={buttonId}
+                    type='button'
+                    onClick={() => setOpenIndex(isOpen ? null : index)}
+                    aria-expanded={isOpen}
+                    aria-controls={panelId}
+                    className='w-full text-left px-5 sm:px-6 py-5 flex items-center justify-between gap-4 hover:bg-[#FAFAFC] transition-colors'
+                  >
+                    <span className='text-base font-semibold text-[#141821]'>
+                      {t(`items.${index}.question`)}
+                    </span>
+                    <ChevronDown
+                      className={`w-5 h-5 text-[#4E5666] shrink-0 transition-transform duration-200 ${
+                        isOpen ? 'rotate-180 text-[#0058BC]' : ''
+                      }`}
+                    />
+                  </button>
+                </h3>
+                <div
+                  id={panelId}
+                  role='region'
+                  aria-labelledby={buttonId}
+                  aria-hidden={!isOpen}
+                  className={`grid transition-[grid-template-rows] duration-200 ${
+                    isOpen ? 'grid-rows-[1fr]' : 'grid-rows-[0fr]'
+                  }`}
                 >
-                  <span className='text-base font-semibold text-[#141821]'>
-                    {t(`items.${index}.question`)}
-                  </span>
-                  <ChevronDown
-                    className={`w-5 h-5 text-[#4E5666] shrink-0 transition-transform duration-200 ${
-                      isOpen ? 'rotate-180 text-[#0058BC]' : ''
-                    }`}
-                  />
-                </button>
-                {isOpen && (
-                  <div className='px-5 sm:px-6 pb-5 text-sm sm:text-base text-[#4E5666] leading-relaxed'>
-                    {t(`items.${index}.answer`)}
+                  <div className='overflow-hidden'>
+                    <div className='px-5 sm:px-6 pb-5 text-sm sm:text-base text-[#4E5666] leading-relaxed'>
+                      {t(`items.${index}.answer`)}
+                    </div>
                   </div>
-                )}
+                </div>
               </div>
             );
           })}

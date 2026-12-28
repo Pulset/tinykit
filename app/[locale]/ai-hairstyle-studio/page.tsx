@@ -6,6 +6,7 @@ import {
   setRequestLocale,
 } from 'next-intl/server';
 import { pickProductMessages } from '@/lib/i18n-messages';
+import { getAppStoreUrl, ORG_SCHEMA_ID, SITE_URL } from '@/lib/seo';
 import HairstyleNavigation from './components/HairstyleNavigation';
 import HeroSection from './components/HeroSection';
 import ScreenshotsSection from './components/ScreenshotsSection';
@@ -48,6 +49,7 @@ export default async function HairstylePage({
 
   const baseUrl = `https://www.tinykit.app${locale === 'en' ? '' : `/${locale}`}`;
   const pageUrl = `${baseUrl}/ai-hairstyle-studio`;
+  const appStoreUrl = getAppStoreUrl('ai-hairstyle-studio');
 
   const featureList = [0, 1, 2, 3, 4, 5].map((i) =>
     tFeatures(`items.${i}.title`),
@@ -70,6 +72,7 @@ export default async function HairstylePage({
     {
       '@context': 'https://schema.org',
       '@type': 'SoftwareApplication',
+      '@id': `${SITE_URL}/ai-hairstyle-studio#software`,
       name: tMeta('applicationName'),
       applicationCategory: 'LifestyleApplication',
       operatingSystem: 'iOS',
@@ -78,21 +81,26 @@ export default async function HairstylePage({
       url: pageUrl,
       image: siteConfig.logo,
       screenshot: screenshotUrls,
-      downloadUrl: `https://www.tinykit.app${productConfig.appStoreUrl}`,
+      downloadUrl: appStoreUrl,
+      installUrl: appStoreUrl,
+      sameAs: [appStoreUrl],
+      isAccessibleForFree: true,
       inLanguage: locale,
       featureList,
       author: {
         '@type': 'Organization',
+        '@id': ORG_SCHEMA_ID,
         name: 'TinyKit',
-        url: 'https://www.tinykit.app',
+        url: SITE_URL,
       },
+      publisher: { '@id': ORG_SCHEMA_ID },
       offers: {
         '@type': 'Offer',
         name: 'Free Download with Optional Credits & Subscriptions',
         price: '0',
         priceCurrency: 'USD',
         availability: 'https://schema.org/InStock',
-        url: `https://www.tinykit.app${productConfig.appStoreUrl}`,
+        url: appStoreUrl,
       },
     },
     {

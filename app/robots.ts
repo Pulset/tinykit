@@ -1,4 +1,18 @@
 import { MetadataRoute } from 'next';
+import { SITE_URL } from '@/lib/seo';
+
+const AI_CRAWLERS = [
+  'OAI-SearchBot',
+  'ChatGPT-User',
+  'GPTBot',
+  'PerplexityBot',
+  'Perplexity-User',
+  'Claude-SearchBot',
+  'Claude-User',
+  'ClaudeBot',
+  'Google-Extended',
+  'Applebot-Extended',
+];
 
 export default function robots(): MetadataRoute.Robots {
   return {
@@ -8,7 +22,12 @@ export default function robots(): MetadataRoute.Robots {
         allow: '/',
         disallow: ['/api/', '/admin/'],
       },
+      {
+        userAgent: AI_CRAWLERS,
+        allow: '/',
+        disallow: ['/api/', '/admin/'],
+      },
     ],
-    sitemap: 'https://www.tinykit.app/sitemap.xml',
+    sitemap: `${SITE_URL}/sitemap.xml`,
   };
 }

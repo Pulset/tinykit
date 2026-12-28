@@ -6,6 +6,7 @@ import {
   setRequestLocale,
 } from 'next-intl/server';
 import { pickProductMessages } from '@/lib/i18n-messages';
+import { getAppStoreUrl, ORG_SCHEMA_ID, SITE_URL } from '@/lib/seo';
 import SleepFlowNavigation from './components/SleepFlowNavigation';
 import HeroSection from './components/HeroSection';
 import ScreenshotsSection from './components/ScreenshotsSection';
@@ -61,6 +62,7 @@ export default async function SleepFlowPage({
 
   const baseUrl = `https://www.tinykit.app${locale === 'en' ? '' : `/${locale}`}`;
   const pageUrl = `${baseUrl}/sleepflow`;
+  const appStoreUrl = getAppStoreUrl('sleepflow');
 
   const featureList = features.map((f) => tFeatures(`items.${f.titleKey}`));
 
@@ -80,6 +82,7 @@ export default async function SleepFlowPage({
   const softwareAppSchema: Record<string, unknown> = {
     '@context': 'https://schema.org',
     '@type': 'SoftwareApplication',
+    '@id': `${SITE_URL}/sleepflow#software`,
     name: tMeta('applicationName'),
     applicationCategory: 'HealthAndFitnessApplication',
     operatingSystem: 'iOS 17.6+',
@@ -88,21 +91,26 @@ export default async function SleepFlowPage({
     url: pageUrl,
     image: siteConfig.logo,
     screenshot: screenshotUrls,
-    downloadUrl: `https://www.tinykit.app${productConfig.appStoreUrl}`,
+    downloadUrl: appStoreUrl,
+    installUrl: appStoreUrl,
+    sameAs: [appStoreUrl],
+    isAccessibleForFree: true,
     inLanguage: locale,
     featureList,
     author: {
       '@type': 'Organization',
+      '@id': ORG_SCHEMA_ID,
       name: 'TinyKit',
-      url: 'https://www.tinykit.app',
+      url: SITE_URL,
     },
+    publisher: { '@id': ORG_SCHEMA_ID },
     offers: {
       '@type': 'Offer',
       name: 'Free Download with Optional SleepFlow Premium',
       price: '0',
       priceCurrency: 'USD',
       availability: 'https://schema.org/InStock',
-      url: `https://www.tinykit.app${productConfig.appStoreUrl}`,
+      url: appStoreUrl,
     },
   };
 

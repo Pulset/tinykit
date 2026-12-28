@@ -6,6 +6,7 @@ import {
   setRequestLocale,
 } from 'next-intl/server';
 import { pickProductMessages } from '@/lib/i18n-messages';
+import { getAppStoreUrl, ORG_SCHEMA_ID, SITE_URL } from '@/lib/seo';
 import TidyTallyNavigation from './components/TidyTallyNavigation';
 import HeroSection from './components/HeroSection';
 import FormatsSection from './components/FormatsSection';
@@ -43,6 +44,7 @@ export default async function TidyTallyPage({
 
   const baseUrl = `https://www.tinykit.app${locale === 'en' ? '' : `/${locale}`}`;
   const pageUrl = `${baseUrl}/tidytally`;
+  const appStoreUrl = getAppStoreUrl('tidytally');
 
   const featureList = [0, 1, 2, 3, 4, 5].map((i) =>
     tFeatures(`items.${i}.title`),
@@ -61,20 +63,27 @@ export default async function TidyTallyPage({
     {
       '@context': 'https://schema.org',
       '@type': 'SoftwareApplication',
+      '@id': `${SITE_URL}/tidytally#software`,
       name: 'TidyTally',
       applicationCategory: 'UtilitiesApplication',
       operatingSystem: 'macOS 14.0+',
       softwareVersion: productConfig.version,
       description: tMeta('jsonLdDescription'),
       url: pageUrl,
-      image: 'https://www.tinykit.app/tidytally-logo.png',
-      downloadUrl: `https://www.tinykit.app${productConfig.appStoreUrl}`,
+      image: `${SITE_URL}/tidytally-logo.png`,
+      downloadUrl: appStoreUrl,
+      installUrl: appStoreUrl,
+      sameAs: [appStoreUrl],
+      isAccessibleForFree: true,
+      inLanguage: locale,
       featureList,
       author: {
         '@type': 'Organization',
+        '@id': ORG_SCHEMA_ID,
         name: 'TinyKit',
-        url: 'https://www.tinykit.app',
+        url: SITE_URL,
       },
+      publisher: { '@id': ORG_SCHEMA_ID },
       offers: [
         {
           '@type': 'Offer',
@@ -82,7 +91,7 @@ export default async function TidyTallyPage({
           price: '0',
           priceCurrency: 'USD',
           availability: 'https://schema.org/InStock',
-          url: `https://www.tinykit.app${productConfig.appStoreUrl}`,
+          url: appStoreUrl,
         },
         {
           '@type': 'Offer',
@@ -90,7 +99,7 @@ export default async function TidyTallyPage({
           price: '19.99',
           priceCurrency: 'USD',
           availability: 'https://schema.org/InStock',
-          url: `https://www.tinykit.app${productConfig.appStoreUrl}`,
+          url: appStoreUrl,
         },
       ],
     },

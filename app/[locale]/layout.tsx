@@ -2,10 +2,13 @@ import { NextIntlClientProvider } from 'next-intl';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { routing } from '@/i18n/routing';
 import {
+  ALL_LOCALES,
   buildLocaleAlternates,
   getAbsoluteUrl,
   getOgLocale,
+  ORG_SCHEMA_ID,
   SITE_URL,
+  SUPPORT_EMAIL,
   TWITTER_CREATOR,
   TWITTER_SITE,
   TWITTER_URL,
@@ -131,16 +134,30 @@ export default async function RootLayout({
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Organization',
+    '@id': ORG_SCHEMA_ID,
     name: 'TinyKit',
-    url: getAbsoluteUrl('/', locale),
+    url: SITE_URL,
     logo: `${SITE_URL}/tinykit-logo.png`,
     description: t('orgDescription'),
+    email: SUPPORT_EMAIL,
+    contactPoint: {
+      '@type': 'ContactPoint',
+      contactType: 'customer support',
+      email: SUPPORT_EMAIL,
+      availableLanguage: [...ALL_LOCALES],
+    },
     sameAs: [TWITTER_URL],
   };
 
   return (
     <html lang={locale}>
       <head>
+        <link
+          rel='alternate'
+          type='text/plain'
+          title='LLMs.txt'
+          href={`${SITE_URL}/llms.txt`}
+        />
         <script
           type='application/ld+json'
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

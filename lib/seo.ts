@@ -2,10 +2,31 @@ import { routing } from '../i18n/routing';
 
 export const SITE_HOST = 'www.tinykit.app';
 export const SITE_URL = `https://${SITE_HOST}`;
+export const ORG_SCHEMA_ID = `${SITE_URL}/#organization`;
+export const WEBSITE_SCHEMA_ID = `${SITE_URL}/#website`;
 export const TWITTER_SITE = '@tinykitapp';
 export const TWITTER_CREATOR = '@GeekfanBo';
 export const TWITTER_URL = 'https://x.com/tinykitapp';
 export const SUPPORT_EMAIL = 'support@tinykit.app';
+
+export const APP_STORE_IDS = {
+  'file-sortify': '6754158420',
+  'ai-hairstyle-studio': '6756533779',
+  sleepflow: '6777714786',
+  tidytally: '6844449822',
+} as const;
+
+export type AppStoreProductSlug = keyof typeof APP_STORE_IDS;
+
+export function getAppStoreUrl(
+  product: AppStoreProductSlug,
+  storefront?: string,
+): string {
+  const id = APP_STORE_IDS[product];
+  return storefront
+    ? `https://apps.apple.com/${storefront}/app/id${id}`
+    : `https://apps.apple.com/app/id${id}`;
+}
 
 export type AppLocale = (typeof routing.locales)[number];
 

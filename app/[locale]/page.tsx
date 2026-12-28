@@ -1,6 +1,13 @@
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { Inter } from 'next/font/google';
 import { Link, LOCALE_OPTIONS } from '@/i18n/routing';
+import {
+  getAbsoluteUrl,
+  getAppStoreUrl,
+  ORG_SCHEMA_ID,
+  SITE_URL,
+  WEBSITE_SCHEMA_ID,
+} from '@/lib/seo';
 import Image from 'next/image';
 
 const inter = Inter({
@@ -17,10 +24,113 @@ export default async function HomePage({
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: 'Index' });
 
+  const pageUrl = getAbsoluteUrl('/', locale);
+  const schemas = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'WebSite',
+      '@id': WEBSITE_SCHEMA_ID,
+      name: 'TinyKit',
+      url: SITE_URL,
+      description: t('heroDesc'),
+      inLanguage: locale,
+      publisher: { '@id': ORG_SCHEMA_ID },
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'CollectionPage',
+      '@id': `${pageUrl}#collection`,
+      name: t('title'),
+      description: t('heroDesc'),
+      url: pageUrl,
+      inLanguage: locale,
+      isPartOf: { '@id': WEBSITE_SCHEMA_ID },
+      about: { '@id': ORG_SCHEMA_ID },
+      mainEntity: {
+        '@type': 'ItemList',
+        itemListElement: [
+          {
+            '@type': 'ListItem',
+            position: 1,
+            item: {
+              '@type': 'SoftwareApplication',
+              '@id': `${SITE_URL}/tidytally#software`,
+              name: t('tidyTally'),
+              description: t('tidyTallyDesc'),
+              applicationCategory: 'UtilitiesApplication',
+              operatingSystem: 'macOS 14.0+',
+              url: getAbsoluteUrl('/tidytally', locale),
+              sameAs: [getAppStoreUrl('tidytally')],
+            },
+          },
+          {
+            '@type': 'ListItem',
+            position: 2,
+            item: {
+              '@type': 'SoftwareApplication',
+              '@id': `${SITE_URL}/file-sortify#software`,
+              name: t('fileSortify'),
+              description: t('fileSortifyDesc'),
+              applicationCategory: 'UtilitiesApplication',
+              operatingSystem: 'macOS 13.0+',
+              url: getAbsoluteUrl('/file-sortify', locale),
+              sameAs: [getAppStoreUrl('file-sortify')],
+            },
+          },
+          {
+            '@type': 'ListItem',
+            position: 3,
+            item: {
+              '@type': 'SoftwareApplication',
+              '@id': `${SITE_URL}/ai-hairstyle-studio#software`,
+              name: t('aiHairstyle'),
+              description: t('aiHairstyleDesc'),
+              applicationCategory: 'LifestyleApplication',
+              operatingSystem: 'iOS',
+              url: getAbsoluteUrl('/ai-hairstyle-studio', locale),
+              sameAs: [getAppStoreUrl('ai-hairstyle-studio')],
+            },
+          },
+          {
+            '@type': 'ListItem',
+            position: 4,
+            item: {
+              '@type': 'SoftwareApplication',
+              '@id': `${SITE_URL}/sleepflow#software`,
+              name: t('sleepFlow'),
+              description: t('sleepFlowDesc'),
+              applicationCategory: 'HealthAndFitnessApplication',
+              operatingSystem: 'iOS 17.6+',
+              url: getAbsoluteUrl('/sleepflow', locale),
+              sameAs: [getAppStoreUrl('sleepflow')],
+            },
+          },
+          {
+            '@type': 'ListItem',
+            position: 5,
+            item: {
+              '@type': 'WebApplication',
+              name: t('fateCharts'),
+              description: t('fateChartsDesc'),
+              url: 'https://fatecharts.com',
+            },
+          },
+        ],
+      },
+    },
+  ];
+
   return (
     <div
       className={`${inter.className} min-h-screen bg-gradient-to-br from-purple-50 via-white to-blue-50`}
     >
+      {schemas.map((schema, idx) => (
+        <script
+          key={`home-ld-${idx}`}
+          type='application/ld+json'
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+        />
+      ))}
       {/* Header */}
       <header className='max-w-7xl mx-auto px-6 py-8'>
         <div className='flex items-center justify-between'>

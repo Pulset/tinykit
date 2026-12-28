@@ -1,11 +1,9 @@
 import { NextResponse } from 'next/server';
-
-const appIds: Record<string, string> = {
-  'file-sortify': '6754158420',
-  'ai-hairstyle-studio': '6756533779',
-  sleepflow: '6777714786',
-  tidytally: '6844449822',
-};
+import {
+  APP_STORE_IDS,
+  getAppStoreUrl,
+  type AppStoreProductSlug,
+} from '@/lib/seo';
 
 export async function GET(
   request: Request,
@@ -13,27 +11,18 @@ export async function GET(
 ) {
   const { product } = await params;
 
-  if (!(product in appIds)) {
+  if (!(product in APP_STORE_IDS)) {
     return new Response('App not found', { status: 404 });
   }
 
-  const appId = appIds[product];
-  if (!appId) {
-    const fallbackUrl = new URL(`/${product}#pricing`, request.url);
-    const response = NextResponse.redirect(fallbackUrl, 307);
-    response.headers.set('Cache-Control', 'private, no-store');
-    return response;
-  }
-
+  const slug = product as AppStoreProductSlug;
+  const appId = APP_STORE_IDS[slug];
   const country = request.headers.get('x-vercel-ip-country')?.toLowerCase();
   const storefront = country && /^[a-z]{2}$/.test(country) ? country : 'us';
   const rawSrc = new URL(request.url).searchParams.get('src') ?? 'direct';
   const src = /^[a-z0-9_-]{1,32}$/i.test(rawSrc) ? rawSrc : 'unknown';
-  const response = NextResponse.redirect(
-    `https://apps.apple.com/${storefront}/app/id${appId}`,
-    307,
-  );
-  console.log({ country, product, appId, src });
+  const response = NextResponse.redirect(getAppStoreUrl(slug, storefront), 307);
+  console.log({ country, product: slug, appId, src });
   response.headers.set('Cache-Control', 'private, no-store');
   return response;
 }
