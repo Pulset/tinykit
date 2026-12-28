@@ -1,6 +1,7 @@
 import Image from 'next/image';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import { Link } from '@/i18n/routing';
+import { getTrackedAppStoreLinkProps } from '@/lib/app-store-tracking';
 import type { ProductConfig, SiteConfig } from '../data/site-config';
 
 interface FooterSectionProps {
@@ -13,6 +14,7 @@ export default function FooterSection({
   productConfig,
 }: FooterSectionProps) {
   const t = useTranslations('TidyTally.footer');
+  const locale = useLocale();
 
   return (
     <footer className='bg-[#F5F5F7] border-t border-[#E2E4E9] py-10 sm:py-12'>
@@ -34,7 +36,12 @@ export default function FooterSection({
 
         <div className='flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-[#4E5666] mb-6'>
           <a
-            href={`${productConfig.appStoreUrl}?src=footer`}
+            {...getTrackedAppStoreLinkProps(
+              'tidytally',
+              'footer',
+              locale,
+              productConfig.appStoreUrl,
+            )}
             target='_blank'
             rel='noopener noreferrer'
             className='hover:text-[#0058BC] transition-colors py-1'

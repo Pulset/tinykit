@@ -53,10 +53,7 @@ export default async function SleepFlowPage({
     'screenshots',
     'aiDemo',
     'features',
-    'pricing',
     'faq',
-    'download',
-    'footer',
     'sticky',
   ]);
 

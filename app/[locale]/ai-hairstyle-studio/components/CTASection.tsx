@@ -1,10 +1,12 @@
 import Image from 'next/image';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import AppleIcon from '@/app/components/AppleIcon';
+import { getTrackedAppStoreLinkProps } from '@/lib/app-store-tracking';
 import { productConfig, siteConfig } from '../data/site-config';
 
 export default function CTASection() {
   const t = useTranslations('AIHairstyle.cta');
+  const locale = useLocale();
 
   return (
     <section
@@ -47,7 +49,12 @@ export default function CTASection() {
             </p>
 
             <a
-              href={`${productConfig.appStoreUrl}?src=cta`}
+              {...getTrackedAppStoreLinkProps(
+                'ai-hairstyle-studio',
+                'cta',
+                locale,
+                productConfig.appStoreUrl,
+              )}
               target='_blank'
               rel='noopener noreferrer'
               aria-label={t('buttonAria')}

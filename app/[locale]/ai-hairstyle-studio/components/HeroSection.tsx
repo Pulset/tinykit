@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import { CheckCircle2, Images, Sparkles, Wand2 } from 'lucide-react';
 import AppleIcon from '@/app/components/AppleIcon';
+import { getTrackedAppStoreLinkProps } from '@/lib/app-store-tracking';
 import {
   getRegionForLocale,
   HAIR_COLOR_SWATCHES,
@@ -72,7 +73,12 @@ export default function HeroSection() {
             {/* Primary + Secondary CTAs */}
             <div className='flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 mb-7'>
               <a
-                href={`${productConfig.appStoreUrl}?src=hero`}
+                {...getTrackedAppStoreLinkProps(
+                  'ai-hairstyle-studio',
+                  'hero',
+                  locale,
+                  productConfig.appStoreUrl,
+                )}
                 target='_blank'
                 rel='noopener noreferrer'
                 className='w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 min-h-[52px] rounded-xl bg-[#2A1917] hover:bg-[#3F2724] text-white text-base font-semibold shadow-md shadow-[#2A1917]/15 transition-colors'

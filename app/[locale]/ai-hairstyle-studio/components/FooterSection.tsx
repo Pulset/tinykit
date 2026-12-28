@@ -1,10 +1,12 @@
 import Image from 'next/image';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import { Link } from '@/i18n/routing';
+import { getTrackedAppStoreLinkProps } from '@/lib/app-store-tracking';
 import { productConfig, siteConfig } from '../data/site-config';
 
 export default function FooterSection() {
   const t = useTranslations('AIHairstyle.footer');
+  const locale = useLocale();
 
   return (
     <footer
@@ -32,7 +34,12 @@ export default function FooterSection() {
           aria-label='Footer navigation'
         >
           <a
-            href={`${productConfig.appStoreUrl}?src=footer`}
+            {...getTrackedAppStoreLinkProps(
+              'ai-hairstyle-studio',
+              'footer',
+              locale,
+              productConfig.appStoreUrl,
+            )}
             target='_blank'
             rel='noopener noreferrer'
             className='hover:text-[#B8564B] transition-colors py-1'

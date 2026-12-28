@@ -1,4 +1,4 @@
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import {
   ArrowDown,
   CheckCircle2,
@@ -7,11 +7,13 @@ import {
   Sparkles,
 } from 'lucide-react';
 import AppleIcon from '@/app/components/AppleIcon';
+import { getTrackedAppStoreLinkProps } from '@/lib/app-store-tracking';
 import { productConfig } from '../data/site-config';
 import OrganizerDemo from './OrganizerDemo';
 
 export default function HeroSection() {
   const t = useTranslations('FileSortify.hero');
+  const locale = useLocale();
 
   return (
     <section
@@ -54,7 +56,12 @@ export default function HeroSection() {
           {/* Primary + Secondary CTAs */}
           <div className='flex flex-col sm:flex-row items-center justify-center gap-3.5 mb-4'>
             <a
-              href={`${productConfig.appStoreUrl}?src=hero`}
+              {...getTrackedAppStoreLinkProps(
+                'file-sortify',
+                'hero',
+                locale,
+                productConfig.appStoreUrl,
+              )}
               target='_blank'
               rel='noopener noreferrer'
               className='w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 min-h-[50px] rounded-xl bg-[#18181B] hover:bg-[#27272A] text-white text-base font-semibold shadow-md shadow-[#18181B]/15 transition-all'

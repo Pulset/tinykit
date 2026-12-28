@@ -1,6 +1,7 @@
 import Image from 'next/image';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import AppleIcon from '@/app/components/AppleIcon';
+import { getTrackedAppStoreLinkProps } from '@/lib/app-store-tracking';
 import type { ProductConfig, SiteConfig } from '../data/site-config';
 
 interface CTASectionProps {
@@ -13,6 +14,7 @@ export default function CTASection({
   productConfig,
 }: CTASectionProps) {
   const t = useTranslations('TidyTally.cta');
+  const locale = useLocale();
 
   return (
     <section className='py-20 sm:py-24 bg-white'>
@@ -45,7 +47,12 @@ export default function CTASection({
             </p>
 
             <a
-              href={`${productConfig.appStoreUrl}?src=cta`}
+              {...getTrackedAppStoreLinkProps(
+                'tidytally',
+                'cta',
+                locale,
+                productConfig.appStoreUrl,
+              )}
               target='_blank'
               rel='noopener noreferrer'
               aria-label={t('buttonAria')}

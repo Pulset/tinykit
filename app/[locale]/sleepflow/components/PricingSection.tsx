@@ -1,10 +1,8 @@
-'use client';
-
 import { useLocale, useTranslations } from 'next-intl';
 import { CheckCircle2, Info, Sparkles } from 'lucide-react';
 import AppleIcon from '@/app/components/AppleIcon';
+import { getTrackedAppStoreLinkProps } from '@/lib/app-store-tracking';
 import type { ProductConfig } from '../data/site-config';
-import { getTrackedAppStoreUrl, trackAppStoreClick } from '../lib/analytics';
 
 interface PricingSectionProps {
   productConfig: ProductConfig;
@@ -67,13 +65,14 @@ export default function PricingSection({ productConfig }: PricingSectionProps) {
             </div>
 
             <a
-              href={getTrackedAppStoreUrl(
+              {...getTrackedAppStoreLinkProps(
+                'sleepflow',
                 'pricing_free',
+                locale,
                 productConfig.appStoreUrl,
               )}
               target='_blank'
               rel='noopener noreferrer'
-              onClick={() => trackAppStoreClick('pricing_free', locale)}
               className='w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 min-h-[48px] rounded-xl bg-white/[0.06] hover:bg-white/[0.12] text-white text-sm font-semibold border border-white/15 transition-colors'
             >
               <AppleIcon className='text-base' />
@@ -117,13 +116,14 @@ export default function PricingSection({ productConfig }: PricingSectionProps) {
             </div>
 
             <a
-              href={getTrackedAppStoreUrl(
+              {...getTrackedAppStoreLinkProps(
+                'sleepflow',
                 'pricing_premium',
+                locale,
                 productConfig.appStoreUrl,
               )}
               target='_blank'
               rel='noopener noreferrer'
-              onClick={() => trackAppStoreClick('pricing_premium', locale)}
               className='relative z-10 w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 min-h-[48px] rounded-xl bg-gradient-to-r from-[#6B78E8] to-[#7C8AFF] hover:from-[#7A87F2] hover:to-[#8B98FF] text-white text-sm font-bold shadow-lg shadow-[#6B78E8]/30 transition-all'
             >
               <AppleIcon className='text-base' />

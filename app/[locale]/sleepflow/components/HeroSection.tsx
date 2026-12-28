@@ -13,6 +13,7 @@ import {
   WifiOff,
 } from 'lucide-react';
 import AppleIcon from '@/app/components/AppleIcon';
+import { getTrackedAppStoreLinkProps } from '@/lib/app-store-tracking';
 import {
   getRawScreenUrl,
   HERO_BACKDROP_URL,
@@ -20,7 +21,6 @@ import {
 } from '../data/page-data';
 import type { ProductConfig } from '../data/site-config';
 import type { AppStoreRating } from '../lib/app-store-rating';
-import { getTrackedAppStoreUrl, trackAppStoreClick } from '../lib/analytics';
 
 interface HeroSectionProps {
   productConfig: ProductConfig;
@@ -135,10 +135,14 @@ export default function HeroSection({
               className='flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 mb-8'
             >
               <a
-                href={getTrackedAppStoreUrl('hero', productConfig.appStoreUrl)}
+                {...getTrackedAppStoreLinkProps(
+                  'sleepflow',
+                  'hero',
+                  locale,
+                  productConfig.appStoreUrl,
+                )}
                 target='_blank'
                 rel='noopener noreferrer'
-                onClick={() => trackAppStoreClick('hero', locale)}
                 aria-label={t('ctaDownloadAria')}
                 className='w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 min-h-[52px] rounded-xl bg-gradient-to-r from-[#6B78E8] to-[#7C8AFF] hover:from-[#7A87F2] hover:to-[#8B98FF] text-white text-base font-semibold shadow-xl shadow-[#6B78E8]/30 transition-all hover:scale-[1.02] active:scale-[0.98]'
               >

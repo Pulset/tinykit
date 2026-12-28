@@ -1,6 +1,7 @@
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import { CheckCircle2 } from 'lucide-react';
 import AppleIcon from '@/app/components/AppleIcon';
+import { getTrackedAppStoreLinkProps } from '@/lib/app-store-tracking';
 import type { ProductConfig } from '../data/site-config';
 
 interface PricingSectionProps {
@@ -9,6 +10,7 @@ interface PricingSectionProps {
 
 export default function PricingSection({ productConfig }: PricingSectionProps) {
   const t = useTranslations('TidyTally.pricing');
+  const locale = useLocale();
 
   return (
     <section
@@ -59,7 +61,12 @@ export default function PricingSection({ productConfig }: PricingSectionProps) {
             </div>
 
             <a
-              href={`${productConfig.appStoreUrl}?src=pricing_free`}
+              {...getTrackedAppStoreLinkProps(
+                'tidytally',
+                'pricing_free',
+                locale,
+                productConfig.appStoreUrl,
+              )}
               target='_blank'
               rel='noopener noreferrer'
               className='w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 min-h-[48px] rounded-xl bg-white hover:bg-[#F1F3F6] text-[#141821] text-sm sm:text-base font-semibold border border-[#D4D9E2] transition-colors'
@@ -100,7 +107,12 @@ export default function PricingSection({ productConfig }: PricingSectionProps) {
 
             <div>
               <a
-                href={`${productConfig.appStoreUrl}?src=pricing_pro`}
+                {...getTrackedAppStoreLinkProps(
+                  'tidytally',
+                  'pricing_pro',
+                  locale,
+                  productConfig.appStoreUrl,
+                )}
                 target='_blank'
                 rel='noopener noreferrer'
                 className='w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 min-h-[48px] rounded-xl bg-[#0058BC] hover:bg-[#006EE6] text-white text-sm sm:text-base font-semibold shadow-md shadow-[#0058BC]/20 transition-colors'

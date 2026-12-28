@@ -1,6 +1,7 @@
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import { Lock, CheckCircle2, Sparkles, ArrowDown } from 'lucide-react';
 import AppleIcon from '@/app/components/AppleIcon';
+import { getTrackedAppStoreLinkProps } from '@/lib/app-store-tracking';
 import type { ProductConfig } from '../data/site-config';
 import WorkspaceDemo from './WorkspaceDemo';
 
@@ -10,6 +11,7 @@ interface HeroSectionProps {
 
 export default function HeroSection({ productConfig }: HeroSectionProps) {
   const t = useTranslations('TidyTally.hero');
+  const locale = useLocale();
 
   return (
     <section className='relative overflow-hidden tt-ledger-grid bg-gradient-to-b from-white via-[#F8F9FB] to-[#F8F9FB] pt-12 sm:pt-16 lg:pt-20 pb-16 sm:pb-24 border-b border-[#E2E4E9]'>
@@ -43,7 +45,12 @@ export default function HeroSection({ productConfig }: HeroSectionProps) {
           {/* Primary + Secondary CTAs */}
           <div className='flex flex-col sm:flex-row items-center justify-center gap-3.5 mb-8'>
             <a
-              href={`${productConfig.appStoreUrl}?src=hero`}
+              {...getTrackedAppStoreLinkProps(
+                'tidytally',
+                'hero',
+                locale,
+                productConfig.appStoreUrl,
+              )}
               target='_blank'
               rel='noopener noreferrer'
               className='w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 min-h-[50px] rounded-xl bg-[#0058BC] hover:bg-[#006EE6] text-white text-base font-semibold shadow-md shadow-[#0058BC]/20 transition-all'

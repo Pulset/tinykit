@@ -1,10 +1,8 @@
-'use client';
-
 import Image from 'next/image';
 import { useLocale, useTranslations } from 'next-intl';
 import { Link } from '@/i18n/routing';
+import { getTrackedAppStoreLinkProps } from '@/lib/app-store-tracking';
 import type { SiteConfig, ProductConfig } from '../data/site-config';
-import { getTrackedAppStoreUrl, trackAppStoreClick } from '../lib/analytics';
 
 interface FooterSectionProps {
   siteConfig: SiteConfig;
@@ -44,10 +42,14 @@ export default function FooterSection({
           aria-label='Footer navigation'
         >
           <a
-            href={getTrackedAppStoreUrl('footer', productConfig.appStoreUrl)}
+            {...getTrackedAppStoreLinkProps(
+              'sleepflow',
+              'footer',
+              locale,
+              productConfig.appStoreUrl,
+            )}
             target='_blank'
             rel='noopener noreferrer'
-            onClick={() => trackAppStoreClick('footer', locale)}
             className='hover:text-[#97A3FF] transition-colors py-1'
           >
             {t('downloadLink')}

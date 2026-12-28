@@ -4,8 +4,8 @@ import { useEffect, useState } from 'react';
 import Image from 'next/image';
 import { useLocale, useTranslations } from 'next-intl';
 import AppleIcon from '@/app/components/AppleIcon';
+import { getTrackedAppStoreLinkProps } from '@/lib/app-store-tracking';
 import { siteConfig, type ProductConfig } from '../data/site-config';
-import { getTrackedAppStoreUrl, trackAppStoreClick } from '../lib/analytics';
 
 interface MobileStickyCTAProps {
   productConfig: ProductConfig;
@@ -75,13 +75,14 @@ export default function MobileStickyCTA({
           </div>
 
           <a
-            href={getTrackedAppStoreUrl(
+            {...getTrackedAppStoreLinkProps(
+              'sleepflow',
               'sticky_mobile',
+              locale,
               productConfig.appStoreUrl,
             )}
             target='_blank'
             rel='noopener noreferrer'
-            onClick={() => trackAppStoreClick('sticky_mobile', locale)}
             tabIndex={visible ? 0 : -1}
             className='inline-flex items-center justify-center gap-1.5 px-4 h-10 rounded-xl bg-gradient-to-r from-[#6B78E8] to-[#7C8AFF] text-white text-xs font-bold shrink-0 shadow-md shadow-[#6B78E8]/30'
           >

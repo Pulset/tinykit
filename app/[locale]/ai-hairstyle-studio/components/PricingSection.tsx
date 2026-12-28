@@ -1,10 +1,12 @@
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import { CheckCircle2, Info } from 'lucide-react';
 import AppleIcon from '@/app/components/AppleIcon';
+import { getTrackedAppStoreLinkProps } from '@/lib/app-store-tracking';
 import { productConfig } from '../data/site-config';
 
 export default function PricingSection() {
   const t = useTranslations('AIHairstyle.pricing');
+  const locale = useLocale();
 
   return (
     <section
@@ -57,7 +59,12 @@ export default function PricingSection() {
             </div>
 
             <a
-              href={`${productConfig.appStoreUrl}?src=pricing_free`}
+              {...getTrackedAppStoreLinkProps(
+                'ai-hairstyle-studio',
+                'pricing_free',
+                locale,
+                productConfig.appStoreUrl,
+              )}
               target='_blank'
               rel='noopener noreferrer'
               className='w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 min-h-[48px] rounded-xl bg-[#FAF0EA] hover:bg-[#F4E4DA] text-[#2A1917] text-sm font-semibold border border-[#E6B8A2]/60 transition-colors'
@@ -95,7 +102,12 @@ export default function PricingSection() {
             </div>
 
             <a
-              href={`${productConfig.appStoreUrl}?src=pricing_credits`}
+              {...getTrackedAppStoreLinkProps(
+                'ai-hairstyle-studio',
+                'pricing_credits',
+                locale,
+                productConfig.appStoreUrl,
+              )}
               target='_blank'
               rel='noopener noreferrer'
               className='w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 min-h-[48px] rounded-xl bg-white hover:bg-[#FAF0EA] text-[#2A1917] text-sm font-semibold border border-[#DEC8BC] transition-colors'
@@ -135,7 +147,12 @@ export default function PricingSection() {
             </div>
 
             <a
-              href={`${productConfig.appStoreUrl}?src=pricing_sub`}
+              {...getTrackedAppStoreLinkProps(
+                'ai-hairstyle-studio',
+                'pricing_sub',
+                locale,
+                productConfig.appStoreUrl,
+              )}
               target='_blank'
               rel='noopener noreferrer'
               className='w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 min-h-[48px] rounded-xl bg-[#E6B8A2] hover:bg-[#DDB099] text-[#2A1917] text-sm font-bold shadow-md transition-colors'

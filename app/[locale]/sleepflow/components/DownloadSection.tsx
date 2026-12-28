@@ -1,10 +1,8 @@
-'use client';
-
 import Image from 'next/image';
 import { useLocale, useTranslations } from 'next-intl';
 import AppleIcon from '@/app/components/AppleIcon';
+import { getTrackedAppStoreLinkProps } from '@/lib/app-store-tracking';
 import { siteConfig, type ProductConfig } from '../data/site-config';
-import { getTrackedAppStoreUrl, trackAppStoreClick } from '../lib/analytics';
 
 interface DownloadSectionProps {
   productConfig: ProductConfig;
@@ -58,13 +56,14 @@ export default function DownloadSection({
             </p>
 
             <a
-              href={getTrackedAppStoreUrl(
+              {...getTrackedAppStoreLinkProps(
+                'sleepflow',
                 'download',
+                locale,
                 productConfig.appStoreUrl,
               )}
               target='_blank'
               rel='noopener noreferrer'
-              onClick={() => trackAppStoreClick('download', locale)}
               aria-label={t('ctaAria')}
               className='inline-flex items-center justify-center gap-2.5 px-7 py-4 min-h-[52px] rounded-xl bg-gradient-to-r from-[#6B78E8] to-[#7C8AFF] hover:from-[#7A87F2] hover:to-[#8B98FF] text-white text-base font-bold shadow-xl shadow-[#6B78E8]/35 transition-all hover:scale-[1.02] active:scale-[0.98]'
             >

@@ -3,6 +3,7 @@
 import { useMemo, useRef, useState } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import AppleIcon from '@/app/components/AppleIcon';
+import { getTrackedAppStoreLinkProps } from '@/lib/app-store-tracking';
 import { useEarlyPreload } from '@/lib/use-early-preload';
 import {
   getPortraitUrl,
@@ -141,7 +142,12 @@ export default function MenSpotlightSection() {
 
             <div className='flex flex-col sm:flex-row sm:items-center gap-4'>
               <a
-                href={`${productConfig.appStoreUrl}?src=men_spotlight`}
+                {...getTrackedAppStoreLinkProps(
+                  'ai-hairstyle-studio',
+                  'men_spotlight',
+                  locale,
+                  productConfig.appStoreUrl,
+                )}
                 target='_blank'
                 rel='noopener noreferrer'
                 className='inline-flex items-center justify-center gap-2.5 px-6 py-3.5 min-h-[50px] rounded-xl bg-[#E6B8A2] hover:bg-[#DDB099] text-[#2A1917] text-sm sm:text-base font-bold shadow-md transition-colors'

@@ -7,6 +7,7 @@ import { Link, LOCALE_OPTIONS } from '@/i18n/routing';
 import { Menu, X } from 'lucide-react';
 import AppleIcon from '@/app/components/AppleIcon';
 import LanguageMenu from '@/app/components/LanguageMenu';
+import { getTrackedAppStoreLinkProps } from '@/lib/app-store-tracking';
 import { navItems } from '../data/page-data';
 import { productConfig, siteConfig } from '../data/site-config';
 
@@ -74,7 +75,12 @@ export default function TidyTallyNavigation() {
             />
 
             <a
-              href={`${productConfig.appStoreUrl}?src=nav`}
+              {...getTrackedAppStoreLinkProps(
+                'tidytally',
+                'nav',
+                locale,
+                productConfig.appStoreUrl,
+              )}
               target='_blank'
               rel='noopener noreferrer'
               className='inline-flex items-center gap-2 px-4 h-10 rounded-lg bg-[#0058BC] hover:bg-[#006EE6] text-white text-sm font-semibold shadow-sm transition-colors'
@@ -134,7 +140,12 @@ export default function TidyTallyNavigation() {
             </div>
 
             <a
-              href={`${productConfig.appStoreUrl}?src=nav_mobile`}
+              {...getTrackedAppStoreLinkProps(
+                'tidytally',
+                'nav_mobile',
+                locale,
+                productConfig.appStoreUrl,
+              )}
               target='_blank'
               rel='noopener noreferrer'
               onClick={() => setIsOpen(false)}

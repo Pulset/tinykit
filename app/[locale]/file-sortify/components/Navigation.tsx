@@ -7,6 +7,7 @@ import { Link, LOCALE_OPTIONS } from '@/i18n/routing';
 import { Menu, X } from 'lucide-react';
 import AppleIcon from '@/app/components/AppleIcon';
 import LanguageMenu from '@/app/components/LanguageMenu';
+import { getTrackedAppStoreLinkProps } from '@/lib/app-store-tracking';
 import { navItems } from '../data/page-data';
 import { productConfig, siteConfig } from '../data/site-config';
 
@@ -74,7 +75,12 @@ export default function Navigation() {
             />
 
             <a
-              href={`${productConfig.appStoreUrl}?src=nav`}
+              {...getTrackedAppStoreLinkProps(
+                'file-sortify',
+                'nav',
+                locale,
+                productConfig.appStoreUrl,
+              )}
               target='_blank'
               rel='noopener noreferrer'
               className='inline-flex items-center gap-2 px-4 h-10 rounded-lg bg-[#18181B] hover:bg-[#27272A] text-white text-sm font-semibold shadow-xs transition-colors'
@@ -134,7 +140,12 @@ export default function Navigation() {
             </div>
 
             <a
-              href={`${productConfig.appStoreUrl}?src=nav_mobile`}
+              {...getTrackedAppStoreLinkProps(
+                'file-sortify',
+                'nav_mobile',
+                locale,
+                productConfig.appStoreUrl,
+              )}
               target='_blank'
               rel='noopener noreferrer'
               onClick={() => setIsOpen(false)}

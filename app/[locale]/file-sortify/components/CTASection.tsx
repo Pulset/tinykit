@@ -1,10 +1,12 @@
 import Image from 'next/image';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import AppleIcon from '@/app/components/AppleIcon';
+import { getTrackedAppStoreLinkProps } from '@/lib/app-store-tracking';
 import { productConfig, siteConfig } from '../data/site-config';
 
 export default function CTASection() {
   const t = useTranslations('FileSortify.cta');
+  const locale = useLocale();
 
   return (
     <section className='py-20 sm:py-24 bg-white' aria-labelledby='cta-heading'>
@@ -44,7 +46,12 @@ export default function CTASection() {
             </p>
 
             <a
-              href={`${productConfig.appStoreUrl}?src=cta`}
+              {...getTrackedAppStoreLinkProps(
+                'file-sortify',
+                'cta',
+                locale,
+                productConfig.appStoreUrl,
+              )}
               target='_blank'
               rel='noopener noreferrer'
               aria-label={t('buttonAria')}
