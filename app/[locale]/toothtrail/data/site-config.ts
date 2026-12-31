@@ -17,7 +17,7 @@ export const siteConfig: SiteConfig = {
   url: 'https://www.tinykit.app/toothtrail',
   author: 'TinyKit',
   email: 'support@tinykit.app',
-  logo: '/toothtrail-logo.png',
+  logo: 'https://cdn.tinykit.app/toothtrail/images/logo.png',
 };
 
 export const productConfig: ProductConfig = {

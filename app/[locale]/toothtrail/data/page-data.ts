@@ -1,3 +1,5 @@
+export const CDN_BASE = 'https://cdn.tinykit.app/toothtrail/v1.0.0';
+
 export const SUPPORTED_SCREENSHOT_LOCALES = [
   'en',
   'zh',
@@ -19,20 +21,20 @@ export function resolveScreenshotLocale(locale: string): ScreenshotLocale {
 
 export function getScreenshotUrl(locale: string, slug: string): string {
   const imgLocale = resolveScreenshotLocale(locale);
-  return `/toothtrail/screenshots/${imgLocale}/${slug}`;
+  return `${CDN_BASE}/screenshots/${imgLocale}/${slug}`;
 }
 
 export function getRawScreenUrl(locale: string, slug: string): string {
   const imgLocale = resolveScreenshotLocale(locale);
-  return `/toothtrail/raw/${imgLocale}/${slug}`;
+  return `${CDN_BASE}/raw/${imgLocale}/${slug}`;
 }
 
 export function getIpadScreenshotUrl(locale: string, slug: string): string {
   const ipadLocale = locale === 'zh' ? 'zh' : 'en';
-  return `/toothtrail/ipad/${ipadLocale}/${slug}`;
+  return `${CDN_BASE}/ipad/${ipadLocale}/${slug}`;
 }
 
-export const OG_IMAGE_URL = '/toothtrail/og-image.jpg';
+export const OG_IMAGE_URL = `${CDN_BASE}/og-image.jpg`;
 
 export interface ScreenshotItem {
   id: string;

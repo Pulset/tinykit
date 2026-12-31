@@ -215,7 +215,7 @@ export default async function HomePage({
                 }}
               >
                 <Image
-                  src='/toothtrail-logo.png'
+                  src='https://cdn.tinykit.app/toothtrail/images/logo.png'
                   alt='ToothTrail Logo'
                   width={80}
                   height={80}

@@ -19,7 +19,6 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'ToothTrail.meta' });
-  const ogImageAbsolute = `${SITE_URL}${OG_IMAGE_URL}`;
 
   return {
     title: t('title'),
@@ -55,7 +54,7 @@ export async function generateMetadata({
       siteName: 'TinyKit',
       images: [
         {
-          url: ogImageAbsolute,
+          url: OG_IMAGE_URL,
           width: 1200,
           height: 630,
           alt: t('ogImageAlt'),
@@ -66,7 +65,7 @@ export async function generateMetadata({
       card: 'summary_large_image',
       title: t('twitterTitle'),
       description: t('twitterDescription'),
-      images: [ogImageAbsolute],
+      images: [OG_IMAGE_URL],
       creator: TWITTER_CREATOR,
       site: TWITTER_SITE,
     },
@@ -103,6 +102,12 @@ export default function ToothTrailLayout({
     <div
       className={`${plusJakartaSans.variable} ${jetBrainsMono.variable} ttr-page`}
     >
+      <link
+        rel='preconnect'
+        href='https://cdn.tinykit.app'
+        crossOrigin='anonymous'
+      />
+      <link rel='dns-prefetch' href='https://cdn.tinykit.app' />
       <link
         rel='preconnect'
         href='https://apps.apple.com'

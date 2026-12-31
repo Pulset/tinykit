@@ -65,8 +65,8 @@ export default async function ToothTrailPage({
     },
   }));
 
-  const screenshotUrls = screenshots.map(
-    (s) => `${SITE_URL}${getScreenshotUrl(locale, s.slug)}`,
+  const screenshotUrls = screenshots.map((s) =>
+    getScreenshotUrl(locale, s.slug),
   );
 
   const schemas = [
@@ -80,7 +80,7 @@ export default async function ToothTrailPage({
       softwareVersion: productConfig.version,
       description: tMeta('jsonLdDescription'),
       url: pageUrl,
-      image: `${SITE_URL}${siteConfig.logo}`,
+      image: siteConfig.logo,
       screenshot: screenshotUrls,
       downloadUrl: appStoreUrl,
       installUrl: appStoreUrl,
