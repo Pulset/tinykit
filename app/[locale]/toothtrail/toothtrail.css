@@ -1,0 +1,130 @@
+/*
+ * Scoped visual system for the ToothTrail landing page.
+ * Aesthetic: Scandinavian Clinical Porcelain + Ceramic Slate Dark Mode
+ * (derived directly from ToothTrail iOS AccentColor, PaywallView ivory, and 2.5D Dental Map).
+ *
+ * All classes are `ttr-` prefixed to avoid colliding with global utilities or other products.
+ */
+
+.ttr-page {
+  --ttr-ivory: #f8f7f4;
+  --ttr-ivory-muted: #f2f0eb;
+  --ttr-surface: #ffffff;
+  --ttr-border: #e5e2db;
+  --ttr-border-strong: #d2cec4;
+  --ttr-ink: #141923;
+  --ttr-ink-muted: #505a6b;
+  --ttr-slate: #0d1118;
+  --ttr-slate-surface: #151b26;
+  --ttr-slate-elevated: #1c2433;
+  --ttr-accent: #2c6f94;
+  --ttr-accent-hover: #245d7d;
+  --ttr-accent-sky: #6bc4ee;
+  --ttr-gold: #cca140;
+  --ttr-trust: #2d8f63;
+  --ttr-trust-bright: #4cd49a;
+
+  background-color: var(--ttr-ivory);
+  color: var(--ttr-ink);
+  font-family:
+    var(--font-plus-jakarta),
+    -apple-system,
+    BlinkMacSystemFont,
+    'PingFang SC',
+    'Hiragino Sans',
+    'Apple SD Gothic Neo',
+    sans-serif;
+}
+
+.ttr-display {
+  font-family:
+    var(--font-plus-jakarta),
+    -apple-system,
+    BlinkMacSystemFont,
+    'PingFang SC',
+    'Hiragino Sans',
+    'Apple SD Gothic Neo',
+    sans-serif;
+  letter-spacing: -0.028em;
+}
+
+.ttr-mono {
+  font-family:
+    var(--font-jetbrains-mono), ui-monospace, 'SF Mono', Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle dark ceramic chart grid for hero & privacy vault */
+.ttr-ceramic-grid {
+  background-image:
+    linear-gradient(to right, rgba(107, 196, 238, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(107, 196, 238, 0.055) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Subtle porcelain grid for light sections */
+.ttr-porcelain-grid {
+  background-image:
+    linear-gradient(to right, rgba(44, 111, 148, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(44, 111, 148, 0.045) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Realistic elevated titanium iPhone frame shadow */
+.ttr-phone-shadow {
+  box-shadow:
+    0 2px 12px rgba(0, 0, 0, 0.42),
+    0 24px 64px -16px rgba(0, 0, 0, 0.72),
+    0 0 80px -24px rgba(107, 196, 238, 0.28);
+}
+
+.ttr-porcelain-shadow {
+  box-shadow:
+    0 1px 2px rgba(20, 25, 35, 0.05),
+    0 14px 36px -12px rgba(20, 25, 35, 0.12),
+    0 28px 60px -20px rgba(44, 111, 148, 0.12);
+}
+
+.ttr-card {
+  transition:
+    border-color 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ttr-card:hover {
+  border-color: var(--ttr-border-strong);
+  box-shadow: 0 14px 30px -14px rgba(20, 25, 35, 0.12);
+  transform: translateY(-2px);
+}
+
+@keyframes ttrReveal {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ttr-reveal {
+  animation: ttrReveal 0.48s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ttr-reveal {
+    animation: none !important;
+  }
+  .ttr-card,
+  .ttr-card:hover {
+    transition: none;
+    transform: none;
+  }
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+  }
+}

@@ -680,7 +680,9 @@
     "sleepFlowDesc": "一句话 AI 定制助眠声景与三轨无缝白噪音混音器（iOS）。内置 20+ 离线自然声源与柔和定时淡出，零广告、免登录，打开即听。",
     "title": "TinyKit - 打造极简实用的应用程序",
     "tidyTally": "TidyTally",
-    "tidyTallyDesc": "100% 离线运行的 Mac 账单与电子发票整理工具。支持数电票 OFD/XML、欧洲 ZUGFeRD/XRechnung 与 PDF 批量规范重命名、智能查重、一键导出报销 Excel 与 A4 拼版打印。"
+    "tidyTallyDesc": "100% 离线运行的 Mac 账单与电子发票整理工具。支持数电票 OFD/XML、欧洲 ZUGFeRD/XRechnung 与 PDF 批量规范重命名、智能查重、一键导出报销 Excel 与 A4 拼版打印。",
+    "toothTrail": "ToothTrail",
+    "toothTrailDesc": "极简高颜值 2.5D 个人终身电子牙历（iOS / iPadOS）。一目了然记录 32 颗恒牙的 9 种治疗状态，拖动时间轴回放口腔演变，一键导出牙医一页纸 PDF——不收集任何用户数据。"
   },
   "Legal": {
     "languageNotice": "本文件仅提供英文版本。"
@@ -1342,6 +1344,383 @@
       "privacyLink": "隐私政策",
       "termsLink": "服务条款",
       "copyright": "© {year} <link>TinyKit</link> 版权所有。"
+    }
+  },
+  "ToothTrail": {
+    "page": {
+      "skipToContent": "跳至主要内容"
+    },
+    "breadcrumb": {
+      "home": "首页",
+      "product": "ToothTrail"
+    },
+    "meta": {
+      "title": "ToothTrail — 个人 2.5D 终身电子牙历与牙齿治疗记录本 (iOS)",
+      "description": "在 2.5D 牙弓图谱中记录 32 颗恒牙的补牙、根管、牙冠、种植牙与正畸历程，拖动时间轴回放历年口腔变化，一键导出牙医一页纸 PDF。免注册、零数据收集、私人 iCloud 同步。",
+      "ogTitle": "ToothTrail — 你的 2.5D 终身电子牙历",
+      "ogDescription": "32 颗恒牙治疗状态一眼看清，拖动时间轴回放口腔演变，换牙医一键导出一页纸 PDF 摘要——仅保存在本机与你的私人 iCloud。",
+      "ogImageAlt": "ToothTrail 2.5D 个人电子牙历展示 32 颗恒牙与治疗时间轴的 iPhone 界面",
+      "twitterTitle": "ToothTrail — 2.5D 个人终身电子牙历 (iOS)",
+      "twitterDescription": "32 颗恒牙 2.5D 立体图谱，3 秒记录历史治疗、附加牙片收据，一键导出牙医一页纸 PDF，零数据收集。",
+      "applicationName": "ToothTrail",
+      "productType": "个人 2.5D 电子牙历与牙齿治疗记录工具",
+      "targetAudience": "希望清晰管理个人终身看牙记录的成年人、换牙医或出国就医的患者，以及想私密整理牙片、种植体质保卡与看牙花费的用户",
+      "keyFeatures": "2.5D 交互式 32 颗恒牙图谱、上颌/下颌专注放大、9 种治疗状态自动叠态、3 秒录入与模糊日期（年月日/年月/仅年份）、牙片与收据照片/PDF 附件、Time Machine 时间轴回放、FDI (11–48) 与美标 Universal (#1–#32) 无损切换、一页纸牙医 PDF 导出、完整本地 JSON 备份与恢复、私人 iCloud 同步",
+      "useCases": "换牙医或异地就诊一页交底、记住哪颗牙做过根管或牙冠、集中保存种植体质保卡与 X 光牙片、记录正畸牙套或隐形矫正周期、建立完全归自己掌控的终身口腔档案",
+      "jsonLdDescription": "ToothTrail 是一款极简、高颜值的 iOS / iPadOS 个人 2.5D 终身电子牙历。支持 32 颗恒牙与 9 种常见治疗状态自动叠加呈现、Time Machine 时间轴回放、FDI 与美标编号无损切换、照片与 PDF 附件保存、牙医一页纸 PDF 导出及完整 JSON 备份。免注册、零数据收集，数据仅存于本机与你的私人 iCloud。"
+    },
+    "nav": {
+      "brand": "ToothTrail",
+      "badge": "iOS 17+",
+      "logoAlt": "ToothTrail 应用图标",
+      "items": {
+        "0": {
+          "label": "应用截图"
+        },
+        "1": {
+          "label": "治疗状态"
+        },
+        "2": {
+          "label": "核心功能"
+        },
+        "3": {
+          "label": "隐私安全"
+        },
+        "4": {
+          "label": "价格方案"
+        },
+        "5": {
+          "label": "常见问题"
+        }
+      },
+      "download": "下载",
+      "downloadNow": "在 App Store 下载",
+      "downloadAria": "前往 App Store 下载 ToothTrail",
+      "openMenu": "打开菜单",
+      "closeMenu": "关闭菜单"
+    },
+    "hero": {
+      "badge": "iOS & iPadOS · 不收集用户数据",
+      "titleLine1": "你的 2.5D",
+      "titleLine2": "终身电子牙历。",
+      "subtitle": "32 颗恒牙的补牙、根管、牙冠、种植牙与正畸历程，打开即一目了然。3 秒补录多年记忆，拖动时间轴回放演变，换牙医时一键交出清爽的一页纸 PDF。",
+      "ctaDownload": "前往 App Store 下载",
+      "ctaDownloadAria": "前往 App Store 下载 ToothTrail",
+      "ctaPreview": "查看界面预览",
+      "ctaPreviewAria": "滚动查看 ToothTrail 应用截图",
+      "trust1": "不收集任何数据",
+      "trust2": "免注册 · 私人 iCloud",
+      "trust3": "FDI 与美标无损切换",
+      "previewAria": "ToothTrail 应用界面交互预览",
+      "previewTabs": {
+        "map": "2.5D 牙图",
+        "detail": "单牙档案",
+        "pdf": "牙医 PDF"
+      }
+    },
+    "screenshots": {
+      "eyebrow": "应用实景预览",
+      "heading": "每一屏，都为清晰好读而打磨",
+      "subtitle": "来自 ToothTrail 真实 iPhone 与 iPad 界面——浅色模式温润如瓷，暗黑模式高对比沉稳利落。",
+      "deviceSwitchAria": "切换 iPhone 与 iPad 预览",
+      "deviceIphone": "iPhone",
+      "deviceIpad": "iPad",
+      "prevAria": "上一张截图",
+      "nextAria": "下一张截图",
+      "zoomAria": "查看大图",
+      "zoomLabel": "放大",
+      "closeLightboxAria": "关闭大图预览",
+      "items": {
+        "0": {
+          "tab": "2.5D 牙图",
+          "title": "你的 2.5D 终身电子牙历",
+          "desc": "32 颗恒牙按真实上下牙弓立体排布，一键切换上颌/下颌放大专注模式，彻底告别后槽牙误触。"
+        },
+        "1": {
+          "tab": "时间轴回放",
+          "title": "拖动时间轴，回放口腔演变",
+          "desc": "左右滑动时间条，直观重演从正畸戴牙套、拔智齿到补牙、根管与牙冠的多年历程。"
+        },
+        "2": {
+          "tab": "单牙 3 秒录入",
+          "title": "单牙完整档案，3 秒极速记录",
+          "desc": "自动呈现多阶段复合状态，顶部上一颗/下一颗顺滑横移，支持模糊年份与牙片收据附件。"
+        },
+        "3": {
+          "tab": "牙医一页纸",
+          "title": "换牙医必备一页纸 PDF",
+          "desc": "一键生成包含 2.5D 牙图、统计汇总与按牙位排序明细表的临床风格单页 PDF，可随时开关是否显示费用。"
+        },
+        "4": {
+          "tab": "隐私与国际编号",
+          "title": "隐私至上，数据终身归你",
+          "desc": "免注册登录、无第三方服务器、私人 iCloud 同步、完整 JSON 备份恢复，以及 FDI / 美标无损互转。"
+        }
+      }
+    },
+    "states": {
+      "eyebrow": "9 种专业可视化状态",
+      "heading": "一颗牙的完整历程，自动叠加呈现",
+      "subtitle": "现实中一颗牙往往经历多个阶段：先补牙、再根管、后戴牙冠，甚至拔除后种牙。ToothTrail 基于完整事件时间线自动推导并叠加视觉状态，而非简单覆盖历史。",
+      "scopeTooth": "单颗牙",
+      "scopeArch": "全口 / 牙弓",
+      "items": {
+        "watch": {
+          "label": "待观察 / 早期龋",
+          "desc": "温润琥珀光晕与角标微点提醒复查；新增补牙或治疗后自动消除警告。"
+        },
+        "filling": {
+          "label": "补牙",
+          "desc": "浅蓝釉面柔和标识，直观记录树脂或嵌体充填。"
+        },
+        "rootCanal": {
+          "label": "根管治疗",
+          "desc": "暖橙色根管发光标记，后续戴牙冠时仍会叠加保留角标。"
+        },
+        "crown": {
+          "label": "牙冠 / 贴面",
+          "desc": "洁白陶瓷高光搭配金色轮廓环，优雅覆盖早期的待观察或补牙表现。"
+        },
+        "missing": {
+          "label": "缺失 / 已拔除",
+          "desc": "克制的虚线幽灵轮廓，保留点击热区方便随时查看拔牙记录或补录种牙。"
+        },
+        "implant": {
+          "label": "种植牙",
+          "desc": "高光牙冠配钛金属种植体徽标，处于最高结构优先级。"
+        },
+        "bridge": {
+          "label": "连桥",
+          "desc": "带连桥连接视觉的修复牙冠，清晰呈现相邻基牙与桥体关系。"
+        },
+        "braces": {
+          "label": "固定正畸牙套",
+          "desc": "沿牙弓绘制细腻托槽弧线，拖动时间轴时仅在佩戴起止期内显现。"
+        },
+        "aligner": {
+          "label": "隐形矫正牙套",
+          "desc": "轻盈通透的正畸光圈包裹牙弓，精准对应你的矫正周期。"
+        }
+      },
+      "layeringTitle": "事件驱动的多阶段自动叠态引擎",
+      "layeringDesc": "ToothTrail 不会用单一标签覆盖你过去的看牙记录。2 月做了根管、3 月戴上全瓷牙冠，两枚状态会清晰共存；把时间轴拖回 2 月，画布会准确还原当时尚未戴冠的根管状态。",
+      "numberingTitle": "全球牙位编号即时互转",
+      "numberingSubtitle": "出国就医或对照国内外病历？点击下方切换，体验 ToothTrail 如何在 FDI（11–48）与美标 Universal（#1–#32）之间实时无损映射。",
+      "universalLabel": "美标 Universal (#1–#32)",
+      "fdiLabel": "国际 FDI (11–48)",
+      "samples": {
+        "molar36": {
+          "name": "左下第一磨牙",
+          "detail": "根管治疗后加戴氧化锆全瓷冠"
+        },
+        "molar16": {
+          "name": "右上第一磨牙",
+          "detail": "牙裂拔除后完成钛金属种植体修复"
+        },
+        "premolar24": {
+          "name": "左上第一前磨牙",
+          "detail": "全瓷连桥基牙，与邻牙联动标识"
+        },
+        "wisdom38": {
+          "name": "左下智齿",
+          "detail": "阻生智齿拔除，记录为 2019 年 8 月"
+        }
+      },
+      "stateBadges": {
+        "rootCanalCrown": "根管 + 牙冠",
+        "implant": "种植牙",
+        "bridge": "连桥",
+        "missing": "已拔除"
+      }
+    },
+    "features": {
+      "eyebrow": "为真实看牙场景而造",
+      "heading": "恰到好处的细节，零多余负担",
+      "subtitle": "没有复杂的医保编码、没有社交动态，也不做危险的 AI 看图诊断——只把个人牙齿档案本做到极致顺手。",
+      "items": {
+        "0": {
+          "title": "全口与上/下颌专注放大",
+          "desc": "既可一眼俯瞰 32 颗全口状态，也可平滑放大上颌或下颌让后槽牙点按更从容；单牙详情页支持顶部一键切换相邻牙齿。"
+        },
+        "1": {
+          "title": "三档模糊日期，补录无压力",
+          "desc": "只记得“大概 2019 年补过牙”？支持精确到日、仅年月、仅年份三档日期精度，几分钟就能把过去十年的记忆建档。"
+        },
+        "2": {
+          "title": "牙片、收据与种植体质保卡",
+          "desc": "每条记录最多附加 5 张照片或 PDF，把 X 光牙片、收费单和植体型号质保卡直接归档在对应牙齿名下，离线双指缩放随时查看。"
+        },
+        "3": {
+          "title": "Time Machine 时间轴回放",
+          "desc": "左右拖动底部时间滑块，伴随细腻刻度触感，回看多年间牙齿从正畸、拔牙到修复的每一步变化。"
+        },
+        "4": {
+          "title": "牙医一页纸 PDF 与 2.5D 分享图",
+          "desc": "换诊所时直接打印或隔空投送单页清晰病历摘要；也可导出高颜值 2.5D 牙历卡片图，自由开关隐藏个人备注与花费。"
+        },
+        "5": {
+          "title": "完整本地 JSON 备份与恢复",
+          "desc": "随时将全部记录、偏好与附件打包导出为标准 .json 文件，换机或迁移时可选择合并或替换恢复，真正零数据锁定。"
+        }
+      }
+    },
+    "privacy": {
+      "eyebrow": "隐私与数据主权",
+      "heading": "你的口腔档案，只属于你自己",
+      "subtitle": "ToothTrail 坚持零自有服务器、零追踪设计。所有记录保存在你的 iPhone 和 iPad 本地，并通过你自己的私人 iCloud 容器可选同步。",
+      "badge": "App Store 隐私标签：不收集数据",
+      "points": {
+        "0": {
+          "title": "免注册登录，无第三方服务器",
+          "desc": "下载打开即可开始记录。无需手机号或邮箱注册，我们不架设任何存放你健康数据的后端服务器，应用内零广告、零统计 SDK。"
+        },
+        "1": {
+          "title": "本地存储与私人 iCloud 同步",
+          "desc": "所有治疗记录和牙片附件保存在本机，并依托你个人 Apple 账户下的私有 iCloud 数据库静默同步，TinyKit 无法访问。"
+        },
+        "2": {
+          "title": "绝不锁死你的历史数据",
+          "desc": "无论使用免费版还是未来取消年费订阅，你已经录入的所有记录永远可自由查看、编辑、删除与导出 JSON 备份。"
+        }
+      },
+      "compareTitle": "ToothTrail vs. 常见健康 / 诊所应用",
+      "compareOurs": "ToothTrail",
+      "compareOthers": "常见同类应用",
+      "compareRows": {
+        "0": {
+          "label": "账号注册",
+          "ours": "完全无需账号",
+          "others": "强制手机号/邮箱登录"
+        },
+        "1": {
+          "label": "数据存放位置",
+          "ours": "本机 + 私人 iCloud",
+          "others": "厂商云端服务器"
+        },
+        "2": {
+          "label": "广告与追踪",
+          "ours": "零广告 · 零追踪 SDK",
+          "others": "埋点统计与广告画像"
+        },
+        "3": {
+          "label": "数据导出",
+          "ours": "完整 JSON + 一页纸 PDF",
+          "others": "常被锁在会员墙内"
+        },
+        "4": {
+          "label": "付费方式",
+          "ours": "支持一次性买断",
+          "others": "仅限持续订阅"
+        }
+      },
+      "disclaimer": "仅供个人记录使用。ToothTrail 非医疗器械，不提供任何医疗建议、诊断或治疗方案。"
+    },
+    "pricing": {
+      "eyebrow": "透明定价",
+      "heading": "免费上手，更推荐一次买断",
+      "subtitle": "免费即可体验完整 2.5D 交互牙图与示例时间轴；准备建立终身完整档案时，买断制最省心。",
+      "guarantee": "永不锁数据承诺：无论是否付费，你录入的每一条牙齿记录永远归你查看与本地 JSON 备份，绝不绑架历史数据。",
+      "free": {
+        "badge": "免费开始",
+        "name": "免费版",
+        "price": "$0",
+        "period": "永久免费 · 无需注册",
+        "desc": "零门槛体验 2.5D 立体牙弓与编号切换，开始记录你的前几条牙齿档案。",
+        "cta": "免费下载",
+        "features": {
+          "0": "完整 2.5D 交互式牙历与 FDI / 美标无损切换",
+          "1": "最多新建 5 条牙齿治疗记录",
+          "2": "支持体验 1 份照片或 PDF 附件",
+          "3": "Time Machine 预览与带水印一页纸牙医 PDF",
+          "4": "私人 iCloud 同步与永久完整的本地 JSON 备份"
+        }
+      },
+      "lifetime": {
+        "badge": "最超值 · 推荐",
+        "name": "Pro 买断版",
+        "price": "$24.99",
+        "period": "一次性购买 · 永久拥有",
+        "desc": "无后续扣费烦恼。一次解锁所有高级功能，在你的 iPhone 与 iPad 上永久享用。",
+        "cta": "解锁 Pro 买断版",
+        "features": {
+          "0": "全口 32 颗牙与正畸无限条治疗记录",
+          "1": "无限量牙片、收费单与种植体质保卡附件",
+          "2": "完整解锁个人历史 Time Machine 时间轴回放",
+          "3": "导出清晰无水印的高清一页纸牙医 PDF 报告",
+          "4": "累计看牙花费统计与可隐藏隐私的 2.5D 分享卡片"
+        }
+      },
+      "annual": {
+        "badge": "含 7 天免费试用",
+        "name": "Pro 年订阅",
+        "price": "$12.99",
+        "period": "每年 · 自动续期，随时可取消",
+        "desc": "想先深度试用完整功能？符合条件的新用户可先免费体验 7 天再做决定。",
+        "cta": "开启 7 天免费试用",
+        "features": {
+          "0": "享有 ToothTrail Pro 全部无限制高级权益",
+          "1": "新用户可享 7 天免费试用",
+          "2": "支持通过私人 iCloud 在 iPhone 与 iPad 间同步",
+          "3": "随时可在 Apple 账户设置中管理或取消续订",
+          "4": "即使退订，原有记录仍可永久查看与导出备份"
+        }
+      },
+      "storeNote": "页面标示为美元参考价；实际当地货币价格与试用资格以 App Store 购买确认页为准。",
+      "disclaimer": "仅供个人记录使用。ToothTrail 非医疗器械，不提供医疗建议或诊断。"
+    },
+    "faq": {
+      "eyebrow": "常见问题",
+      "heading": "你可能关心的问题",
+      "items": {
+        "0": {
+          "question": "ToothTrail 会收集或上传我的看牙记录吗？",
+          "answer": "不会。ToothTrail 无需注册账号，也没有自建第三方后端服务器。你的所有治疗记录、备注、花费以及牙片收据附件均保存在本机，并可选通过你个人的 Apple iCloud 私有容器同步，TinyKit 无法查看你的任何记录。"
+        },
+        "1": {
+          "question": "同时支持国内常用的 FDI 编号和美国 Universal 编号吗？",
+          "answer": "支持。ToothTrail 会根据地区自动预设编号标准（中国及国际默认 FDI 11–48，美国默认 Universal #1–#32），且在设置中随时一键无损切换，牙图、单牙档案和导出的牙医 PDF 都会同步更新。"
+        },
+        "2": {
+          "question": "几年前补过牙，只记得大概年份怎么办？",
+          "answer": "ToothTrail 专为补录旧记忆设计了三档日期精度：精确日期（年月日）、仅年月、仅年份。即使只记得“2019 年 8 月拔了智齿”或“2017 年补过牙”，也能轻松记入时间轴。"
+        },
+        "3": {
+          "question": "不买 Pro 或者以后取消年订阅，我的数据会被锁住吗？",
+          "answer": "绝不会。浏览、编辑、删除已有记录、私人 iCloud 同步、导出完整 JSON 备份以及带水印基础 PDF 永久免费开放。免费版仅限制新建第 6 条及以上记录或添加第 2 份及以上附件。"
+        },
+        "4": {
+          "question": "可以保存牙科 X 光片、病历单和种植体质保卡吗？",
+          "answer": "可以。每条治疗记录支持通过相机拍摄、相册选取或系统“文件”导入最多 5 份照片或 PDF 附件。应用会在本地自动优化压缩并纳入 JSON 备份，离线状态下也可双指缩放高清查看。"
+        },
+        "5": {
+          "question": "ToothTrail 可以代替牙医诊断蛀牙吗？",
+          "answer": "不可以。ToothTrail 仅用于个人口腔治疗历史记录与可视化整理，并非医疗器械，也不提供医疗建议或诊断。如遇牙齿不适或需要治疗决策，请务必咨询专业执业牙医。"
+        }
+      }
+    },
+    "download": {
+      "badge": "iPhone & iPad · iOS 17+",
+      "heading": "32 颗牙的一生记录，从此装进口袋。",
+      "subtitle": "几分钟建好你的私密 2.5D 电子牙历，下次换牙医或复诊，一页纸从容交底。",
+      "cta": "前往 App Store 下载",
+      "ctaAria": "前往 App Store 下载 ToothTrail",
+      "requirements": "需要 iOS 17.0 或 iPadOS 17.0 及更高版本 · 免费下载，可选 Pro 买断或年订阅"
+    },
+    "footer": {
+      "brand": "ToothTrail",
+      "logoAlt": "ToothTrail 标志",
+      "tagline": "个人 2.5D 终身电子牙历——数据私密存于本机与你的 iCloud。",
+      "downloadLink": "App Store 下载",
+      "supportLink": "联系支持",
+      "privacyLink": "隐私政策",
+      "termsLink": "用户协议",
+      "backHome": "返回 ToothTrail",
+      "disclaimer": "仅供个人记录使用。ToothTrail 非医疗器械，不提供医疗建议或诊断。",
+      "copyright": "© {year} ToothTrail。由 <link>TinyKit</link> 打造。"
+    },
+    "sticky": {
+      "tagline": "2.5D 电子牙历 · 零数据收集",
+      "cta": "立即下载"
     }
   }
 }

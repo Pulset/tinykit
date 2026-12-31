@@ -14,6 +14,7 @@ export const APP_STORE_IDS = {
   'ai-hairstyle-studio': '6756533779',
   sleepflow: '6777714786',
   tidytally: '6844449822',
+  toothtrail: '6854523157',
 } as const;
 
 export type AppStoreProductSlug = keyof typeof APP_STORE_IDS;

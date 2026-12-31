@@ -680,7 +680,9 @@
     "sleepFlowDesc": "한 문장으로 AI 수면 사운드를 생성하는 iOS 3레이어 백색소음 믹서. 20+ 오프라인 자연음과 부드러운 페이드아웃 타이머, 광고 없음·로그인 불필요.",
     "title": "TinyKit - 미니멀하고 실용적인 앱 제작",
     "tidyTally": "TidyTally",
-    "tidyTallyDesc": "100% 오프라인으로 동작하는 Mac용 PDF 영수증·전자세금계산서 정리 도구. 일괄 이름 변경, 중복 감지, Excel/CSV 내보내기, A4 모아찍기를 로컬에서 한 번에 처리하세요."
+    "tidyTallyDesc": "100% 오프라인으로 동작하는 Mac용 PDF 영수증·전자세금계산서 정리 도구. 일괄 이름 변경, 중복 감지, Excel/CSV 내보내기, A4 모아찍기를 로컬에서 한 번에 처리하세요.",
+    "toothTrail": "ToothTrail",
+    "toothTrailDesc": "32개 영구치의 모든 치료 이력을 한눈에 정리하는 2.5D 개인 치과 기록 앱(iOS / iPadOS). 9가지 치료 상태, 타임머신 재생, 치과 제출용 1페이지 PDF 지원 — 데이터 수집 제로."
   },
   "Legal": {
     "languageNotice": "이 문서는 영어로만 제공됩니다."
@@ -1342,6 +1344,383 @@
       "privacyLink": "개인정보 처리방침",
       "termsLink": "이용약관",
       "copyright": "© {year} <link>TinyKit</link>. All rights reserved."
+    }
+  },
+  "ToothTrail": {
+    "page": {
+      "skipToContent": "본문으로 건너뛰기"
+    },
+    "breadcrumb": {
+      "home": "홈",
+      "product": "ToothTrail"
+    },
+    "meta": {
+      "title": "ToothTrail — 개인용 2.5D 치아 치료 이력 지도 (iOS)",
+      "description": "32개 영구치의 레진, 신경치료, 크라운, 임플란트, 교정 이력을 2.5D 지도로 한눈에 기록하고 타임머신으로 되돌아보며 1페이지 치과용 PDF로 내보내세요. 데이터 수집 없음.",
+      "ogTitle": "ToothTrail — 한눈에 보는 2.5D 개인 치아 지도",
+      "ogDescription": "32개 치아의 모든 치료 이력을 기기와 개인 iCloud에만 안전하게 보관하고 치과 방문 시 1페이지 PDF로 공유하세요.",
+      "ogImageAlt": "ToothTrail 2.5D 치아 지도와 타임머신 화면을 보여주는 iPhone 프리뷰",
+      "twitterTitle": "ToothTrail — 2.5D 치아 치료 이력 지도 (iOS)",
+      "twitterDescription": "32개 치아를 2.5D로 기록하고 엑스레이·영수증 첨부, 1페이지 치과용 PDF 내보내기까지 — 계정 없이 프라이빗하게.",
+      "applicationName": "ToothTrail",
+      "productType": "개인 2.5D 치아 치료 이력 지도 앱",
+      "targetAudience": "평생 치과 치료 이력을 정리하려는 성인, 치과를 옮기거나 해외 진료 시 이력을 한눈에 보여주고 싶은 사용자",
+      "keyFeatures": "2.5D 인터랙티브 32개 치아 지도, 상악/하악 확대 모드, 9가지 치료 상태 자동 중첩, 3초 기록 및 유연한 날짜, 사진/PDF 첨부, 타임머신 재생, FDI & Universal 치아 번호 전환, 1페이지 치과용 PDF, JSON 백업/복원, 개인 iCloud 동기화",
+      "useCases": "새 치과 방문 시 1페이지 요약 전달, 크라운/신경치료 치아 기억, 임플란트 보증서 및 엑스레이 보관, 치아교정 타임라인 기록",
+      "jsonLdDescription": "ToothTrail은 32개 영구치의 치료 이력을 관리하는 미니멀한 iPhone/iPad용 2.5D 개인 치과 지도입니다. 9가지 상태 자동 중첩, 타임머신 재생, FDI/Universal 전환, 1페이지 PDF 및 JSON 백업을 지원하며 계정 없이 데이터 수집 제로로 동작합니다."
+    },
+    "nav": {
+      "brand": "ToothTrail",
+      "badge": "iOS 17+",
+      "logoAlt": "ToothTrail 앱 아이콘",
+      "items": {
+        "0": {
+          "label": "스크린샷"
+        },
+        "1": {
+          "label": "치료 상태"
+        },
+        "2": {
+          "label": "핵심 기능"
+        },
+        "3": {
+          "label": "프라이버시"
+        },
+        "4": {
+          "label": "요금제"
+        },
+        "5": {
+          "label": "FAQ"
+        }
+      },
+      "download": "다운로드",
+      "downloadNow": "App Store에서 다운로드",
+      "downloadAria": "App Store에서 ToothTrail 다운로드",
+      "openMenu": "메뉴 열기",
+      "closeMenu": "메뉴 닫기"
+    },
+    "hero": {
+      "badge": "iOS & iPadOS · 데이터 수집 없음",
+      "titleLine1": "한눈에 보는",
+      "titleLine2": "2.5D 평생 치아 지도.",
+      "subtitle": "32개 영구치의 충전, 신경치료, 크라운, 임플란트, 교정 이력을 선명하게 확인하세요. 과거 기억도 3초 만에 기록하고 타임머신으로 되돌아보며 새 치과에 1페이지 PDF를 건넬 수 있습니다.",
+      "ctaDownload": "App Store에서 다운로드",
+      "ctaDownloadAria": "App Store에서 ToothTrail 다운로드",
+      "ctaPreview": "화면 살펴보기",
+      "ctaPreviewAria": "ToothTrail 스크린샷으로 이동",
+      "trust1": "데이터 수집 제로",
+      "trust2": "계정 없음 · 개인 iCloud",
+      "trust3": "FDI & Universal 지원",
+      "previewAria": "ToothTrail 앱 화면 미리보기",
+      "previewTabs": {
+        "map": "2.5D 지도",
+        "detail": "치아 상세",
+        "pdf": "치과용 PDF"
+      }
+    },
+    "screenshots": {
+      "eyebrow": "앱 미리보기",
+      "heading": "모든 치아 상태를 직관적으로 읽는 디자인",
+      "subtitle": "iPhone과 iPad 실제 화면입니다. 포근한 세라믹 라이트 모드와 선명한 다크 모드를 모두 정교하게 다듬었습니다.",
+      "deviceSwitchAria": "iPhone과 iPad 화면 전환",
+      "deviceIphone": "iPhone",
+      "deviceIpad": "iPad",
+      "prevAria": "이전 스크린샷",
+      "nextAria": "다음 스크린샷",
+      "zoomAria": "원본 크기로 보기",
+      "zoomLabel": "확대",
+      "closeLightboxAria": "확대 보기 닫기",
+      "items": {
+        "0": {
+          "tab": "2.5D 치아 지도",
+          "title": "한눈에 보는 2.5D 치아 지도",
+          "desc": "32개 영구치를 상·하악 아치로 입체 배치했습니다. 상악/하악 확대 모드로 어금니도 정확히 터치하세요."
+        },
+        "1": {
+          "tab": "타임머신",
+          "title": "타임머신으로 변화 과정 재생",
+          "desc": "슬라이더를 움직여 교정, 발치, 레진, 크라운 등 수년간의 변화를 부드럽게 되돌아보세요."
+        },
+        "2": {
+          "tab": "3초 기록",
+          "title": "치아별 이력을 3초 만에 기록",
+          "desc": "복합 상태 표시, 인접 치아 빠른 이동, 연/월 유연 날짜와 엑스레이·영수증 첨부를 지원합니다."
+        },
+        "3": {
+          "tab": "1페이지 PDF",
+          "title": "치과 제출용 1페이지 PDF",
+          "desc": "2.5D 지도와 치아별 치료 표를 한 장에 담았습니다. 비용 포함 여부를 간편하게 켜고 끌 수 있습니다."
+        },
+        "4": {
+          "tab": "프라이버시",
+          "title": "계정 없는 완벽한 프라이버시",
+          "desc": "외부 서버 없이 기기와 개인 iCloud에만 저장하며 JSON 백업과 FDI/Universal 즉시 전환을 지원합니다."
+        }
+      }
+    },
+    "states": {
+      "eyebrow": "9가지 치료 상태 시각화",
+      "heading": "한 치아의 다단계 이력을 자동으로 중첩 표시",
+      "subtitle": "충전에서 신경치료, 크라운으로—또는 발치 후 임플란트로 이어지는 실제 치료 흐름을 단일 라벨로 덮어쓰지 않고 타임라인에서 자동 계산합니다.",
+      "scopeTooth": "개별 치아",
+      "scopeArch": "전체 악궁",
+      "items": {
+        "watch": {
+          "label": "경과 관찰",
+          "desc": "따뜻한 앰버 글로우와 점 표시. 후속 치료 기록 시 자동으로 해제됩니다."
+        },
+        "filling": {
+          "label": "충전 (때움)",
+          "desc": "부드러운 블루 셰이딩으로 레진·인레이 수복을 표시합니다."
+        },
+        "rootCanal": {
+          "label": "신경치료",
+          "desc": "따뜻한 오렌지 근관 글로우. 추후 크라운을 씌워도 함께 중첩 표시됩니다."
+        },
+        "crown": {
+          "label": "크라운 / 라미네이트",
+          "desc": "도자기 광택과 골드 링으로 보철 수복을 명확히 나타냅니다."
+        },
+        "missing": {
+          "label": "발치 / 결손",
+          "desc": "점선 고스트 윤곽으로 표시되며 추후 임플란트 기록을 위해 터치 영역을 유지합니다."
+        },
+        "implant": {
+          "label": "임플란트",
+          "desc": "크라운과 티타늄 픽스처 아이콘을 결합한 최우선 구조 상태입니다."
+        },
+        "bridge": {
+          "label": "브릿지",
+          "desc": "인접 지대치와 시각적 연결선을 함께 표시합니다."
+        },
+        "braces": {
+          "label": "치아교정 (브라켓)",
+          "desc": "교정 시작일과 종료일 사이에만 악궁을 따라 브라켓 와이어가 표시됩니다."
+        },
+        "aligner": {
+          "label": "투명교정",
+          "desc": "악궁을 감싸는 투명 교정 윤곽이 타임머신 기간에 맞춰 나타납니다."
+        }
+      },
+      "layeringTitle": "이벤트 기반 자동 상태 중첩 엔진",
+      "layeringDesc": "2월 신경치료 후 3월 지르코니아 크라운을 씌우면 두 상태 배지가 함께 표시되며, 타임머신을 2월로 되돌리면 신경치료 단계만 정확히 재현됩니다.",
+      "numberingTitle": "글로벌 치아 번호 즉시 전환",
+      "numberingSubtitle": "국내외 진료 기록을 비교할 때 유용합니다. FDI(11–48)와 미국식 Universal(#1–#32) 매핑을 직접 전환해 보세요.",
+      "universalLabel": "Universal (#1–#32)",
+      "fdiLabel": "FDI (11–48)",
+      "samples": {
+        "molar36": {
+          "name": "하악 좌측 제1대구치",
+          "detail": "신경치료 후 지르코니아 세라믹 크라운"
+        },
+        "molar16": {
+          "name": "상악 우측 제1대구치",
+          "detail": "치아 파절 발치 후 티타늄 임플란트 식립"
+        },
+        "premolar24": {
+          "name": "상악 좌측 제1소구치",
+          "detail": "인접 치아와 연결된 세라믹 브릿지 지대치"
+        },
+        "wisdom38": {
+          "name": "하악 좌측 사랑니",
+          "detail": "2019년 8월 매복 사랑니 발치"
+        }
+      },
+      "stateBadges": {
+        "rootCanalCrown": "신경치료 + 크라운",
+        "implant": "임플란트",
+        "bridge": "브릿지",
+        "missing": "발치"
+      }
+    },
+    "features": {
+      "eyebrow": "실제 사용을 위한 디테일",
+      "heading": "불필요한 기능 없이 본질에만 집중",
+      "subtitle": "복잡한 보험 청구 코드나 광고, 근거 없는 AI 진단 없이 오래 쓰고 싶은 개인 치과 수첩을 만들었습니다.",
+      "items": {
+        "0": {
+          "title": "상악·하악 집중 확대",
+          "desc": "전체 치아 보기와 상악/하악 확대를 부드럽게 전환하고, 상세 시트에서 이전/다음 치아로 바로 이동하세요."
+        },
+        "1": {
+          "title": "유연한 날짜로 과거 기억도 손쉽게",
+          "desc": "정확한 날짜가 기억나지 않아도 괜찮습니다. 연/월/일, 연/월, 연도만 중 선택해 과거 이력을 빠르게 채우세요."
+        },
+        "2": {
+          "title": "엑스레이·영수증·보증서 첨부",
+          "desc": "치료 기록당 최대 5개의 사진이나 PDF를 첨부하고 오프라인에서도 핀치 줌으로 선명하게 확인할 수 있습니다."
+        },
+        "3": {
+          "title": "타임머신 재생",
+          "desc": "하단 슬라이더를 드래그하며 교정부터 발치, 보철까지 치아의 변화 과정을 연도별로 되돌아보세요."
+        },
+        "4": {
+          "title": "1페이지 치과 PDF & 2.5D 공유 카드",
+          "desc": "새 치과에 바로 인쇄·AirDrop할 수 있는 1페이지 요약표와 메모·비용 숨김이 가능한 공유 이미지를 제공합니다."
+        },
+        "5": {
+          "title": "로컬 JSON 전체 백업 및 복원",
+          "desc": "모든 기록과 첨부파일을 표준 .json 파일로 언제든 내보내고 병합 또는 복원할 수 있습니다."
+        }
+      }
+    },
+    "privacy": {
+      "eyebrow": "프라이버시 & 데이터 주권",
+      "heading": "치과 기록의 소유권은 오직 당신에게",
+      "subtitle": "ToothTrail은 자체 서버도 추적도 없습니다. 모든 기록은 기기와 개인 iCloud에만 저장되며 언제든 내보낼 수 있습니다.",
+      "badge": "App Store 프라이버시 라벨: 데이터 수집 안 함",
+      "points": {
+        "0": {
+          "title": "회원가입 없음 · 외부 서버 없음",
+          "desc": "설치 즉시 사용 가능합니다. 광고 SDK나 분석 추적 도구가 전혀 포함되어 있지 않습니다."
+        },
+        "1": {
+          "title": "기기 저장 & 개인 iCloud 동기화",
+          "desc": "기록과 첨부파일은 기기에 저장되고 사용자의 개인 Apple iCloud 컨테이너로만 동기화됩니다."
+        },
+        "2": {
+          "title": "데이터 잠금 절대 없음",
+          "desc": "무료 사용자나 구독 해지 후에도 이미 저장한 모든 기록은 영구적으로 조회·편집·JSON 백업할 수 있습니다."
+        }
+      },
+      "compareTitle": "ToothTrail vs. 일반 건강/치과 앱",
+      "compareOurs": "ToothTrail",
+      "compareOthers": "일반 앱",
+      "compareRows": {
+        "0": {
+          "label": "계정 가입",
+          "ours": "불필요",
+          "others": "가입 필수"
+        },
+        "1": {
+          "label": "데이터 저장",
+          "ours": "기기 + 개인 iCloud",
+          "others": "업체 서버 저장"
+        },
+        "2": {
+          "label": "광고 및 추적",
+          "ours": "제로",
+          "others": "분석·광고 SDK"
+        },
+        "3": {
+          "label": "데이터 내보내기",
+          "ours": "전체 JSON + 1페이지 PDF",
+          "others": "유료 제한"
+        },
+        "4": {
+          "label": "구매 방식",
+          "ours": "평생 소장 옵션",
+          "others": "구독 전용"
+        }
+      },
+      "disclaimer": "개인 기록 관리 전용입니다. ToothTrail은 의료기기가 아니며 의학적 조언이나 진단을 제공하지 않습니다."
+    },
+    "pricing": {
+      "eyebrow": "투명한 요금제",
+      "heading": "무료로 시작하고, 한 번 결제로 평생 소장.",
+      "subtitle": "2.5D 지도와 샘플 타임머신은 무료로 체험할 수 있습니다. 평생 관리하려면 평생 소장(Lifetime)을 추천합니다.",
+      "guarantee": "데이터 잠금 없음 약속: Pro가 아니어도 저장한 모든 기록은 언제든 열람 및 JSON 백업이 가능합니다.",
+      "free": {
+        "badge": "무료 시작",
+        "name": "무료",
+        "price": "$0",
+        "period": "영구 무료 · 계정 불필요",
+        "desc": "2.5D 치아 지도를 둘러보고 첫 치료 기록을 시작하기에 충분합니다.",
+        "cta": "무료 다운로드",
+        "features": {
+          "0": "전체 2.5D 인터랙티브 지도 & FDI / Universal 전환",
+          "1": "치료 이력 최대 5건 기록",
+          "2": "사진 또는 PDF 첨부 1개 포함",
+          "3": "타임머신 미리보기 & 워터마크 1페이지 PDF",
+          "4": "개인 iCloud 동기화 & 영구 JSON 백업"
+        }
+      },
+      "lifetime": {
+        "badge": "최고 가치 · 추천",
+        "name": "Pro 평생 소장",
+        "price": "$24.99",
+        "period": "1회 결제 · 영구 소유",
+        "desc": "정기 결제 부담 없이 한 번의 구매로 iPhone과 iPad에서 모든 Pro 기능을 평생 이용하세요.",
+        "cta": "평생 소장 Pro 잠금 해제",
+        "features": {
+          "0": "32개 치아 및 교정 치료 기록 무제한",
+          "1": "엑스레이·영수증·임플란트 카드 첨부 무제한",
+          "2": "내 기록 전체 타임머신 스크럽 재생",
+          "3": "워터마크 없는 선명한 1페이지 치과용 PDF",
+          "4": "누적 치과 지출 통계 & 프라이버시 토글 2.5D 공유 카드"
+        }
+      },
+      "annual": {
+        "badge": "7일 무료 체험",
+        "name": "Pro 연간 구독",
+        "price": "$12.99",
+        "period": "연간 · 해지 전까지 자동 갱신",
+        "desc": "먼저 7일 무료 체험으로 모든 Pro 기능을 부담 없이 경험해 보세요.",
+        "cta": "7일 무료 체험 시작",
+        "features": {
+          "0": "ToothTrail Pro의 모든 기능 무제한 이용",
+          "1": "신규 구독자 7일 무료 체험 제공",
+          "2": "개인 iCloud로 iPhone·iPad 자동 동기화",
+          "3": "Apple 설정에서 언제든 관리 및 해지 가능",
+          "4": "해지 후에도 기존 기록 열람·백업 영구 유지"
+        }
+      },
+      "storeNote": "표시된 가격은 USD 기준이며, 정확한 현지 통화 가격과 무료 체험 자격은 App Store 결제 화면에서 확인됩니다.",
+      "disclaimer": "개인 기록 관리 전용입니다. ToothTrail은 의료기기가 아니며 의학적 조언이나 진단을 제공하지 않습니다."
+    },
+    "faq": {
+      "eyebrow": "자주 묻는 질문",
+      "heading": "궁금한 점을 확인하세요",
+      "items": {
+        "0": {
+          "question": "내 치과 기록이 외부 서버로 전송되나요?",
+          "answer": "아니요. 계정이나 자체 서버가 전혀 없으며, 모든 기록과 첨부파일은 기기와 사용자 개인의 Apple iCloud에만 보관됩니다."
+        },
+        "1": {
+          "question": "FDI와 Universal 번호 체계를 모두 지원하나요?",
+          "answer": "네. 미국은 Universal(#1–#32), 한국 등 국제 지역은 FDI(11–48)로 자동 설정되며 설정에서 언제든 손실 없이 전환할 수 있습니다."
+        },
+        "2": {
+          "question": "오래된 치료의 정확한 날짜를 모르면 어떡하나요?",
+          "answer": "정확한 날짜, 연/월만, 연도만 세 가지 정밀도를 지원해 수년 전 치료 기억도 부담 없이 기록할 수 있습니다."
+        },
+        "3": {
+          "question": "무료 버전이나 구독 해지 후 데이터가 잠기나요?",
+          "answer": "절대 잠기지 않습니다. 이미 기록한 모든 내역의 조회, 수정, 삭제, JSON 백업은 평생 무료로 유지됩니다."
+        },
+        "4": {
+          "question": "엑스레이 사진이나 임플란트 보증서 PDF도 첨부할 수 있나요?",
+          "answer": "네. 기록당 최대 5개의 사진 또는 PDF 파일을 카메라, 사진 보관함, 파일 앱에서 첨부해 오프라인으로 확대해 볼 수 있습니다."
+        },
+        "5": {
+          "question": "ToothTrail은 의료기기나 진단 앱인가요?",
+          "answer": "아니요. 개인 기록 보관 전용 앱이며 의학적 조언이나 진단을 제공하지 않습니다. 치료 결정은 반드시 치과의사와 상담하세요."
+        }
+      }
+    },
+    "download": {
+      "badge": "iPhone & iPad · iOS 17+",
+      "heading": "어느 치아를 언제 치료했는지, 이제 평생 선명하게.",
+      "subtitle": "몇 분 만에 나만의 2.5D 치아 지도를 완성하고 다음 치과 방문을 깔끔하게 준비하세요.",
+      "cta": "App Store에서 다운로드",
+      "ctaAria": "App Store에서 ToothTrail 다운로드",
+      "requirements": "iOS 17.0 / iPadOS 17.0 이상 필요 · 무료 다운로드 (평생 소장 및 연간 Pro 지원)"
+    },
+    "footer": {
+      "brand": "ToothTrail",
+      "logoAlt": "ToothTrail 로고",
+      "tagline": "기기와 개인 iCloud에 안전하게 보관하는 2.5D 개인 치아 지도.",
+      "downloadLink": "App Store",
+      "supportLink": "지원 문의",
+      "privacyLink": "개인정보 처리방침",
+      "termsLink": "이용약관",
+      "backHome": "ToothTrail로 돌아가기",
+      "disclaimer": "개인 기록 관리 전용입니다. ToothTrail은 의료기기가 아니며 의학적 조언이나 진단을 제공하지 않습니다.",
+      "copyright": "© {year} ToothTrail. <link>TinyKit</link> 제작."
+    },
+    "sticky": {
+      "tagline": "2.5D 치아 지도 · 데이터 수집 제로",
+      "cta": "다운로드"
     }
   }
 }

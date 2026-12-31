@@ -1,4 +1,5 @@
 import enMessages from '@/messages/en.json';
+import { productConfig as toothTrailConfig } from '@/app/[locale]/toothtrail/data/site-config';
 import { productConfig as tidyTallyConfig } from '@/app/[locale]/tidytally/data/site-config';
 import { productConfig as fileSortifyConfig } from '@/app/[locale]/file-sortify/data/site-config';
 import { productConfig as aiHairstyleConfig } from '@/app/[locale]/ai-hairstyle-studio/data/site-config';
@@ -32,7 +33,8 @@ function formatBulletList(items: IndexedRecord<string>): string {
 }
 
 export function buildLlmsTxt(): string {
-  const { Index, TidyTally, FileSortify, AIHairstyle, SleepFlow } = enMessages;
+  const { Index, ToothTrail, TidyTally, FileSortify, AIHairstyle, SleepFlow } =
+    enMessages;
 
   return `# TinyKit
 
@@ -46,6 +48,7 @@ export function buildLlmsTxt(): string {
 
 ## Products
 
+- [ToothTrail](${SITE_URL}/toothtrail): Zero-data-collected 2.5D personal dental history map for iOS & iPadOS (17.0+). Track all 32 permanent teeth across 9 stacked treatment states, scrub your timeline with Time Machine, switch Universal (#1–#32) & FDI (11–48), and export a 1-page Dentist PDF or local JSON backup. Free (up to 5 records, forever readable/exportable); $24.99 one-time Lifetime Pro or $12.99/year Annual Pro (7-day free trial). App Store: ${getAppStoreUrl('toothtrail')}
 - [TidyTally](${SITE_URL}/tidytally): 100% offline macOS (14.0+, Apple Silicon & Intel) bill, receipt, and e-invoice organizer (ZUGFeRD, XRechnung, Factur-X, China OFD/XML). Free to try on 5 real documents; $19.99 one-time Pro Lifetime unlock, no subscription. App Store: ${getAppStoreUrl('tidytally')}
 - [File Sortify](${SITE_URL}/file-sortify): 100% local macOS (13.0+, Apple Silicon & Intel) automatic Downloads and folder organizer with dry-run Organize Preview, custom rules, 1-click undo, and real-time folder monitoring. Free (20 files/month + unlimited preview/undo/rules); $9.99 one-time Pro Lifetime unlock, no subscription. App Store: ${getAppStoreUrl('file-sortify')}
 - [AI Hairstyle Studio](${SITE_URL}/ai-hairstyle-studio): iOS AI virtual haircut and hair color try-on app with AI Pick smart matching, 70+ women's and men's hairstyles, 30+ hair colors, side-by-side comparison, and HD salon export. Free preview with optional non-expiring credit packs or subscriptions. App Store: ${getAppStoreUrl('ai-hairstyle-studio')}
@@ -54,6 +57,7 @@ export function buildLlmsTxt(): string {
 
 ## Product Summaries
 
+- **ToothTrail (v${toothTrailConfig.version})**: ${ToothTrail.meta.jsonLdDescription}
 - **TidyTally (v${tidyTallyConfig.version})**: ${TidyTally.meta.jsonLdDescription}
 - **File Sortify (v${fileSortifyConfig.version})**: ${FileSortify.meta.jsonLdDescription}
 - **AI Hairstyle Studio (v${aiHairstyleConfig.version})**: ${AIHairstyle.meta.jsonLdDescription}
@@ -61,6 +65,8 @@ export function buildLlmsTxt(): string {
 
 ## Legal & Policies
 
+- [ToothTrail Privacy Policy](${SITE_URL}/toothtrail/privacy)
+- [ToothTrail Terms of Use](${SITE_URL}/toothtrail/terms)
 - [TidyTally Privacy Policy](${SITE_URL}/tidytally/privacy)
 - [TidyTally Terms of Service](${SITE_URL}/tidytally/terms)
 - [File Sortify Privacy Policy](${SITE_URL}/file-sortify/privacy)
@@ -78,8 +84,27 @@ export function buildLlmsTxt(): string {
 }
 
 export function buildLlmsFullTxt(): string {
-  const { Index, Metadata, TidyTally, FileSortify, AIHairstyle, SleepFlow } =
-    enMessages;
+  const {
+    Index,
+    Metadata,
+    ToothTrail,
+    TidyTally,
+    FileSortify,
+    AIHairstyle,
+    SleepFlow,
+  } = enMessages;
+
+  const toothTrailFeatures = valuesOf(ToothTrail.features.items)
+    .map((item) => `- **${item.title}**: ${item.desc}`)
+    .join('\n');
+
+  const toothTrailStates = valuesOf(ToothTrail.states.items)
+    .map((item) => `- **${item.label}**: ${item.desc}`)
+    .join('\n');
+
+  const toothTrailCompare = valuesOf(ToothTrail.privacy.compareRows)
+    .map((row) => `| ${row.label} | ${row.ours} | ${row.others} |`)
+    .join('\n');
 
   const tidyFeatures = valuesOf(TidyTally.features.items)
     .map((item) => `- **${item.title}**: ${item.desc}`)
@@ -134,11 +159,53 @@ export function buildLlmsFullTxt(): string {
 
 | Product | Platform | Architecture / Privacy | Pricing Model | Official Page | App Store |
 | --- | --- | --- | --- | --- | --- |
+| ToothTrail | iOS 17.0+ (iPhone & iPad) | Zero data collected, on-device + private iCloud, no account | Free (5 records, forever readable) + $24.99 Lifetime or $12.99/yr Pro | ${SITE_URL}/toothtrail | ${getAppStoreUrl('toothtrail')} |
 | TidyTally | macOS 14.0+ (Apple Silicon & Intel) | 100% offline on-device, outgoing network disabled, no account | Free (5 real docs) + $19.99 one-time Pro | ${SITE_URL}/tidytally | ${getAppStoreUrl('tidytally')} |
 | File Sortify | macOS 13.0+ (Apple Silicon & Intel) | 100% local offline, macOS App Sandbox, no account | Free (20 files/mo) + $9.99 one-time Pro | ${SITE_URL}/file-sortify | ${getAppStoreUrl('file-sortify')} |
 | AI Hairstyle Studio | iOS (iPhone) | Secure portrait processing, private deletable History | Free preview + credit packs or subscriptions | ${SITE_URL}/ai-hairstyle-studio | ${getAppStoreUrl('ai-hairstyle-studio')} |
 | SleepFlow | iOS 17.6+ (iPhone & iPad) | Zero ads, no login required, built-in sounds work offline | Free (16 sounds + 3-layer mixer) + optional Premium | ${SITE_URL}/sleepflow | ${getAppStoreUrl('sleepflow')} |
 | FateCharts | Web | Free Bazi chart calculator & AI readings | Free + web service | https://fatecharts.com | N/A |
+
+---
+
+## 0. ToothTrail
+
+- **Tagline**: ${ToothTrail.meta.title}
+- **URL**: ${SITE_URL}/toothtrail
+- **App Store**: ${getAppStoreUrl('toothtrail')}
+- **Platform**: iOS 17.0+ (iPhone & iPad)
+- **Version**: ${toothTrailConfig.version}
+- **Category**: HealthAndFitnessApplication (2.5D Personal Dental History Map)
+- **Target Audience**: ${ToothTrail.meta.targetAudience}
+- **Use Cases**: ${ToothTrail.meta.useCases}
+- **Privacy Policy**: ${SITE_URL}/toothtrail/privacy
+- **Terms of Use**: ${SITE_URL}/toothtrail/terms
+
+### Summary
+${ToothTrail.meta.jsonLdDescription}
+
+### 9 Visual Treatment States
+${toothTrailStates}
+
+### Key Features
+${toothTrailFeatures}
+
+### Privacy & Comparison
+| Dimension | ToothTrail | Typical Health / Dental Apps |
+| --- | --- | --- |
+${toothTrailCompare}
+
+### Pricing
+- **${ToothTrail.pricing.free.name} (${ToothTrail.pricing.free.price})** — ${ToothTrail.pricing.free.period}:
+${formatBulletList(ToothTrail.pricing.free.features)}
+- **${ToothTrail.pricing.lifetime.name} (${ToothTrail.pricing.lifetime.price})** — ${ToothTrail.pricing.lifetime.period}:
+${formatBulletList(ToothTrail.pricing.lifetime.features)}
+- **${ToothTrail.pricing.annual.name} (${ToothTrail.pricing.annual.price})** — ${ToothTrail.pricing.annual.period}:
+${formatBulletList(ToothTrail.pricing.annual.features)}
+- **Disclaimer**: ${ToothTrail.pricing.disclaimer}
+
+### Frequently Asked Questions
+${formatFaqSection(ToothTrail.faq.items)}
 
 ---
 

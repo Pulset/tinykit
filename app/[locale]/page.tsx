@@ -54,6 +54,20 @@ export default async function HomePage({
             position: 1,
             item: {
               '@type': 'SoftwareApplication',
+              '@id': `${SITE_URL}/toothtrail#software`,
+              name: t('toothTrail'),
+              description: t('toothTrailDesc'),
+              applicationCategory: 'HealthAndFitnessApplication',
+              operatingSystem: 'iOS 17.0+',
+              url: getAbsoluteUrl('/toothtrail', locale),
+              sameAs: [getAppStoreUrl('toothtrail')],
+            },
+          },
+          {
+            '@type': 'ListItem',
+            position: 2,
+            item: {
+              '@type': 'SoftwareApplication',
               '@id': `${SITE_URL}/tidytally#software`,
               name: t('tidyTally'),
               description: t('tidyTallyDesc'),
@@ -65,7 +79,7 @@ export default async function HomePage({
           },
           {
             '@type': 'ListItem',
-            position: 2,
+            position: 3,
             item: {
               '@type': 'SoftwareApplication',
               '@id': `${SITE_URL}/file-sortify#software`,
@@ -79,7 +93,7 @@ export default async function HomePage({
           },
           {
             '@type': 'ListItem',
-            position: 3,
+            position: 4,
             item: {
               '@type': 'SoftwareApplication',
               '@id': `${SITE_URL}/ai-hairstyle-studio#software`,
@@ -93,7 +107,7 @@ export default async function HomePage({
           },
           {
             '@type': 'ListItem',
-            position: 4,
+            position: 5,
             item: {
               '@type': 'SoftwareApplication',
               '@id': `${SITE_URL}/sleepflow#software`,
@@ -107,7 +121,7 @@ export default async function HomePage({
           },
           {
             '@type': 'ListItem',
-            position: 5,
+            position: 6,
             item: {
               '@type': 'WebApplication',
               name: t('fateCharts'),
@@ -186,6 +200,59 @@ export default async function HomePage({
 
         {/* Products Grid */}
         <div className='max-w-4xl mx-auto'>
+          {/* ToothTrail Card */}
+          <Link
+            href='/toothtrail'
+            className='group block bg-white rounded-2xl md:rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-300 p-6 md:p-8 mb-6 md:mb-8 hover:scale-[1.02]'
+          >
+            <div className='flex flex-col sm:flex-row items-start sm:items-center sm:space-x-6 space-y-4 sm:space-y-0'>
+              <div
+                className='w-20 h-20 flex-shrink-0 overflow-hidden'
+                style={{
+                  borderRadius: '20px',
+                  boxShadow:
+                    '0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1)',
+                }}
+              >
+                <Image
+                  src='/toothtrail-logo.png'
+                  alt='ToothTrail Logo'
+                  width={80}
+                  height={80}
+                  className='w-full h-full object-cover'
+                />
+              </div>
+              <div className='flex-1 w-full'>
+                <div className='flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3 mb-3'>
+                  <h2 className='text-2xl md:text-3xl font-bold text-gray-800'>
+                    {t('toothTrail')}
+                  </h2>
+                  <span className='bg-green-100 text-green-700 text-xs sm:text-sm font-semibold px-3 py-1 rounded-full w-fit'>
+                    {t('availableNow')}
+                  </span>
+                </div>
+                <p className='text-gray-600 text-base md:text-lg mb-4'>
+                  {t('toothTrailDesc')}
+                </p>
+              </div>
+              <div className='hidden sm:flex items-center justify-center w-10 h-10 rounded-full bg-purple-50 text-purple-600 transition-all duration-300 group-hover:bg-purple-100'>
+                <svg
+                  className='w-5 h-5'
+                  fill='none'
+                  stroke='currentColor'
+                  viewBox='0 0 24 24'
+                >
+                  <path
+                    strokeLinecap='round'
+                    strokeLinejoin='round'
+                    strokeWidth={2}
+                    d='M9 5l7 7-7 7'
+                  />
+                </svg>
+              </div>
+            </div>
+          </Link>
+
           {/* TidyTally Card */}
           <Link
             href='/tidytally'

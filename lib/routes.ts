@@ -14,10 +14,17 @@ export const SITE_ROUTES: readonly SiteRouteConfig[] = [
     path: '',
     priority: 1.0,
     changeFrequency: 'daily',
-    lastModified: '2026-12-22',
+    lastModified: '2026-12-31',
     locales: ALL_LOCALES,
   },
   // Product landing pages (all 9 locales)
+  {
+    path: '/toothtrail',
+    priority: 0.9,
+    changeFrequency: 'weekly',
+    lastModified: '2026-12-31',
+    locales: ALL_LOCALES,
+  },
   {
     path: '/file-sortify',
     priority: 0.9,
@@ -102,6 +109,20 @@ export const SITE_ROUTES: readonly SiteRouteConfig[] = [
     changeFrequency: 'yearly',
     lastModified: '2026-12-08',
     locales: ['en'],
+  },
+  {
+    path: '/toothtrail/privacy',
+    priority: 0.3,
+    changeFrequency: 'yearly',
+    lastModified: '2026-12-31',
+    locales: ['en', 'zh'],
+  },
+  {
+    path: '/toothtrail/terms',
+    priority: 0.3,
+    changeFrequency: 'yearly',
+    lastModified: '2026-12-31',
+    locales: ['en', 'zh'],
   },
 ];
 

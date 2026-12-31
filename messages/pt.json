@@ -680,7 +680,9 @@
     "sleepFlow": "SleepFlow",
     "sleepFlowDesc": "Paisagens sonoras para dormir com IA em uma frase e mixer contínuo de 3 camadas para iOS. 20+ sons offline e timer com fade-out suave, sem anúncios nem login.",
     "tidyTally": "TidyTally",
-    "tidyTallyDesc": "Organizador 100% offline de faturas PDF, recibos e faturas eletrônicas para Mac. Renomeie em lote, detecte duplicatas e exporte planilhas Excel ou PDFs em A4."
+    "tidyTallyDesc": "Organizador 100% offline de faturas PDF, recibos e faturas eletrônicas para Mac. Renomeie em lote, detecte duplicatas e exporte planilhas Excel ou PDFs em A4.",
+    "toothTrail": "ToothTrail",
+    "toothTrailDesc": "Mapa odontológico pessoal em 2.5D para iOS e iPadOS. Acompanhe os 32 dentes permanentes em 9 estados, revisite sua linha do tempo e exporte um PDF de 1 página para o dentista — zero dados coletados."
   },
   "Legal": {
     "languageNotice": "Este documento está disponível apenas em inglês."
@@ -1342,6 +1344,383 @@
       "privacyLink": "Privacidade",
       "termsLink": "Termos de Uso",
       "copyright": "© {year} <link>TinyKit</link>. Todos os direitos reservados."
+    }
+  },
+  "ToothTrail": {
+    "page": {
+      "skipToContent": "Ir para o conteúdo principal"
+    },
+    "breadcrumb": {
+      "home": "Início",
+      "product": "ToothTrail"
+    },
+    "meta": {
+      "title": "ToothTrail — Mapa dental pessoal 2.5D e histórico (iOS)",
+      "description": "Veja todos os 32 dentes em 2.5D, registre restaurações, canais, coroas, implantes e aparelho, revisite anos no Time Machine e exporte um PDF de 1 página para o dentista. Zero dados coletados.",
+      "ogTitle": "ToothTrail — Seu mapa dental pessoal em 2.5D",
+      "ogDescription": "Todos os 32 dentes e cada tratamento num só olhar, salvos com privacidade no dispositivo e no seu iCloud com PDF de 1 página.",
+      "ogImageAlt": "Mapa dental 2.5D ToothTrail mostrando os 32 dentes permanentes no iPhone",
+      "twitterTitle": "ToothTrail — Mapa dental 2.5D para iOS e iPadOS",
+      "twitterDescription": "Registre qualquer dente em 3 segundos, anexe raios-X e recibos e exporte um PDF de 1 página — sem conta e sem rastreamento.",
+      "applicationName": "ToothTrail",
+      "productType": "Mapa dental pessoal 2.5D e diário odontológico",
+      "targetAudience": "Adultos acompanhando seu histórico odontológico, pacientes mudando de dentista e pessoas organizando raios-X e garantias de implantes com privacidade",
+      "keyFeatures": "Mapa dental interativo 2.5D de 32 dentes, zoom superior/inferior, 9 estados sobrepostos automaticamente, registro em 3 segundos com datas flexíveis, anexos foto/PDF, Time Machine, FDI (11–48) e Universal (#1–#32), PDF de 1 página, backup JSON local e iCloud privado",
+      "useCases": "Levar resumo clínico a um novo dentista, lembrar quais dentes têm canal ou coroa, guardar raios-X e cartões de implante, registrar aparelho ou alinhador",
+      "jsonLdDescription": "ToothTrail é um mapa odontológico pessoal em 2.5D para iPhone e iPad. Acompanhe os 32 dentes em 9 estados, revisite sua linha do tempo, alterne entre FDI e Universal e exporte PDF de 1 página ou backup JSON — zero dados coletados."
+    },
+    "nav": {
+      "brand": "ToothTrail",
+      "badge": "iOS 17+",
+      "logoAlt": "Ícone do ToothTrail",
+      "items": {
+        "0": {
+          "label": "Capturas"
+        },
+        "1": {
+          "label": "Estados"
+        },
+        "2": {
+          "label": "Recursos"
+        },
+        "3": {
+          "label": "Privacidade"
+        },
+        "4": {
+          "label": "Preços"
+        },
+        "5": {
+          "label": "FAQ"
+        }
+      },
+      "download": "Baixar",
+      "downloadNow": "Baixar na App Store",
+      "downloadAria": "Baixar ToothTrail na App Store",
+      "openMenu": "Abrir menu",
+      "closeMenu": "Fechar menu"
+    },
+    "hero": {
+      "badge": "iOS e iPadOS · Zero dados coletados",
+      "titleLine1": "Seu mapa dental",
+      "titleLine2": "pessoal em 2.5D.",
+      "subtitle": "Veja todos os 32 dentes e cada restauração, canal, coroa, implante ou aparelho num só olhar. Registre consultas antigas em 3 segundos, revisite os anos no Time Machine e leve um PDF limpo de 1 página para qualquer dentista.",
+      "ctaDownload": "Baixar na App Store",
+      "ctaDownloadAria": "Baixar ToothTrail na App Store",
+      "ctaPreview": "Ver telas",
+      "ctaPreviewAria": "Ir para as capturas do ToothTrail",
+      "trust1": "Zero dados coletados",
+      "trust2": "Sem conta · iCloud privado",
+      "trust3": "FDI (11–48) e Universal",
+      "previewAria": "Prévia interativa das telas do ToothTrail",
+      "previewTabs": {
+        "map": "Mapa 2.5D",
+        "detail": "Detalhes",
+        "pdf": "PDF Dentista"
+      }
+    },
+    "screenshots": {
+      "eyebrow": "Por dentro do app",
+      "heading": "Criado para ler cada dente sem esforço",
+      "subtitle": "Telas reais no iPhone e iPad — clareza em porcelana no modo claro e alto contraste no modo escuro.",
+      "deviceSwitchAria": "Alternar entre iPhone e iPad",
+      "deviceIphone": "iPhone",
+      "deviceIpad": "iPad",
+      "prevAria": "Captura anterior",
+      "nextAria": "Próxima captura",
+      "zoomAria": "Ampliar captura",
+      "zoomLabel": "Ampliar",
+      "closeLightboxAria": "Fechar ampliação",
+      "items": {
+        "0": {
+          "tab": "Mapa 2.5D",
+          "title": "Seu mapa dental 2.5D",
+          "desc": "Os 32 dentes na arcada completa ou com zoom suave na arcada superior ou inferior."
+        },
+        "1": {
+          "tab": "Linha do tempo",
+          "title": "Revisite sua linha do tempo",
+          "desc": "Arraste o controle para rever aparelho, extrações, restaurações e coroas ano a ano."
+        },
+        "2": {
+          "tab": "Registro 3 s",
+          "title": "Registre um dente em 3 segundos",
+          "desc": "Estados combinados, navegação entre dentes vizinhos, datas flexíveis e anexos de raio-X ou PDF."
+        },
+        "3": {
+          "tab": "PDF Dentista",
+          "title": "PDF de 1 página para o dentista",
+          "desc": "Folha clínica limpa com mapa 2.5D e tabela cronológica, com opção para ocultar custos."
+        },
+        "4": {
+          "tab": "Privado e FDI",
+          "title": "Privacidade real, dados sempre seus",
+          "desc": "Sem conta nem servidores externos, iCloud privado, backup JSON e troca FDI / Universal."
+        }
+      }
+    },
+    "states": {
+      "eyebrow": "9 estados visuais de tratamento",
+      "heading": "Cada etapa de um dente sobreposta automaticamente",
+      "subtitle": "Um dente pode passar de restauração a canal e coroa, ou de extração a implante. O ToothTrail calcula o estado atual automaticamente a partir da sua linha do tempo.",
+      "scopeTooth": "Dente único",
+      "scopeArch": "Arcada inteira",
+      "items": {
+        "watch": {
+          "label": "Observação / Cárie",
+          "desc": "Halo âmbar suave para acompanhar pontos; desaparece ao registrar tratamento."
+        },
+        "filling": {
+          "label": "Restauração",
+          "desc": "Sombreamento azul claro marcando resina ou bloco."
+        },
+        "rootCanal": {
+          "label": "Canal",
+          "desc": "Brilho laranja endodôntico que permanece visível sob uma coroa futura."
+        },
+        "crown": {
+          "label": "Coroa / Faceta",
+          "desc": "Brilho cerâmico com anel dourado substituindo visualmente avisos anteriores."
+        },
+        "missing": {
+          "label": "Ausente / Extraído",
+          "desc": "Contorno tracejado discreto que mantém o toque ativo para futuros implantes."
+        },
+        "implant": {
+          "label": "Implante",
+          "desc": "Coroa com emblema de titânio — prioridade estrutural máxima."
+        },
+        "bridge": {
+          "label": "Ponte",
+          "desc": "Unidades cerâmicas com ligação visual aos dentes vizinhos de apoio."
+        },
+        "braces": {
+          "label": "Aparelho fixo",
+          "desc": "Fio ortodôntico fino ativo somente entre as datas de início e término."
+        },
+        "aligner": {
+          "label": "Alinhador",
+          "desc": "Contorno transparente sincronizado perfeitamente com o Time Machine."
+        }
+      },
+      "layeringTitle": "Motor de estados combinados por eventos",
+      "layeringDesc": "O histórico nunca é sobrescrito: canal em fevereiro e coroa em março aparecem juntos, e voltar o Time Machine para fevereiro mostra apenas o canal.",
+      "numberingTitle": "Alternador global de numeração",
+      "numberingSubtitle": "Consulta no exterior ou mudança de clínica? Veja o mapeamento instantâneo entre FDI (11–48) e Universal (#1–#32).",
+      "universalLabel": "Universal (#1–#32)",
+      "fdiLabel": "FDI (11–48)",
+      "samples": {
+        "molar36": {
+          "name": "1º molar inferior esquerdo",
+          "detail": "Coroa de zircônia sobre tratamento de canal"
+        },
+        "molar16": {
+          "name": "1º molar superior direito",
+          "detail": "Extração restaurada com implante de titânio"
+        },
+        "premolar24": {
+          "name": "1º pré-molar superior esquerdo",
+          "detail": "Pilar de ponte cerâmica"
+        },
+        "wisdom38": {
+          "name": "Siso inferior esquerdo",
+          "detail": "Extração registrada em ago 2019"
+        }
+      },
+      "stateBadges": {
+        "rootCanalCrown": "Canal + Coroa",
+        "implant": "Implante",
+        "bridge": "Ponte",
+        "missing": "Ausente"
+      }
+    },
+    "features": {
+      "eyebrow": "Feito para memórias reais",
+      "heading": "Detalhes práticos, zero excesso",
+      "subtitle": "Sem códigos confusos de convênio, sem rede social e sem diagnósticos falsos de IA — apenas o mapa dental mais limpo para manter em dia.",
+      "items": {
+        "0": {
+          "title": "Zoom superior e inferior",
+          "desc": "Alterne entre a boca toda e zoom por arcada, além de navegar rapidamente para o dente anterior ou seguinte."
+        },
+        "1": {
+          "title": "Datas flexíveis para registros antigos",
+          "desc": "Só lembra do ano? Escolha Data exata, Apenas mês ou Apenas ano."
+        },
+        "2": {
+          "title": "Raios-X, recibos e cartões de implante",
+          "desc": "Anexe até 5 fotos ou PDFs por registro e visualize offline com zoom."
+        },
+        "3": {
+          "title": "Time Machine",
+          "desc": "Deslize pelos anos para acompanhar toda a evolução dos seus dentes."
+        },
+        "4": {
+          "title": "PDF de 1 página e cartão 2.5D",
+          "desc": "Imprima ou envie via AirDrop um resumo clínico ou exporte um cartão ocultando notas e valores."
+        },
+        "5": {
+          "title": "Backup local completo em JSON",
+          "desc": "Exporte e restaure todos os registros e anexos em .json quando quiser, sem ficar preso."
+        }
+      }
+    },
+    "privacy": {
+      "eyebrow": "Privacidade e soberania",
+      "heading": "Seu histórico dental pertence apenas a você",
+      "subtitle": "Sem servidores próprios e sem rastreamento. Tudo fica no seu iPhone e iPad com sincronização opcional via iCloud privado.",
+      "badge": "Rótulo da Apple: Nenhum dado coletado",
+      "points": {
+        "0": {
+          "title": "Sem conta, sem servidores de terceiros",
+          "desc": "Comece a usar na hora. Sem anúncios e sem SDKs de rastreamento."
+        },
+        "1": {
+          "title": "Armazenamento local e iCloud privado",
+          "desc": "Seus registros e anexos ficam no dispositivo e no seu contêiner privado da Apple."
+        },
+        "2": {
+          "title": "Dados nunca bloqueados",
+          "desc": "Mesmo no plano gratuito ou após cancelar, todos os registros permanecem acessíveis e exportáveis em JSON."
+        }
+      },
+      "compareTitle": "ToothTrail vs. apps de saúde comuns",
+      "compareOurs": "ToothTrail",
+      "compareOthers": "Apps comuns",
+      "compareRows": {
+        "0": {
+          "label": "Conta e e-mail",
+          "ours": "Não exigidos",
+          "others": "Cadastro obrigatório"
+        },
+        "1": {
+          "label": "Armazenamento",
+          "ours": "Dispositivo + iCloud privado",
+          "others": "Servidores da empresa"
+        },
+        "2": {
+          "label": "Anúncios e rastreio",
+          "ours": "Zero SDKs · Zero anúncios",
+          "others": "Perfilamento e ads"
+        },
+        "3": {
+          "label": "Exportação",
+          "ours": "JSON completo + PDF 1 pág.",
+          "others": "Trancada no pago"
+        },
+        "4": {
+          "label": "Pagamento",
+          "ours": "Compra única vitalícia",
+          "others": "Apenas assinatura"
+        }
+      },
+      "disclaimer": "Apenas para registro pessoal. O ToothTrail não é um dispositivo médico e não fornece aconselhamento ou diagnóstico médico."
+    },
+    "pricing": {
+      "eyebrow": "Preços honestos",
+      "heading": "Comece grátis. Pague uma vez, use para sempre.",
+      "subtitle": "Teste grátis o mapa 2.5D completo. Recomendamos a compra única vitalícia para sua história dental.",
+      "guarantee": "Promessa sem aprisionamento: seus registros nunca ficam reféns — visualize e exporte backups JSON sempre, mesmo sem Pro.",
+      "free": {
+        "badge": "Comece grátis",
+        "name": "Grátis",
+        "price": "$0",
+        "period": "Grátis para sempre · Sem conta",
+        "desc": "Explore o mapa dental 2.5D e comece a registrar seus primeiros tratamentos.",
+        "cta": "Baixar grátis",
+        "features": {
+          "0": "Mapa interativo 2.5D completo e troca FDI / Universal",
+          "1": "Até 5 registros de tratamentos",
+          "2": "1 anexo em foto ou PDF incluído",
+          "3": "Prévia do Time Machine e PDF de 1 página com marca d’água",
+          "4": "iCloud privado e backup local JSON para sempre"
+        }
+      },
+      "lifetime": {
+        "badge": "Melhor valor · Recomendado",
+        "name": "Pro Vitalício",
+        "price": "$24.99",
+        "period": "Compra única · Seu para sempre",
+        "desc": "Sem cobranças recorrentes. Libere todos os recursos Pro no iPhone e iPad definitivamente.",
+        "cta": "Desbloquear Pro Vitalício",
+        "features": {
+          "0": "Registros ilimitados em todos os 32 dentes e arcadas",
+          "1": "Anexos ilimitados de raios-X, recibos e implantes",
+          "2": "Time Machine completo em todo o seu histórico",
+          "3": "PDF de 1 página HD sem marca d’água para o dentista",
+          "4": "Controle de gastos e cartão 2.5D com controles de privacidade"
+        }
+      },
+      "annual": {
+        "badge": "7 dias grátis",
+        "name": "Pro Anual",
+        "price": "$12.99",
+        "period": "Por ano · Renovação automática cancelável",
+        "desc": "Experimente todos os recursos Pro por 7 dias grátis antes de decidir.",
+        "cta": "Iniciar teste de 7 dias",
+        "features": {
+          "0": "Todos os recursos do ToothTrail Pro sem limites",
+          "1": "Teste gratuito de 7 dias para novos assinantes elegíveis",
+          "2": "Sincronização entre iPhone e iPad via iCloud privado",
+          "3": "Gerencie ou cancele quando quiser nos Ajustes da Apple",
+          "4": "Seus registros continuam acessíveis mesmo ao cancelar"
+        }
+      },
+      "storeNote": "Valores em USD como referência; o preço exato na moeda local é exibido na App Store antes da confirmação.",
+      "disclaimer": "Apenas para registro pessoal. O ToothTrail não é um dispositivo médico e não fornece aconselhamento ou diagnóstico médico."
+    },
+    "faq": {
+      "eyebrow": "Perguntas frequentes",
+      "heading": "Dúvidas e respostas diretas",
+      "items": {
+        "0": {
+          "question": "O ToothTrail coleta ou envia meus registros dentais?",
+          "answer": "Não. Não há conta nem servidores externos. Tudo fica no seu dispositivo e no seu iCloud privado."
+        },
+        "1": {
+          "question": "Suporta tanto a numeração FDI quanto a Universal?",
+          "answer": "Sim. Usa FDI (11–48) internacionalmente e Universal (#1–#32) nos EUA, com troca instantânea nos Ajustes."
+        },
+        "2": {
+          "question": "E se eu só lembrar o ano de um tratamento antigo?",
+          "answer": "Você pode escolher Data exata, Apenas mês ou Apenas ano para registrar memórias antigas facilmente."
+        },
+        "3": {
+          "question": "Meus dados ficam bloqueados se eu cancelar o Pro Anual?",
+          "answer": "Nunca. Ver, editar, excluir e exportar backups JSON continuam livres para sempre."
+        },
+        "4": {
+          "question": "Posso anexar raios-X e recibos em PDF?",
+          "answer": "Sim, até 5 fotos ou PDFs por registro pela Câmera, Fotos ou Arquivos, visíveis offline."
+        },
+        "5": {
+          "question": "O ToothTrail é um dispositivo médico?",
+          "answer": "Não. É exclusivamente um organizador pessoal e não fornece diagnóstico ou orientação médica."
+        }
+      }
+    },
+    "download": {
+      "badge": "iPhone e iPad · iOS 17+",
+      "heading": "Nunca mais esqueça o que foi feito em cada dente.",
+      "subtitle": "Monte seu mapa dental 2.5D privado em minutos e chegue preparado à próxima consulta.",
+      "cta": "Baixar na App Store",
+      "ctaAria": "Baixar ToothTrail na App Store",
+      "requirements": "Requer iOS 17.0 ou iPadOS 17.0 ou posterior · Grátis com opções Pro Vitalício ou Anual"
+    },
+    "footer": {
+      "brand": "ToothTrail",
+      "logoAlt": "Logo do ToothTrail",
+      "tagline": "Mapa dental pessoal 2.5D — privado no seu dispositivo e iCloud.",
+      "downloadLink": "App Store",
+      "supportLink": "Suporte",
+      "privacyLink": "Privacidade",
+      "termsLink": "Termos de Uso",
+      "backHome": "Voltar para o ToothTrail",
+      "disclaimer": "Apenas para registro pessoal. O ToothTrail não é um dispositivo médico e não fornece aconselhamento ou diagnóstico médico.",
+      "copyright": "© {year} ToothTrail. Criado por <link>TinyKit</link>."
+    },
+    "sticky": {
+      "tagline": "Mapa 2.5D · Zero dados coletados",
+      "cta": "Baixar"
     }
   }
 }
